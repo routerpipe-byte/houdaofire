@@ -1,0 +1,257 @@
+{
+ "format": "firewill-mesh-v1",
+ "source": "tools/maps/cloister.py",
+ "name": "fy_cloister",
+ "scale": 1,
+ "bounds": {
+  "min": [
+   -21.600000381469727,
+   -1.7999999523162842,
+   -14.600000381469727
+  ],
+  "max": [
+   21.600000381469727,
+   3.75,
+   14.600000381469727
+  ]
+ },
+ "collisionTriangles": 1372,
+ "renderTriangles": 1640,
+ "lightmap": "fw-lightmap.png",
+ "lightmapSize": [
+  1024,
+  1024
+ ],
+ "spawns": {
+  "blue": [
+   {
+    "x": -19.0,
+    "y": 0.0,
+    "z": 1.25,
+    "yaw": -1.5708
+   },
+   {
+    "x": -20.3,
+    "y": 0.0,
+    "z": 1.25,
+    "yaw": -1.5708
+   },
+   {
+    "x": -19.0,
+    "y": 0.0,
+    "z": -1.25,
+    "yaw": -1.5708
+   },
+   {
+    "x": -20.3,
+    "y": 0.0,
+    "z": -1.25,
+    "yaw": -1.5708
+   },
+   {
+    "x": -19.0,
+    "y": 0.0,
+    "z": 3.75,
+    "yaw": -0.5404
+   },
+   {
+    "x": -20.3,
+    "y": 0.0,
+    "z": 3.75,
+    "yaw": -0.758
+   },
+   {
+    "x": -19.0,
+    "y": 0.0,
+    "z": -3.75,
+    "yaw": -2.6012
+   },
+   {
+    "x": -20.3,
+    "y": 0.0,
+    "z": -3.75,
+    "yaw": -2.3836
+   },
+   {
+    "x": -19.0,
+    "y": 0.0,
+    "z": 6.25,
+    "yaw": -3.1416
+   },
+   {
+    "x": -20.3,
+    "y": 0.0,
+    "z": 6.25,
+    "yaw": -3.1416
+   },
+   {
+    "x": -19.0,
+    "y": 0.0,
+    "z": -6.25,
+    "yaw": -0.0
+   },
+   {
+    "x": -20.3,
+    "y": 0.0,
+    "z": -6.25,
+    "yaw": -0.0
+   }
+  ],
+  "red": [
+   {
+    "x": 19.0,
+    "y": 0.0,
+    "z": -1.25,
+    "yaw": 1.5708
+   },
+   {
+    "x": 20.3,
+    "y": 0.0,
+    "z": -1.25,
+    "yaw": 1.5708
+   },
+   {
+    "x": 19.0,
+    "y": 0.0,
+    "z": 1.25,
+    "yaw": 1.5708
+   },
+   {
+    "x": 20.3,
+    "y": 0.0,
+    "z": 1.25,
+    "yaw": 1.5708
+   },
+   {
+    "x": 19.0,
+    "y": 0.0,
+    "z": -3.75,
+    "yaw": 2.6012
+   },
+   {
+    "x": 20.3,
+    "y": 0.0,
+    "z": -3.75,
+    "yaw": 2.3836
+   },
+   {
+    "x": 19.0,
+    "y": 0.0,
+    "z": 3.75,
+    "yaw": 0.5404
+   },
+   {
+    "x": 20.3,
+    "y": 0.0,
+    "z": 3.75,
+    "yaw": 0.758
+   },
+   {
+    "x": 19.0,
+    "y": 0.0,
+    "z": -6.25,
+    "yaw": -0.0
+   },
+   {
+    "x": 20.3,
+    "y": 0.0,
+    "z": -6.25,
+    "yaw": -0.0
+   },
+   {
+    "x": 19.0,
+    "y": 0.0,
+    "z": 6.25,
+    "yaw": 3.1416
+   },
+   {
+    "x": 20.3,
+    "y": 0.0,
+    "z": 6.25,
+    "yaw": 3.1416
+   }
+  ],
+  "free": []
+ },
+ "settings": {
+  "sky": [
+   0.8,
+   0.87,
+   0.93
+  ],
+  "lightmapGain": 4.0,
+  "draft": false
+ },
+ "materials": [
+  {
+   "name": "brick",
+   "lightmapped": true,
+   "triangles": 52
+  },
+  {
+   "name": "concrete",
+   "lightmapped": true,
+   "triangles": 576
+  },
+  {
+   "name": "crate",
+   "lightmapped": true,
+   "triangles": 216
+  },
+  {
+   "name": "hazard",
+   "lightmapped": true,
+   "triangles": 16
+  },
+  {
+   "name": "lamp",
+   "lightmapped": false,
+   "triangles": 160
+  },
+  {
+   "name": "lamp_blue",
+   "lightmapped": false,
+   "triangles": 20
+  },
+  {
+   "name": "lamp_red",
+   "lightmapped": false,
+   "triangles": 20
+  },
+  {
+   "name": "metal",
+   "lightmapped": true,
+   "triangles": 4
+  },
+  {
+   "name": "paint_blue",
+   "lightmapped": true,
+   "triangles": 10
+  },
+  {
+   "name": "paint_red",
+   "lightmapped": true,
+   "triangles": 10
+  },
+  {
+   "name": "plaster",
+   "lightmapped": true,
+   "triangles": 156
+  },
+  {
+   "name": "sky",
+   "lightmapped": false,
+   "triangles": 96
+  },
+  {
+   "name": "tile",
+   "lightmapped": true,
+   "triangles": 8
+  },
+  {
+   "name": "wood",
+   "lightmapped": true,
+   "triangles": 296
+  }
+ ]
+}

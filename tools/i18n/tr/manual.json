@@ -1,0 +1,34 @@
+{
+ "usage:  addip <分钟，0 是永久> <IP 地址>": {
+  "en": "usage:  addip <minutes, 0 = permanent> <IP address>",
+  "es": "uso:  addip <minutos, 0 = permanente> <dirección IP>"
+ },
+ "usage:  removeip <IP 地址>": {
+  "en": "usage:  removeip <IP address>",
+  "es": "uso:  removeip <dirección IP>"
+ },
+ "封禁：banid <分钟> <身份 | #编号> [kick]、removeid、listid、addip <分钟> <IP>、removeip、listip": {
+  "en": "Bans: banid <minutes> <identity | #id> [kick], removeid, listid, addip <minutes> <IP>, removeip, listip",
+  "es": "Bloqueos: banid <minutos> <identidad | #id> [kick], removeid, listid, addip <minutos> <IP>, removeip, listip"
+ },
+ "再试一次": {
+  "en": "Try again",
+  "es": "Reintentar"
+ },
+ "检查网络": {
+  "en": "Check network",
+  "es": "Comprobar la red"
+ },
+ "玩单机": {
+  "en": "Play offline",
+  "es": "Jugar sin conexión"
+ },
+ "（版本": {
+  "en": "(version",
+  "es": "(versión"
+ },
+ "进入房间": {
+  "en": "Enter room",
+  "es": "Entrar en la sala"
+ }
+}

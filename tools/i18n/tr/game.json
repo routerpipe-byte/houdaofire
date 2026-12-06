@@ -1,0 +1,3718 @@
+{
+ "猴岛行动 · HOUDAOFIRE": {
+  "en": "Houdao Fire · HOUDAOFIRE",
+  "es": "Houdao Fire · HOUDAOFIRE"
+ },
+ "请横屏游玩《猴岛行动》": {
+  "en": "Please play Houdao Fire in landscape",
+  "es": "Juega a Houdao Fire en horizontal"
+ },
+ "转动手机后继续": {
+  "en": "Rotate your phone to continue",
+  "es": "Gira el móvil para continuar"
+ },
+ "选择战场 · 整装出击": {
+  "en": "Pick a battlefield · Gear up",
+  "es": "Elige un campo de batalla · Prepárate"
+ },
+ "正在加载游戏程序…": {
+  "en": "Loading game…",
+  "es": "Cargando el juego…"
+ },
+ "首次加载需要下载资源，请保持页面打开。": {
+  "en": "The first load downloads assets, so keep this page open.",
+  "es": "La primera carga descarga recursos, así que mantén esta página abierta."
+ },
+ "重新加载": {
+  "en": "Reload",
+  "es": "Recargar"
+ },
+ "横屏作战 · 推荐使用 Chrome / Safari": {
+  "en": "Landscape play · Chrome / Safari recommended",
+  "es": "Juega en horizontal · Recomendado Chrome / Safari"
+ },
+ "操作说明": {
+  "en": "Controls",
+  "es": "Controles"
+ },
+ "问题反馈": {
+  "en": "Feedback",
+  "es": "Comentarios"
+ },
+ "请启用 JavaScript 后重新打开游戏。": {
+  "en": "Please enable JavaScript and reopen the game.",
+  "es": "Activa JavaScript y vuelve a abrir el juego."
+ },
+ "入口程序加载失败，请检查网络后": {
+  "en": "Failed to load the entry script. Check your network, then",
+  "es": "No se pudo cargar el programa de entrada. Revisa tu conexión y luego"
+ },
+ "横屏提示": {
+  "en": "Landscape prompt",
+  "es": "Aviso de orientación horizontal"
+ },
+ "游戏加载": {
+  "en": "Game loading",
+  "es": "Cargando el juego"
+ },
+ "游戏加载进度": {
+  "en": "Game loading progress",
+  "es": "Progreso de carga del juego"
+ },
+ "加载帮助": {
+  "en": "Loading help",
+  "es": "Ayuda de carga"
+ },
+ "猴岛行动 · HOUDAOFIRE：网页端战术射击游戏。": {
+  "en": "Houdao Fire · HOUDAOFIRE: a tactical shooter for your browser.",
+  "es": "Houdao Fire · HOUDAOFIRE: un juego de disparos tácticos para el navegador."
+ },
+ "高爆手雷": {
+  "en": "HE grenade",
+  "es": "Granada HE"
+ },
+ "C4 炸弹": {
+  "en": "C4 bomb",
+  "es": "Bomba C4"
+ },
+ "电台指令": {
+  "en": "Radio commands",
+  "es": "Comandos de radio"
+ },
+ "Cover me!（掩护我）": {
+  "en": "Cover me!",
+  "es": "¡Cúbreme!"
+ },
+ "You take the point.（你打头阵）": {
+  "en": "You take the point.",
+  "es": "Tú vas en cabeza."
+ },
+ "Hold this position.（守住这里）": {
+  "en": "Hold this position.",
+  "es": "Mantened esta posición."
+ },
+ "Regroup team.（重新集合）": {
+  "en": "Regroup team.",
+  "es": "Reagrupaos, equipo."
+ },
+ "Follow me.（跟我来）": {
+  "en": "Follow me.",
+  "es": "Seguidme."
+ },
+ "Taking fire, need assistance!（遭到攻击，需要支援）": {
+  "en": "Taking fire, need assistance!",
+  "es": "¡Nos disparan, necesito ayuda!"
+ },
+ "团队指令": {
+  "en": "Team commands",
+  "es": "Comandos de equipo"
+ },
+ "Go go go!（冲冲冲）": {
+  "en": "Go go go!",
+  "es": "¡Vamos, vamos, vamos!"
+ },
+ "Team, fall back!（全队撤退）": {
+  "en": "Team, fall back!",
+  "es": "¡Equipo, retirada!"
+ },
+ "Stick together, team.（保持队形）": {
+  "en": "Stick together, team.",
+  "es": "Manteneos juntos, equipo."
+ },
+ "Get in position and wait for my go.（就位，等我命令）": {
+  "en": "Get in position and wait for my go.",
+  "es": "Tomad posición y esperad mi orden."
+ },
+ "Storm the front!（正面强攻）": {
+  "en": "Storm the front!",
+  "es": "¡Al asalto por el frente!"
+ },
+ "Report in, team.（报告情况）": {
+  "en": "Report in, team.",
+  "es": "Informad, equipo."
+ },
+ "电台回应": {
+  "en": "Radio replies",
+  "es": "Respuestas de radio"
+ },
+ "Affirmative. / Roger that.（收到）": {
+  "en": "Affirmative. / Roger that.",
+  "es": "Afirmativo. / Recibido."
+ },
+ "Enemy spotted.（发现敌人）": {
+  "en": "Enemy spotted.",
+  "es": "Enemigo a la vista."
+ },
+ "Need backup.（需要支援）": {
+  "en": "Need backup.",
+  "es": "Necesito refuerzos."
+ },
+ "Sector clear.（区域安全）": {
+  "en": "Sector clear.",
+  "es": "Sector despejado."
+ },
+ "I'm in position.（我已就位）": {
+  "en": "I'm in position.",
+  "es": "Estoy en posición."
+ },
+ "Reporting in.（报告）": {
+  "en": "Reporting in.",
+  "es": "Informando."
+ },
+ "She's gonna blow!（要炸了）": {
+  "en": "She's gonna blow!",
+  "es": "¡Va a explotar!"
+ },
+ "Negative.（不行）": {
+  "en": "Negative.",
+  "es": "Negativo."
+ },
+ "Enemy down.（敌人倒下）": {
+  "en": "Enemy down.",
+  "es": "Enemigo abatido."
+ },
+ "猴岛行动 控制台。敲 help 看能用的指令，按 ~ 或 Esc 关闭。": {
+  "en": "Houdao Fire console. Type help to see the available commands; press ~ or Esc to close.",
+  "es": "Consola de Houdao Fire. Escribe help para ver los comandos disponibles; pulsa ~ o Esc para cerrarla."
+ },
+ "（队伍）": {
+  "en": "(TEAM)",
+  "es": "(EQUIPO)"
+ },
+ "还没有夜视仪，购买时间里按": {
+  "en": "You don't have night-vision goggles yet. During buy time press",
+  "es": "Aún no tienes visión nocturna. Durante el tiempo de compra pulsa"
+ },
+ "买": {
+  "en": "to buy",
+  "es": "para comprar"
+ },
+ "本回合还剩": {
+  "en": "Round time left:",
+  "es": "Tiempo restante de la ronda:"
+ },
+ "这个模式不限时间": {
+  "en": "This mode has no time limit",
+  "es": "Este modo no tiene límite de tiempo"
+ },
+ "这里不能改键": {
+  "en": "Keys can't be changed here",
+  "es": "Aquí no se pueden cambiar las teclas"
+ },
+ "所有键都取消了绑定（Esc 和 ~ 不受影响）。要恢复：暂停菜单 → 键盘 → 使用默认值": {
+  "en": "All keys are unbound (Esc and ~ are not affected). To restore: pause menu → Keyboard → Use defaults",
+  "es": "Todas las teclas están sin asignar (Esc y ~ no se ven afectadas). Para restaurar: menú de pausa → Teclado → Usar valores por defecto"
+ },
+ "用法：bind 键 指令　例：bind f buy　　只写键名是查看：bind f": {
+  "en": "Usage: bind key command   e.g. bind f buy   With only a key name it shows the binding: bind f",
+  "es": "Uso: bind tecla comando   p. ej. bind f buy   Solo con el nombre de la tecla muestra su asignación: bind f"
+ },
+ "用法：unbind 键": {
+  "en": "Usage: unbind key",
+  "es": "Uso: unbind tecla"
+ },
+ "~ 键固定用来开控制台，不能改": {
+  "en": "The ~ key is fixed for opening the console and cannot be changed",
+  "es": "La tecla ~ está reservada para abrir la consola y no se puede cambiar"
+ },
+ "Esc 固定用来开暂停菜单，不能改": {
+  "en": "Esc is fixed for opening the pause menu and cannot be changed",
+  "es": "Esc está reservada para abrir el menú de pausa y no se puede cambiar"
+ },
+ "\" 已取消绑定": {
+  "en": "\" unbound",
+  "es": "\" desasignada"
+ },
+ "武器：slot1 … slot5、invnext、invprev、lastinv、drop、+reload、centerview": {
+  "en": "Weapons: slot1 … slot5, invnext, invprev, lastinv, drop, +reload, centerview",
+  "es": "Armas: slot1 … slot5, invnext, invprev, lastinv, drop, +reload, centerview"
+ },
+ "购买：buy、buyequip、buyammo1、buyammo2、autobuy、rebuy": {
+  "en": "Buying: buy, buyequip, buyammo1, buyammo2, autobuy, rebuy",
+  "es": "Compra: buy, buyequip, buyammo1, buyammo2, autobuy, rebuy"
+ },
+ "电台和说话：radio1、radio2、radio3、say 一句话、say_team 一句话、messagemode、messagemode2": {
+  "en": "Radio and chat: radio1, radio2, radio3, say text, say_team text, messagemode, messagemode2",
+  "es": "Radio y chat: radio1, radio2, radio3, say texto, say_team texto, messagemode, messagemode2"
+ },
+ "其它：impulse 100（手电）、impulse 201（喷漆）、nightvision、chooseteam、commandmenu、showbriefing、timeleft、adjust_crosshair、hud_fastswitch 0/1、cl_showfps 0/1（左上角的帧率）、rcon_password 密码 和 rcon 指令（远程管理服务器）、kill（自杀）、clear、echo、version": {
+  "en": "Other: impulse 100 (flashlight), impulse 201 (spray), nightvision, chooseteam, commandmenu, showbriefing, timeleft, adjust_crosshair, hud_fastswitch 0/1, cl_showfps 0/1 (FPS at top left), rcon_password password and rcon command (remote server admin), kill (suicide), clear, echo, version",
+  "es": "Otros: impulse 100 (linterna), impulse 201 (pintar logotipo), nightvision, chooseteam, commandmenu, showbriefing, timeleft, adjust_crosshair, hud_fastswitch 0/1, cl_showfps 0/1 (FPS arriba a la izquierda), rcon_password contraseña y rcon comando (administración remota del servidor), kill (suicidio), clear, echo, version"
+ },
+ "改键：bind 键 指令、bind 键（查看）、unbind 键、unbindall；也可以在 暂停菜单 → 键盘 里改": {
+  "en": "Rebinding: bind key command, bind key (view), unbind key, unbindall; you can also change keys under Pause menu → Keyboard",
+  "es": "Reasignar teclas: bind tecla comando, bind tecla (consultar), unbind tecla, unbindall; también puedes cambiarlas en Menú de pausa → Teclado"
+ },
+ "名字已记下，联网进服时会用它": {
+  "en": "Name saved; it will be used when you join an online server",
+  "es": "Nombre guardado; se usará al entrar en un servidor en línea"
+ },
+ "\"hud_fastswitch\" 是 \"": {
+  "en": "\"hud_fastswitch\" is \"",
+  "es": "\"hud_fastswitch\" es \""
+ },
+ "\"　（0：按数字键后点左键确认；1：栏位里只有一件时直接换）": {
+  "en": "\" (0: press a number key, then left-click to confirm; 1: switch instantly when the slot has only one item)",
+  "es": "\" (0: pulsa un número y confirma con clic izquierdo; 1: cambia al instante si la ranura solo tiene un objeto)"
+ },
+ "\"cl_showfps\" 是 \"": {
+  "en": "\"cl_showfps\" is \"",
+  "es": "\"cl_showfps\" es \""
+ },
+ "kill 只有联网时才有": {
+  "en": "kill is only available online",
+  "es": "kill solo está disponible en línea"
+ },
+ "\"rcon_password\" 已经设了（不显示）": {
+  "en": "\"rcon_password\" is already set (not shown)",
+  "es": "\"rcon_password\" ya está definida (no se muestra)"
+ },
+ "\"rcon_password\" 还没有设。用法：rcon_password 密码": {
+  "en": "\"rcon_password\" is not set yet. Usage: rcon_password password",
+  "es": "\"rcon_password\" aún no está definida. Uso: rcon_password contraseña"
+ },
+ "rcon 密码已记下（只在这个页面里有效）。现在可以敲 rcon 指令，例如 rcon status": {
+  "en": "rcon password saved (valid only on this page). You can now type rcon commands, e.g. rcon status",
+  "es": "Contraseña de rcon guardada (solo vale en esta página). Ya puedes escribir comandos rcon, por ejemplo rcon status"
+ },
+ "rcon 只有联网时才有": {
+  "en": "rcon is only available online",
+  "es": "rcon solo está disponible en línea"
+ },
+ "先敲 rcon_password 密码": {
+  "en": "First type rcon_password password",
+  "es": "Escribe primero rcon_password contraseña"
+ },
+ "用法：rcon 指令　例如 rcon status、rcon kick 名字、rcon mp_friendlyfire 1": {
+  "en": "Usage: rcon command   e.g. rcon status, rcon kick name, rcon mp_friendlyfire 1",
+  "es": "Uso: rcon comando   p. ej. rcon status, rcon kick nombre, rcon mp_friendlyfire 1"
+ },
+ "本游戏只有右手持枪，换不了左手": {
+  "en": "This game only has right-handed weapons; left-handed is not available",
+  "es": "Este juego solo tiene armas para diestros; no se puede cambiar a zurdo"
+ },
+ "关掉浏览器的这个标签页就退出了": {
+  "en": "Close this browser tab to quit",
+  "es": "Cierra esta pestaña del navegador para salir"
+ },
+ "已申请换队：换成了的话，下一次复活（爆破模式是下一回合）上场": {
+  "en": "Team change requested: if it goes through, you join on your next respawn (next round in Demolition)",
+  "es": "Cambio de equipo solicitado: si se acepta, entrarás en tu próxima reaparición (en la próxima ronda en Demolición)"
+ },
+ "单机对战里队伍是固定的，联网以后才能换队": {
+  "en": "Teams are fixed in offline matches; you can only change teams online",
+  "es": "En las partidas sin conexión los equipos son fijos; solo puedes cambiar de equipo en línea"
+ },
+ "选择队伍": {
+  "en": "Choose team",
+  "es": "Elegir equipo"
+ },
+ "（现在）": {
+  "en": "(current)",
+  "es": "(actual)"
+ },
+ "恐怖分子": {
+  "en": "Terrorist",
+  "es": "Terrorista"
+ },
+ "自动选择": {
+  "en": "Auto-select",
+  "es": "Selección automática"
+ },
+ "观察者（本游戏没有）": {
+  "en": "Spectator (not available in this game)",
+  "es": "Espectador (no disponible en este juego)"
+ },
+ "指令菜单": {
+  "en": "Command menu",
+  "es": "Menú de comandos"
+ },
+ "帮助": {
+  "en": "Help",
+  "es": "Ayuda"
+ },
+ "更换队伍": {
+  "en": "Change team",
+  "es": "Cambiar de equipo"
+ },
+ "队伍信息": {
+  "en": "Team info",
+  "es": "Información del equipo"
+ },
+ "丢弃当前物品": {
+  "en": "Drop current item",
+  "es": "Soltar objeto actual"
+ },
+ "地图简介": {
+  "en": "Map description",
+  "es": "Descripción del mapa"
+ },
+ "剩余时间": {
+  "en": "Time left",
+  "es": "Tiempo restante"
+ },
+ "调整准星": {
+  "en": "Adjust crosshair",
+  "es": "Ajustar mira"
+ },
+ "使用左手（本游戏没有）": {
+  "en": "Use left hand (not available in this game)",
+  "es": "Usar mano izquierda (no disponible en este juego)"
+ },
+ "使用右手（现在）": {
+  "en": "Use right hand (current)",
+  "es": "Usar mano derecha (actual)"
+ },
+ "Acknowledged（明白）": {
+  "en": "Acknowledged",
+  "es": "Recibido"
+ },
+ "Negative（不行）": {
+  "en": "Negative",
+  "es": "Negativo"
+ },
+ "Go Go Go!（冲）": {
+  "en": "Go Go Go!",
+  "es": "¡Vamos, vamos, vamos!"
+ },
+ "On my way（马上到）": {
+  "en": "On my way",
+  "es": "Voy para allá"
+ },
+ "Need backup!（需要支援）": {
+  "en": "Need backup!",
+  "es": "¡Necesito refuerzos!"
+ },
+ "猴岛行动 ·": {
+  "en": "Houdao Fire ·",
+  "es": "Houdao Fire ·"
+ },
+ "你是": {
+  "en": "You are",
+  "es": "Eres"
+ },
+ "按 I、回车或 Esc 关闭": {
+  "en": "Press I, Enter or Esc to close",
+  "es": "Pulsa I, Intro o Esc para cerrar"
+ },
+ "按住": {
+  "en": "Hold",
+  "es": "Mantén"
+ },
+ "是语音：现在是单机，联网以后队友才听得见": {
+  "en": "is voice chat: you're offline, so teammates can only hear you once you play online",
+  "es": "es chat de voz: ahora juegas sin conexión; tus compañeros solo podrán oírte cuando juegues en línea"
+ },
+ "退出": {
+  "en": "Quit",
+  "es": "Salir"
+ },
+ "手里没有主武器": {
+  "en": "You have no primary weapon",
+  "es": "No tienes arma principal"
+ },
+ "手里没有手枪": {
+  "en": "You have no pistol",
+  "es": "No tienes pistola"
+ },
+ "子弹已经带满": {
+  "en": "Ammo is already full",
+  "es": "La munición ya está llena"
+ },
+ "钱不够": {
+  "en": "Not enough money",
+  "es": "No tienes dinero suficiente"
+ },
+ "（本游戏没有）": {
+  "en": "(not available in this game)",
+  "es": "(no disponible en este juego)"
+ },
+ "购买物品": {
+  "en": "Buy item",
+  "es": "Comprar objeto"
+ },
+ "手枪": {
+  "en": "Pistol",
+  "es": "Pistola"
+ },
+ "霰弹枪": {
+  "en": "Shotgun",
+  "es": "Escopeta"
+ },
+ "冲锋枪": {
+  "en": "Sub-Machine Gun",
+  "es": "Subfusil"
+ },
+ "步枪": {
+  "en": "Rifle",
+  "es": "Rifle"
+ },
+ "机枪": {
+  "en": "Machine Gun",
+  "es": "Ametralladora"
+ },
+ "主武器弹药": {
+  "en": "Primary Ammo",
+  "es": "Munición primaria"
+ },
+ "副武器弹药": {
+  "en": "Secondary Ammo",
+  "es": "Munición secundaria"
+ },
+ "装备": {
+  "en": "Equipment",
+  "es": "Equipo"
+ },
+ "购买手枪": {
+  "en": "Buy Handgun",
+  "es": "Comprar pistola"
+ },
+ "空位": {
+  "en": "Empty slot",
+  "es": "Hueco vacío"
+ },
+ "购买霰弹枪": {
+  "en": "Buy Shotgun",
+  "es": "Comprar escopeta"
+ },
+ "购买冲锋枪": {
+  "en": "Buy Sub-Machine Gun",
+  "es": "Comprar subfusil"
+ },
+ "购买步枪": {
+  "en": "Buy Rifle",
+  "es": "Comprar rifle"
+ },
+ "购买机枪": {
+  "en": "Buy Machine Gun",
+  "es": "Comprar ametralladora"
+ },
+ "购买装备": {
+  "en": "Buy equipment",
+  "es": "Comprar equipo"
+ },
+ "防弹衣": {
+  "en": "Kevlar Vest",
+  "es": "Chaleco antibalas"
+ },
+ "防弹衣 + 头盔": {
+  "en": "Kevlar Vest + Helmet",
+  "es": "Chaleco antibalas + casco"
+ },
+ "闪光弹": {
+  "en": "Flashbang",
+  "es": "Granada cegadora"
+ },
+ "烟雾弹": {
+  "en": "Smoke Grenade",
+  "es": "Granada de humo"
+ },
+ "拆弹器": {
+  "en": "Defuse kit",
+  "es": "Kit de desactivación"
+ },
+ "夜视仪": {
+  "en": "Night vision",
+  "es": "Visión nocturna"
+ },
+ "买到夜视仪，按 N 开关": {
+  "en": "Buy night-vision goggles, press N to toggle",
+  "es": "Compra visión nocturna; pulsa N para activarla o desactivarla"
+ },
+ "（电台）：": {
+  "en": "(Radio):",
+  "es": "(Radio):"
+ },
+ "队伍说话：": {
+  "en": "Team chat:",
+  "es": "Chat de equipo:"
+ },
+ "说话：": {
+  "en": "Say:",
+  "es": "Decir:"
+ },
+ "点鼠标左键确认": {
+  "en": "Left-click to confirm",
+  "es": "Haz clic izquierdo para confirmar"
+ },
+ "蓝队": {
+  "en": "Blue team",
+  "es": "Equipo azul"
+ },
+ "红队": {
+  "en": "Red team",
+  "es": "Equipo rojo"
+ },
+ "炸弹": {
+  "en": "Bomb",
+  "es": "Bomba"
+ },
+ "死亡": {
+  "en": "Deaths",
+  "es": "Muertes"
+ },
+ "猴岛行动　第": {
+  "en": "Houdao Fire · Round",
+  "es": "Houdao Fire · Ronda"
+ },
+ "回合": {
+  "en": "Round",
+  "es": "Ronda"
+ },
+ "猴岛": {
+  "en": "Houdao",
+  "es": "Houdao"
+ },
+ "游戏程序或资源加载失败，请检查网络后重试。": {
+  "en": "The game or its resources failed to load. Check your network and try again.",
+  "es": "No se pudo cargar el juego o sus recursos. Revisa tu conexión e inténtalo de nuevo."
+ },
+ "回廊地图数据的格式不对": {
+  "en": "Cloister map data has the wrong format",
+  "es": "Los datos del mapa Cloister tienen un formato incorrecto"
+ },
+ "回廊的碰撞数据和清单对不上": {
+  "en": "Cloister collision data does not match its manifest",
+  "es": "Los datos de colisión de Cloister no coinciden con el manifiesto"
+ },
+ "回廊地图资源下载失败": {
+  "en": "Failed to download Cloister map resources",
+  "es": "Error al descargar los recursos del mapa Cloister"
+ },
+ "回廊地图数据不完整": {
+  "en": "Cloister map data is incomplete",
+  "es": "Los datos del mapa Cloister están incompletos"
+ },
+ "固定装备，不能购买": {
+  "en": "Fixed gear, cannot be bought",
+  "es": "Equipo fijo, no se puede comprar"
+ },
+ "军备竞赛按击杀升级，不能购买": {
+  "en": "Arms Race upgrades by kills, no buying",
+  "es": "En Carrera armamentista se mejora con bajas, no se compra"
+ },
+ "波间补给 · 购买完成后开始下一波": {
+  "en": "Supply break · next wave starts after you buy",
+  "es": "Suministros entre oleadas · la siguiente empieza tras comprar"
+ },
+ "击退本波后可以补给": {
+  "en": "Resupply after this wave is cleared",
+  "es": "Podrás reabastecerte al superar esta oleada"
+ },
+ "阵亡后无法购买": {
+  "en": "Can't buy while dead",
+  "es": "No puedes comprar estando muerto"
+ },
+ "当前阶段不能购买": {
+  "en": "Can't buy right now",
+  "es": "No se puede comprar ahora"
+ },
+ "首局手枪局 · 赏金留到下回合购买": {
+  "en": "Pistol round · save your bounty for the next round",
+  "es": "Ronda de pistolas · guarda tu botín para la siguiente ronda"
+ },
+ "请返回己方出生补给区购买": {
+  "en": "Return to your spawn supply zone to buy",
+  "es": "Vuelve a tu zona de suministros para comprar"
+ },
+ "本回合手雷购买时间已结束": {
+  "en": "Grenade buy time is over for this round",
+  "es": "Se acabó el tiempo para comprar granadas esta ronda"
+ },
+ "己方补给区可购买 · 手雷限开局 20 秒 · 商店内暂停战斗": {
+  "en": "Buy in your supply zone · grenades only in first 20 s · combat paused in shop",
+  "es": "Compra en tu zona de suministros · granadas solo en los primeros 20 s · combate en pausa en la tienda"
+ },
+ "本次复活的购买时间已结束": {
+  "en": "Buy time for this respawn is over",
+  "es": "Se acabó el tiempo de compra de esta reaparición"
+ },
+ "请返回出生区域的补给区购买": {
+  "en": "Return to the spawn supply zone to buy",
+  "es": "Vuelve a la zona de suministros de aparición para comprar"
+ },
+ "购买剩余": {
+  "en": "Buy time left",
+  "es": "Tiempo de compra restante"
+ },
+ "秒（补给区）": {
+  "en": "s (supply zone)",
+  "es": "s (zona de suministros)"
+ },
+ "购买时间已结束": {
+  "en": "Buy time is over",
+  "es": "Se acabó el tiempo de compra"
+ },
+ "秒（出生区域）": {
+  "en": "s (spawn area)",
+  "es": "s (zona de aparición)"
+ },
+ "请返回出生区域购买": {
+  "en": "Return to the spawn area to buy",
+  "es": "Vuelve a la zona de aparición para comprar"
+ },
+ "当前不出售": {
+  "en": "Not for sale now",
+  "es": "No está a la venta ahora"
+ },
+ "备用弹药已满": {
+  "en": "Reserve ammo full",
+  "es": "Munición de reserva llena"
+ },
+ "护甲已满": {
+  "en": "Armor full",
+  "es": "Blindaje lleno"
+ },
+ "已携带拆弹器": {
+  "en": "Already carrying a defuse kit",
+  "es": "Ya llevas un kit de desactivación"
+ },
+ "手雷携带已满": {
+  "en": "Can't carry more grenades",
+  "es": "No puedes llevar más granadas"
+ },
+ "本条生命购买已达上限": {
+  "en": "Buy limit reached for this life",
+  "es": "Límite de compras alcanzado en esta vida"
+ },
+ "还差 $": {
+  "en": "Short by $",
+  "es": "Te faltan $"
+ },
+ "补满所有已持枪械备用弹药": {
+  "en": "Refill reserve ammo for all your weapons",
+  "es": "Rellena la munición de reserva de todas tus armas"
+ },
+ "重新装备并补满弹药": {
+  "en": "Re-equip and refill ammo",
+  "es": "Reequipa y rellena la munición"
+ },
+ "购买并装备": {
+  "en": "Buy and equip",
+  "es": "Comprar y equipar"
+ },
+ "点击购买": {
+  "en": "Click to buy",
+  "es": "Haz clic para comprar"
+ },
+ "战术匕首": {
+  "en": "Tactical knife",
+  "es": "Cuchillo táctico"
+ },
+ "沙砾突击步枪": {
+  "en": "Gravel assault rifle",
+  "es": "Fusil de asalto Grava"
+ },
+ "哨兵手枪": {
+  "en": "Sentinel pistol",
+  "es": "Pistola Centinela"
+ },
+ "重锤手枪": {
+  "en": "Hammer pistol",
+  "es": "Pistola Martillo"
+ },
+ "雨燕手枪": {
+  "en": "Swift pistol",
+  "es": "Pistola Vencejo"
+ },
+ "猎隼卡宾枪": {
+  "en": "Falcon carbine",
+  "es": "Carabina Halcón"
+ },
+ "寒星狙击步枪": {
+  "en": "Frost Star sniper rifle",
+  "es": "Rifle de francotirador Estrella"
+ },
+ "砂蜂冲锋枪": {
+  "en": "Sand Wasp SMG",
+  "es": "Subfusil Avispa"
+ },
+ "闷雷霰弹枪": {
+  "en": "Thunder shotgun",
+  "es": "Escopeta Trueno"
+ },
+ "等待": {
+  "en": "Wait",
+  "es": "Esperar"
+ },
+ "跟随": {
+  "en": "Follow",
+  "es": "Seguir"
+ },
+ "按": {
+  "en": "Press",
+  "es": "Pulsa"
+ },
+ "让人质等待": {
+  "en": "to make the hostage wait",
+  "es": "para que el rehén espere"
+ },
+ "让人质跟随，护送至救援区": {
+  "en": "to make the hostage follow you; escort them to the rescue zone",
+  "es": "para que el rehén te siga; escóltalo a la zona de rescate"
+ },
+ "安放": {
+  "en": "Plant",
+  "es": "Colocar"
+ },
+ "鼠标左键": {
+  "en": "Left mouse button",
+  "es": "Botón izquierdo del ratón"
+ },
+ "安放 C4 · 保持静止 3 秒": {
+  "en": "Plant C4 · stay still for 3 s",
+  "es": "Colocar C4 · quédate quieto 3 s"
+ },
+ "左键": {
+  "en": "left button",
+  "es": "botón izquierdo"
+ },
+ "拿出 C4，再按住": {
+  "en": "to take out the C4, then hold",
+  "es": "para sacar el C4 y luego mantén"
+ },
+ "拆除": {
+  "en": "Defuse",
+  "es": "Desactivar"
+ },
+ "拆弹 ·": {
+  "en": "Defusing ·",
+  "es": "Desactivando ·"
+ },
+ "自由交火": {
+  "en": "Free-for-all firefight",
+  "es": "Tiroteo libre"
+ },
+ "蓝红小队持续交战 · 阵亡 3 秒复活": {
+  "en": "Blue and Red squads fight nonstop · respawn 3 s after death",
+  "es": "Los equipos azul y rojo combaten sin parar · reaparición 3 s tras morir"
+ },
+ "刀战": {
+  "en": "Knife Fight",
+  "es": "Combate con cuchillo"
+ },
+ "全员仅用匕首 · 劈砍与刺击 · 阵亡 3 秒复活": {
+  "en": "Knives only · slash and stab · respawn 3 s after death",
+  "es": "Solo cuchillos · tajo y estocada · reaparición 3 s tras morir"
+ },
+ "手枪战": {
+  "en": "Pistol Fight",
+  "es": "Combate con pistolas"
+ },
+ "全员仅用哨兵 · 无限备用弹药，仍需换弹 · 阵亡 3 秒复活": {
+  "en": "Sentinel only · unlimited reserve ammo, reload still needed · respawn 3 s after death",
+  "es": "Solo Centinela · munición de reserva ilimitada, aún hay que recargar · reaparición 3 s tras morir"
+ },
+ "军备竞赛": {
+  "en": "Arms Race",
+  "es": "Carrera armamentística"
+ },
+ "所有人都是对手 · 每 2 杀升枪 · 最后匕首决胜": {
+  "en": "Everyone is an enemy · new weapon every 2 kills · knife finale",
+  "es": "Todos son enemigos · nueva arma cada 2 bajas · final a cuchillo"
+ },
+ "据点守卫": {
+  "en": "Hold the Point",
+  "es": "Defiende el punto"
+ },
+ "你与 2 名队友坚守 8 波 · 波间补给 · 三选一强化": {
+  "en": "You and 2 teammates hold out for 8 waves · resupply between waves · pick 1 of 3 upgrades",
+  "es": "Tú y 2 compañeros resistís 8 oleadas · suministros entre oleadas · elige 1 de 3 mejoras"
+ },
+ "爆破行动": {
+  "en": "Demolition",
+  "es": "Demolición"
+ },
+ "T 安放 C4 并引爆 · CT 歼敌或拆弹 · 先赢 3 回合": {
+  "en": "T plants and detonates C4 · CT eliminates enemies or defuses · first to win 3 rounds",
+  "es": "Los T colocan y detonan el C4 · los CT eliminan enemigos o desactivan · gana quien logre 3 rondas"
+ },
+ "解救人质": {
+  "en": "Hostage Rescue",
+  "es": "Rescate de rehenes"
+ },
+ "CT 护送 4 名人质至救援区 · T 阻止救援 · 先赢 3 回合": {
+  "en": "CT escort 4 hostages to the rescue zone · T stop the rescue · first to win 3 rounds",
+  "es": "Los CT escoltan a 4 rehenes a la zona de rescate · los T lo impiden · gana quien logre 3 rondas"
+ },
+ "自由交火 · 赏金回合": {
+  "en": "Free-for-all firefight · Bounty rounds",
+  "es": "Tiroteo libre · Rondas con recompensa"
+ },
+ "3v3 / 5v5 / 8v8 / 10v10 · 首局手枪 · 赏金跨局买枪 · 全歼赢一局 · 先赢 3 回合": {
+  "en": "3v3 / 5v5 / 8v8 / 10v10 · pistol first round · bounty buys guns across rounds · wipe the enemy to win a round · first to win 3 rounds",
+  "es": "3v3 / 5v5 / 8v8 / 10v10 · primera ronda con pistolas · el botín compra armas entre rondas · elimina al enemigo para ganar la ronda · gana quien logre 3 rondas"
+ },
+ "快速装填": {
+  "en": "Quick Reload",
+  "es": "Recarga rápida"
+ },
+ "你的换弹时间 −10%，最多 −30%": {
+  "en": "Your reload time -10%, up to -30%",
+  "es": "Tu tiempo de recarga -10%, hasta -30%"
+ },
+ "加固护甲": {
+  "en": "Reinforced Armor",
+  "es": "Blindaje reforzado"
+ },
+ "全队波间护甲 +15，最高 95": {
+  "en": "Team armor +15 between waves, max 95",
+  "es": "Blindaje del equipo +15 entre oleadas, máx. 95"
+ },
+ "战斗急救": {
+  "en": "Combat First Aid",
+  "es": "Primeros auxilios"
+ },
+ "你每次击杀恢复 6 生命，最高 18": {
+  "en": "You heal 6 HP per kill, up to 18",
+  "es": "Recuperas 6 de vida por baja, hasta 18"
+ },
+ "你": {
+  "en": "You",
+  "es": "Tú"
+ },
+ "队友": {
+  "en": "Teammate",
+  "es": "Compañero"
+ },
+ "对手": {
+  "en": "Enemy",
+  "es": "Enemigo"
+ },
+ "竞赛者": {
+  "en": "Racer",
+  "es": "Competidor"
+ },
+ "已进入匕首决胜": {
+  "en": "Knife finale begins",
+  "es": "Comienza el final a cuchillo"
+ },
+ "据点耐久耗尽": {
+  "en": "Stronghold durability depleted",
+  "es": "La resistencia del punto se agotó"
+ },
+ "防守小队全员阵亡": {
+  "en": "The defending squad is down",
+  "es": "Todo el equipo defensor ha caído"
+ },
+ "八波攻势全部击退": {
+  "en": "All 8 waves repelled",
+  "es": "Las 8 oleadas fueron repelidas"
+ },
+ "未能在 210 秒内击退本波攻势": {
+  "en": "Failed to repel this wave within 210 seconds",
+  "es": "No se repelió esta oleada en 210 segundos"
+ },
+ "红方已被全歼": {
+  "en": "Red team eliminated",
+  "es": "El equipo rojo ha sido eliminado"
+ },
+ "蓝方已被全歼": {
+  "en": "Blue team eliminated",
+  "es": "El equipo azul ha sido eliminado"
+ },
+ "双方同时全灭，本回合平局": {
+  "en": "Both teams wiped out, round draw",
+  "es": "Ambos equipos eliminados, ronda en empate"
+ },
+ "全部人质已安全抵达救援区": {
+  "en": "All hostages reached the rescue zone safely",
+  "es": "Todos los rehenes llegaron a salvo a la zona de rescate"
+ },
+ "救援时间耗尽，人质未全部获救": {
+  "en": "Time ran out, not all hostages rescued",
+  "es": "Se acabó el tiempo, no se rescató a todos los rehenes"
+ },
+ "C4 成功引爆": {
+  "en": "Target successfully bombed",
+  "es": "Objetivo destruido con éxito"
+ },
+ "C4 已成功拆除": {
+  "en": "The bomb has been defused",
+  "es": "La bomba ha sido desactivada"
+ },
+ "恐怖分子全部被消灭": {
+  "en": "All Terrorists eliminated",
+  "es": "Todos los terroristas han sido eliminados"
+ },
+ "时间耗尽，恐怖分子未能安放炸弹": {
+  "en": "Time ran out, the Terrorists failed to plant the bomb",
+  "es": "Se acabó el tiempo, los terroristas no colocaron la bomba"
+ },
+ "自杀": {
+  "en": "Suicide",
+  "es": "Suicidio"
+ },
+ "误杀队友的处罚": {
+  "en": "Team-kill penalty",
+  "es": "Penalización por matar a un compañero"
+ },
+ "炸弹爆炸": {
+  "en": "Bomb exploded",
+  "es": "Bomba explotada"
+ },
+ "自己的手雷": {
+  "en": "own grenade",
+  "es": "su propia granada"
+ },
+ "开局的地图没装上，改用沙漠旧城": {
+  "en": "The starting map failed to load, using Desert Town instead",
+  "es": "El mapa inicial no se pudo cargar, se usa Desert Town"
+ },
+ "服务器换了地图，正在加载…": {
+  "en": "The server changed maps, loading...",
+  "es": "El servidor cambió de mapa, cargando..."
+ },
+ "服务器换了地图": {
+  "en": "The server changed maps",
+  "es": "El servidor cambió de mapa"
+ },
+ "猴岛行动三维战场": {
+  "en": "Houdao Fire 3D battlefield",
+  "es": "Campo de batalla 3D de Houdao Fire"
+ },
+ "当前浏览器未能启用 WebGL，请使用新版 Chrome 或 Safari，并开启硬件加速。": {
+  "en": "This browser could not enable WebGL. Use a recent Chrome or Safari and turn on hardware acceleration.",
+  "es": "Este navegador no pudo activar WebGL. Usa una versión reciente de Chrome o Safari y activa la aceleración por hardware."
+ },
+ "正在准备作战资源…": {
+  "en": "Preparing combat resources...",
+  "es": "Preparando los recursos de combate..."
+ },
+ "正在初始化物理引擎…": {
+  "en": "Initializing physics engine...",
+  "es": "Iniciando el motor de física..."
+ },
+ "正在加载第一人称手臂…": {
+  "en": "Loading first-person arms...",
+  "es": "Cargando los brazos en primera persona..."
+ },
+ "正在准备画面…": {
+  "en": "Preparing graphics...",
+  "es": "Preparando los gráficos..."
+ },
+ "着色器预热：有模型没造出来": {
+  "en": "Shader warm-up: a model was not built",
+  "es": "Precalentamiento de shaders: un modelo no se creó"
+ },
+ "着色器预热没有做完": {
+  "en": "Shader warm-up did not finish",
+  "es": "El precalentamiento de shaders no terminó"
+ },
+ "竖屏": {
+  "en": "portrait",
+  "es": "vertical"
+ },
+ "尚未启用": {
+  "en": "Not enabled yet",
+  "es": "Aún no activado"
+ },
+ "焦点": {
+  "en": "focus",
+  "es": "foco"
+ },
+ "失去焦点": {
+  "en": "focus lost",
+  "es": "foco perdido"
+ },
+ "切到后台": {
+  "en": "switched to background",
+  "es": "pasó a segundo plano"
+ },
+ "窗口失去焦点": {
+  "en": "window lost focus",
+  "es": "la ventana perdió el foco"
+ },
+ "鼠标被释放": {
+  "en": "mouse released",
+  "es": "ratón liberado"
+ },
+ "显卡画面中断": {
+  "en": "GPU rendering interrupted",
+  "es": "Renderizado de la GPU interrumpido"
+ },
+ "画面连接中断，请刷新重试": {
+  "en": "Graphics connection lost, please refresh and retry",
+  "es": "Se perdió la conexión gráfica, actualiza la página e inténtalo de nuevo"
+ },
+ "开发验证": {
+  "en": "Dev check",
+  "es": "Prueba de desarrollo"
+ },
+ "商店快捷键验证": {
+  "en": "Shop hotkey check",
+  "es": "Prueba de atajos de la tienda"
+ },
+ "战斗画面": {
+  "en": "Combat view",
+  "es": "Vista de combate"
+ },
+ "人物画面": {
+  "en": "Character view",
+  "es": "Vista de personaje"
+ },
+ "倒地画面": {
+  "en": "Downed view",
+  "es": "Vista de caída"
+ },
+ "换弹画面": {
+  "en": "Reload view",
+  "es": "Vista de recarga"
+ },
+ "爆炸画面": {
+  "en": "Explosion view",
+  "es": "Vista de explosión"
+ },
+ "结算画面": {
+  "en": "Results view",
+  "es": "Vista de resultados"
+ },
+ "观战画面": {
+  "en": "Spectator view",
+  "es": "Vista de espectador"
+ },
+ "菜单画面": {
+  "en": "Menu view",
+  "es": "Vista de menú"
+ },
+ "目标：安放 C4": {
+  "en": "Objective: plant C4",
+  "es": "Objetivo: plantar C4"
+ },
+ "目标：拆除 C4": {
+  "en": "Objective: defuse C4",
+  "es": "Objetivo: desactivar C4"
+ },
+ "验证：军备胜利": {
+  "en": "Check: arms race win",
+  "es": "Prueba: victoria de carrera de armamentos"
+ },
+ "验证：守卫强化": {
+  "en": "Check: guard upgrade",
+  "es": "Prueba: mejora del guardia"
+ },
+ "验证：守卫通关": {
+  "en": "Check: guard stage clear",
+  "es": "Prueba: nivel de guardia superado"
+ },
+ "验证：据点失守": {
+  "en": "Check: stronghold lost",
+  "es": "Prueba: base perdida"
+ },
+ "音效试听": {
+  "en": "Sound preview",
+  "es": "Prueba de sonido"
+ },
+ "雪地 / 寒星试听": {
+  "en": "Snow / Frost Star preview",
+  "es": "Prueba de nieve / Estrella"
+ },
+ "冻结 / 继续": {
+  "en": "Freeze / Resume",
+  "es": "Congelar / Continuar"
+ },
+ "行走稳枪验证": {
+  "en": "Walking weapon steadiness check",
+  "es": "Prueba de estabilidad del arma al caminar"
+ },
+ "切枪动画验证": {
+  "en": "Weapon switch animation check",
+  "es": "Prueba de animación de cambio de arma"
+ },
+ "切枪验证进行中": {
+  "en": "Weapon switch check in progress",
+  "es": "Prueba de cambio de arma en curso"
+ },
+ "动作验证进行中": {
+  "en": "Action check in progress",
+  "es": "Prueba de acciones en curso"
+ },
+ "步行 / 跑步验证": {
+  "en": "Walk / run check",
+  "es": "Prueba de caminar / correr"
+ },
+ "刀姿动作验证": {
+  "en": "Knife pose check",
+  "es": "Prueba de postura con cuchillo"
+ },
+ "左手屈伸验证": {
+  "en": "Left-hand flex check",
+  "es": "Prueba de flexión de la mano izquierda"
+ },
+ "部位伤害实射验证": {
+  "en": "Hit-location damage check",
+  "es": "Prueba de daño por zona de impacto"
+ },
+ "部位实射验证进行中": {
+  "en": "Hit-location check in progress",
+  "es": "Prueba de zonas de impacto en curso"
+ },
+ "战术演练（观战）": {
+  "en": "Tactical drill (spectate)",
+  "es": "Ejercicio táctico (espectador)"
+ },
+ "自动对局自检": {
+  "en": "Auto match self-test",
+  "es": "Autotest de partida automática"
+ },
+ "多指输入自检": {
+  "en": "Multi-touch input self-test",
+  "es": "Autotest de entrada multitáctil"
+ },
+ "全屏瞄准自检": {
+  "en": "Full-screen aim self-test",
+  "es": "Autotest de apuntado en pantalla completa"
+ },
+ "验证：30fps 触控安放": {
+  "en": "Check: 30fps touch plant",
+  "es": "Prueba: plantar con táctil a 30 fps"
+ },
+ "验证：30fps 触控拆除": {
+  "en": "Check: 30fps touch defuse",
+  "es": "Prueba: desactivar con táctil a 30 fps"
+ },
+ "验证：触控松手取消": {
+  "en": "Check: touch release cancel",
+  "es": "Prueba: cancelar al soltar el táctil"
+ },
+ "中弹效果本地预览": {
+  "en": "Hit effect local preview",
+  "es": "Vista previa local del efecto de impacto"
+ },
+ "中弹效果 · 本地预览": {
+  "en": "Hit effect · local preview",
+  "es": "Efecto de impacto · vista previa local"
+ },
+ "点击试听并播放；定格可检查血花形态。使用与实战相同的命中反馈。": {
+  "en": "Click to hear and play; freeze to inspect the blood splatter. Uses the same hit feedback as real matches.",
+  "es": "Haz clic para oír y reproducir; congela para revisar la forma de la sangre. Usa la misma respuesta de impacto que en las partidas reales."
+ },
+ "进入正常对局试玩": {
+  "en": "Try a normal match",
+  "es": "Probar una partida normal"
+ },
+ "命中身体": {
+  "en": "Body hit",
+  "es": "Impacto en el cuerpo"
+ },
+ "命中头部": {
+  "en": "Headshot",
+  "es": "Disparo a la cabeza"
+ },
+ "自己中枪": {
+  "en": "Self hit",
+  "es": "Impacto propio"
+ },
+ "定格血花": {
+  "en": "Freeze blood splatter",
+  "es": "Congelar sangre"
+ },
+ "正在进入房间": {
+  "en": "Entering room",
+  "es": "Entrando en la sala"
+ },
+ "正在加载地图…": {
+  "en": "Loading map...",
+  "es": "Cargando mapa..."
+ },
+ "地图加载好了，正在进入对战…": {
+  "en": "Map loaded, joining the match...",
+  "es": "Mapa cargado, entrando en la partida..."
+ },
+ "进不了服务器": {
+  "en": "Can't join the server",
+  "es": "No se puede entrar al servidor"
+ },
+ "background:#e9b45f;color:#14110d\">再试一次": {
+  "en": "Try again",
+  "es": "Reintentar"
+ },
+ "background:#2c332d;color:#f1ece1;border:1px solid #4a5248\">检查网络": {
+  "en": "Check network",
+  "es": "Revisar la red"
+ },
+ "color:#b9b2a3\">玩单机": {
+  "en": "Play offline",
+  "es": "Jugar sin conexión"
+ },
+ "（服务器代码": {
+  "en": "(server code",
+  "es": "(código del servidor"
+ },
+ "正在进入「": {
+  "en": "Entering",
+  "es": "Entrando en"
+ },
+ "联机": {
+  "en": "Online",
+  "es": "En línea"
+ },
+ "进入": {
+  "en": "Join",
+  "es": "Entrar"
+ },
+ "服务器代码": {
+  "en": "Server code",
+  "es": "Código del servidor"
+ },
+ "文件从服主直传 · 已缓存在这台设备上": {
+  "en": "Files sent directly from the host · cached on this device",
+  "es": "Archivos enviados directamente por el anfitrión · guardados en este dispositivo"
+ },
+ "开发验证 · 离线缓存使用正式入口": {
+  "en": "Dev check · offline cache uses the official entry",
+  "es": "Prueba de desarrollo · la caché sin conexión usa la entrada oficial"
+ },
+ "局域网试玩 · 离线安装需 HTTPS": {
+  "en": "LAN trial · offline install needs HTTPS",
+  "es": "Prueba en red local · la instalación sin conexión requiere HTTPS"
+ },
+ "正在缓存离线资源…": {
+  "en": "Caching offline resources...",
+  "es": "Guardando recursos sin conexión..."
+ },
+ "核心资源离线就绪 · 可添加到主屏幕": {
+  "en": "Core resources ready offline · can be added to the home screen",
+  "es": "Recursos principales listos sin conexión · se puede añadir a la pantalla de inicio"
+ },
+ "新版本已缓存 · 重新打开游戏即可更新": {
+  "en": "New version cached · reopen the game to update",
+  "es": "Nueva versión guardada · vuelve a abrir el juego para actualizar"
+ },
+ "缓存未完成 · 当前仍可在线试玩": {
+  "en": "Caching incomplete · you can still play online",
+  "es": "Guardado incompleto · aún puedes jugar en línea"
+ },
+ "正在连接": {
+  "en": "Connecting",
+  "es": "Conectando"
+ },
+ "已连接 ·": {
+  "en": "Connected ·",
+  "es": "Conectado ·"
+ },
+ "已连接 · 房间": {
+  "en": "Connected · room",
+  "es": "Conectado · sala"
+ },
+ "欢迎来到": {
+  "en": "Welcome to",
+  "es": "Bienvenido a"
+ },
+ "连着 5 秒没有收到快照": {
+  "en": "No snapshot received for 5 seconds",
+  "es": "No se recibió ningún estado durante 5 segundos"
+ },
+ "。你这边没问到自己对外的地址，这个网络可能拦了 UDP（公司、学校的网络常见），换一个网络再试": {
+  "en": ". Couldn't find your own outside address; this network may be blocking UDP (common on company and school networks). Try another network",
+  "es": ". No se pudo obtener tu dirección externa; esta red puede estar bloqueando UDP (es habitual en redes de empresas y escuelas). Prueba con otra red"
+ },
+ "。你这边的网络每连一个地方就换一个端口，直连打不通：手机或电脑上开着 VPN、代理、加速器的话，关掉再试": {
+  "en": ". Your network uses a different port for each destination, so a direct connection can't be made: if you have a VPN, proxy or accelerator on your phone or computer, turn it off and try again",
+  "es": ". Tu red usa un puerto distinto para cada destino, así que no se puede hacer la conexión directa: si tienes una VPN, un proxy o un acelerador en el móvil o el ordenador, desactívalo y prueba de nuevo"
+ },
+ "。直连没打通，换一个网络再试（比如手机流量和 Wi-Fi 互换）": {
+  "en": ". The direct connection failed. Try another network (for example swap between mobile data and Wi-Fi)",
+  "es": ". La conexión directa falló. Prueba con otra red (por ejemplo, cambia entre datos móviles y Wi-Fi)"
+ },
+ "连不上对局服务器（": {
+  "en": "Cannot reach the match server (",
+  "es": "No se puede conectar con el servidor de la partida ("
+ },
+ "秒没有回应）": {
+  "en": "s with no response)",
+  "es": "s sin respuesta)"
+ },
+ "可靠通道关了": {
+  "en": "Reliable channel closed",
+  "es": "El canal fiable se cerró"
+ },
+ "连接状态变成": {
+  "en": "Connection state changed to",
+  "es": "El estado de la conexión cambió a"
+ },
+ "，请输入密码：": {
+  "en": ", enter the password:",
+  "es": ", introduce la contraseña:"
+ },
+ "对局服务器拒绝了连接（": {
+  "en": "The match server refused the connection (",
+  "es": "El servidor de la partida rechazó la conexión ("
+ },
+ "换地图的时候连接又断了": {
+  "en": "Connection dropped again during the map change",
+  "es": "La conexión se cortó otra vez al cambiar de mapa"
+ },
+ "（浏览器不给看）": {
+  "en": "(the browser won't show it)",
+  "es": "(el navegador no lo muestra)"
+ },
+ "↔ 服务器": {
+  "en": "↔ server",
+  "es": "↔ servidor"
+ },
+ "[net] 判定断线：": {
+  "en": "[net] Disconnect detected:",
+  "es": "[net] Desconexión detectada:"
+ },
+ "服务器换了地图或者模式，正在重新进服…": {
+  "en": "The server changed map or mode, rejoining...",
+  "es": "El servidor cambió de mapa o modo, volviendo a entrar..."
+ },
+ "和服务器的连接断了，正在重连（第": {
+  "en": "Lost connection to the server, reconnecting (attempt",
+  "es": "Se perdió la conexión con el servidor, reconectando (intento"
+ },
+ "次尝试）…": {
+  "en": ")...",
+  "es": ")..."
+ },
+ "已重新连上 ·": {
+  "en": "Reconnected ·",
+  "es": "Reconectado ·"
+ },
+ "房间": {
+  "en": "Room",
+  "es": "Sala"
+ },
+ "（新的一局）": {
+  "en": "(new round)",
+  "es": "(nueva partida)"
+ },
+ "（回到原来的位置）": {
+  "en": "(back to your old spot)",
+  "es": "(de vuelta en tu posición anterior)"
+ },
+ "（原来的位置没有了，重新进的房间）": {
+  "en": "(your old spot is gone, rejoined the room)",
+  "es": "(tu posición anterior ya no existe, has vuelto a entrar en la sala)"
+ },
+ "连接失败：": {
+  "en": "Connection failed:",
+  "es": "Error de conexión:"
+ },
+ "，不再重连": {
+  "en": ", will not reconnect",
+  "es": ", no se volverá a conectar"
+ },
+ "现在没有连着服务器": {
+  "en": "Not connected to a server right now",
+  "es": "Ahora no estás conectado a ningún servidor"
+ },
+ "，这个窗口不再重连": {
+  "en": ", this window will not reconnect",
+  "es": ", esta ventana no se volverá a conectar"
+ },
+ "调试：本机主动断开": {
+  "en": "Debug: disconnected locally on purpose",
+  "es": "Depuración: desconexión local intencionada"
+ },
+ "此浏览器未提供 Web Audio": {
+  "en": "This browser does not provide Web Audio",
+  "es": "Este navegador no ofrece Web Audio"
+ },
+ "浏览器尚未允许声音播放，请轻触开启声音": {
+  "en": "The browser hasn't allowed sound yet, tap to enable it",
+  "es": "El navegador aún no permite el sonido, toca para activarlo"
+ },
+ "声音上下文仍为": {
+  "en": "Audio context is still",
+  "es": "El contexto de audio sigue en"
+ },
+ "浏览器不支持声音": {
+  "en": "Browser doesn't support sound",
+  "es": "El navegador no admite sonido"
+ },
+ "请使用较新的 Safari 或 Chrome": {
+  "en": "Please use a recent Safari or Chrome",
+  "es": "Usa una versión reciente de Safari o Chrome"
+ },
+ "声音已静音": {
+  "en": "Sound is muted",
+  "es": "El sonido está silenciado"
+ },
+ "调高游戏音量即可恢复，试听不会改变静音设置": {
+  "en": "Raise the game volume to restore it; previewing won't change the mute setting",
+  "es": "Sube el volumen del juego para restaurarlo; la prueba no cambia el silencio"
+ },
+ "声音初始化失败": {
+  "en": "Sound initialization failed",
+  "es": "Error al iniciar el sonido"
+ },
+ "轻触开启声音": {
+  "en": "Tap to enable sound",
+  "es": "Toca para activar el sonido"
+ },
+ "浏览器需要一次点击来启用音效": {
+  "en": "The browser needs one click to enable sound",
+  "es": "El navegador necesita un clic para activar el sonido"
+ },
+ "声音已暂停": {
+  "en": "Sound paused",
+  "es": "Sonido en pausa"
+ },
+ "返回游戏后轻触继续": {
+  "en": "Tap to resume after returning to the game",
+  "es": "Toca para continuar al volver al juego"
+ },
+ "轻触恢复声音": {
+  "en": "Tap to restore sound",
+  "es": "Toca para restaurar el sonido"
+ },
+ "浏览器声音状态：": {
+  "en": "Browser audio state:",
+  "es": "Estado del audio del navegador:"
+ },
+ "正在准备声音": {
+  "en": "Preparing sound",
+  "es": "Preparando el sonido"
+ },
+ "已加载": {
+  "en": "Loaded",
+  "es": "Cargados"
+ },
+ "个声音": {
+  "en": "sounds",
+  "es": "sonidos"
+ },
+ "部分声音未加载": {
+  "en": "Some sounds failed to load",
+  "es": "Algunos sonidos no se cargaron"
+ },
+ "下载失败": {
+  "en": "download failed",
+  "es": "descarga fallida"
+ },
+ "解码失败": {
+  "en": "decode failed",
+  "es": "decodificación fallida"
+ },
+ "，轻触重试": {
+  "en": ", tap to retry",
+  "es": ", toca para reintentar"
+ },
+ "正在试听声音": {
+  "en": "Previewing sounds",
+  "es": "Probando los sonidos"
+ },
+ "环境 → 枪声 → 换弹 → 手雷 → 战术语音": {
+  "en": "Ambience → gunfire → reload → grenade → tactical voice",
+  "es": "Ambiente → disparos → recarga → granada → voz táctica"
+ },
+ "声音已就绪": {
+  "en": "Sound ready",
+  "es": "Sonido listo"
+ },
+ "战斗声音随游戏暂停": {
+  "en": "Combat sounds pause with the game",
+  "es": "Los sonidos de combate se pausan con el juego"
+ },
+ "声音已开启": {
+  "en": "Sound on",
+  "es": "Sonido activado"
+ },
+ "环境、枪械与脚步已就绪": {
+  "en": "Ambience, weapons and footsteps ready",
+  "es": "Ambiente, armas y pasos listos"
+ },
+ "菜单音乐与环境声已就绪": {
+  "en": "Menu music and ambience ready",
+  "es": "Música del menú y ambiente listos"
+ },
+ "人质模型缺少": {
+  "en": "Hostage model is missing",
+  "es": "Al modelo del rehén le falta"
+ },
+ "动画": {
+  "en": "animation",
+  "es": "animación"
+ },
+ "的清单下载失败：HTTP": {
+  "en": "manifest download failed: HTTP",
+  "es": "error al descargar el manifiesto: HTTP"
+ },
+ "的地图格式不认识": {
+  "en": "map format not recognized",
+  "es": "formato de mapa no reconocido"
+ },
+ "新人物缺少 IK 关节：": {
+  "en": "New character is missing IK joints:",
+  "es": "Al nuevo personaje le faltan articulaciones IK:"
+ },
+ "动画来源缺少 TPose，不能安全适配绑定姿态": {
+  "en": "Animation source lacks a TPose, can't safely fit the bind pose",
+  "es": "A la fuente de animación le falta una TPose, no se puede ajustar la pose de enlace con seguridad"
+ },
+ "动画来源缺少": {
+  "en": "Animation source is missing",
+  "es": "A la fuente de animación le falta"
+ },
+ "特警（原创）": {
+  "en": "SWAT (original)",
+  "es": "SWAT (original)"
+ },
+ "手机 · 建议横屏": {
+  "en": "Phone · landscape recommended",
+  "es": "Móvil · se recomienda en horizontal"
+ },
+ "左下摇杆移动，右侧空白处滑动瞄准。按住开火按钮射击，也可边拖动边瞄准；「精瞄」降低瞄准速度。": {
+  "en": "Move with the joystick at bottom left and swipe on the empty area on the right to aim. Hold the fire button to shoot, and you can aim while dragging; Fine Aim lowers aiming speed.",
+  "es": "Muévete con el joystick de abajo a la izquierda y desliza por la zona libre de la derecha para apuntar. Mantén pulsado el botón de disparo para disparar; también puedes apuntar mientras arrastras. Puntería fina reduce la velocidad de apuntado."
+ },
+ "换弹、切枪、手雷、蹲伏使用屏幕按钮；靠近目标后按住「目标」安放或拆除炸弹。": {
+  "en": "Use the on-screen buttons to reload, switch weapons, throw grenades and duck. Near the objective, hold Objective to plant or defuse the bomb.",
+  "es": "Usa los botones de la pantalla para recargar, cambiar de arma, lanzar granadas y agacharte. Cerca del objetivo, mantén pulsado Objetivo para plantar o desactivar la bomba."
+ },
+ "电脑 · 键鼠操作": {
+  "en": "PC · keyboard and mouse",
+  "es": "PC · teclado y ratón"
+ },
+ "WASD 移动，鼠标瞄准，左键开火，右键开镜 / 刺。R 换弹，1 主武器、2 手枪、3 匕首、4 手雷、5 C4，Q 上一把，G 丢枪。空格跳跃，Ctrl 蹲下，Shift 静步。B 购买，E 拆弹，Tab 计分板，Esc 暂停。": {
+  "en": "WASD to move, mouse to aim, left click to fire, right click to scope / stab. R reloads, 1 primary weapon, 2 pistol, 3 knife, 4 grenade, 5 C4, Q last weapon, G drops weapon. Space jumps, Ctrl ducks, Shift walks. B buy, E defuse, Tab scoreboard, Esc pause.",
+  "es": "WASD para moverte, ratón para apuntar, clic izquierdo para disparar, clic derecho para mirilla / apuñalar. R recarga, 1 arma principal, 2 pistola, 3 cuchillo, 4 granada, 5 C4, Q última arma, G soltar arma. Espacio salta, Ctrl agacharse, Shift caminar. B comprar, E desactivar, Tab marcador, Esc pausa."
+ },
+ "关闭": {
+  "en": "Off",
+  "es": "Desactivado"
+ },
+ "关闭弹窗": {
+  "en": "Close dialog",
+  "es": "Cerrar ventana"
+ },
+ "把猴岛行动分享给微信好友，或发布到朋友圈。": {
+  "en": "Share Houdao Fire with your WeChat friends, or post it to Moments.",
+  "es": "Comparte Houdao Fire con tus amigos de WeChat o publícalo en Momentos."
+ },
+ "微信好友": {
+  "en": "WeChat friends",
+  "es": "Amigos de WeChat"
+ },
+ "朋友圈": {
+  "en": "Moments",
+  "es": "Momentos"
+ },
+ "请选择分享方式。": {
+  "en": "Choose how to share.",
+  "es": "Elige cómo compartir."
+ },
+ "游戏链接": {
+  "en": "Game link",
+  "es": "Enlace del juego"
+ },
+ "复制游戏链接": {
+  "en": "Copy game link",
+  "es": "Copiar enlace del juego"
+ },
+ "点击微信右上角「…」，选择「发送给朋友」，再选择好友发送。": {
+  "en": "Tap \"...\" at the top right of WeChat, choose \"Send to Friends\", then pick a friend.",
+  "es": "Toca \"...\" arriba a la derecha en WeChat, elige \"Enviar a amigos\" y luego elige a un amigo."
+ },
+ "点击微信右上角「…」，选择「分享到朋友圈」，编辑后发布。": {
+  "en": "Tap \"...\" at the top right of WeChat, choose \"Share to Moments\", then edit and post.",
+  "es": "Toca \"...\" arriba a la derecha en WeChat, elige \"Compartir en Momentos\", edita y publica."
+ },
+ "复制下方游戏链接，打开微信，粘贴到好友聊天中发送。": {
+  "en": "Copy the game link below, open WeChat and paste it into a friend's chat to send.",
+  "es": "Copia el enlace del juego de abajo, abre WeChat y pégalo en el chat de un amigo para enviarlo."
+ },
+ "复制下方游戏链接，先在微信聊天中打开，再点右上角「…」→「分享到朋友圈」。": {
+  "en": "Copy the game link below, open it in a WeChat chat first, then tap \"...\" at the top right → \"Share to Moments\".",
+  "es": "Copia el enlace del juego de abajo, ábrelo primero en un chat de WeChat y luego toca \"...\" arriba a la derecha → \"Compartir en Momentos\"."
+ },
+ "链接已复制，请到微信继续分享。": {
+  "en": "Link copied. Continue sharing in WeChat.",
+  "es": "Enlace copiado. Sigue compartiendo en WeChat."
+ },
+ "自动复制不可用，请长按或选中上方链接复制。": {
+  "en": "Auto-copy is unavailable. Long-press or select the link above to copy it.",
+  "es": "La copia automática no está disponible. Mantén pulsado o selecciona el enlace de arriba para copiarlo."
+ },
+ "分享到微信": {
+  "en": "Share to WeChat",
+  "es": "Compartir en WeChat"
+ },
+ "等待横屏": {
+  "en": "Waiting for landscape",
+  "es": "Esperando orientación horizontal"
+ },
+ "仅开镜模式：等待开镜 / 精瞄": {
+  "en": "Scope-only mode: waiting for scope / fine aim",
+  "es": "Solo con mirilla: esperando mirilla / puntería fina"
+ },
+ "游戏中": {
+  "en": "In game",
+  "es": "En juego"
+ },
+ "陀螺仪已关闭": {
+  "en": "Gyroscope off",
+  "es": "Giroscopio desactivado"
+ },
+ "启用后转动手机微调瞄准；触屏操控仍可使用。": {
+  "en": "Once enabled, tilt your phone to fine-tune your aim; touch controls still work.",
+  "es": "Una vez activado, inclina el móvil para afinar la puntería; los controles táctiles siguen funcionando."
+ },
+ "等待传感器授权": {
+  "en": "Waiting for sensor permission",
+  "es": "Esperando permiso del sensor"
+ },
+ "点击“启用陀螺仪”，在 Safari 弹窗中允许运动与方向访问。": {
+  "en": "Tap \"Enable gyroscope\" and allow motion and orientation access in the Safari prompt.",
+  "es": "Toca \"Activar giroscopio\" y permite el acceso a movimiento y orientación en la ventana de Safari."
+ },
+ "正在请求权限": {
+  "en": "Requesting permission",
+  "es": "Solicitando permiso"
+ },
+ "请允许运动与方向访问；若内置浏览器没有弹窗，请在 Safari 中打开。": {
+  "en": "Allow motion and orientation access; if the in-app browser shows no prompt, open the game in Safari.",
+  "es": "Permite el acceso a movimiento y orientación; si el navegador integrado no muestra ninguna ventana, abre el juego en Safari."
+ },
+ "传感器权限被拒绝": {
+  "en": "Sensor permission denied",
+  "es": "Permiso del sensor denegado"
+ },
+ "请在 Safari 重新打开并允许访问。若不再弹窗，请检查该网站的运动与方向权限后重试。": {
+  "en": "Reopen in Safari and allow access. If the prompt no longer appears, check this site's motion and orientation permission and try again.",
+  "es": "Vuelve a abrir en Safari y permite el acceso. Si ya no aparece la ventana, revisa el permiso de movimiento y orientación de este sitio e inténtalo de nuevo."
+ },
+ "传感器授权失败": {
+  "en": "Sensor authorization failed",
+  "es": "Falló la autorización del sensor"
+ },
+ "请用原生 Safari 打开 HTTPS 游戏网址后重试；微信、抖音等内置浏览器可能不开放传感器。": {
+  "en": "Open the HTTPS game address in native Safari and try again; in-app browsers such as WeChat or Douyin may not expose sensors.",
+  "es": "Abre la dirección HTTPS del juego en Safari y vuelve a intentarlo; los navegadores integrados como WeChat o Douyin pueden no dar acceso a los sensores."
+ },
+ "需要 HTTPS": {
+  "en": "HTTPS required",
+  "es": "Se requiere HTTPS"
+ },
+ "当前连接不安全。请点击下方 HTTPS 游戏入口，再启用陀螺仪。": {
+  "en": "This connection is not secure. Tap the HTTPS game link below, then enable the gyroscope.",
+  "es": "Esta conexión no es segura. Toca el enlace HTTPS del juego de abajo y luego activa el giroscopio."
+ },
+ "浏览器不支持传感器": {
+  "en": "Browser does not support sensors",
+  "es": "El navegador no admite sensores"
+ },
+ "请用手机原生 Safari 或 Chrome 打开；内置浏览器可能屏蔽运动与方向接口。": {
+  "en": "Open in your phone's native Safari or Chrome; in-app browsers may block the motion and orientation API.",
+  "es": "Ábrelo en Safari o Chrome nativos del móvil; los navegadores integrados pueden bloquear la API de movimiento y orientación."
+ },
+ "等待传感器数据": {
+  "en": "Waiting for sensor data",
+  "es": "Esperando datos del sensor"
+ },
+ "握稳后轻轻转动手机。可展开“传感器诊断”查看事件和原始数值；在菜单中不会转动游戏视角。": {
+  "en": "Hold steady and rotate your phone gently. Expand \"Sensor diagnostics\" to see events and raw values; menus do not rotate the game view.",
+  "es": "Sujeta firme el móvil y gíralo con suavidad. Despliega \"Diagnóstico del sensor\" para ver eventos y valores sin procesar; en los menús la vista del juego no gira."
+ },
+ "已关闭": {
+  "en": "Off",
+  "es": "Desactivado"
+ },
+ "页面在后台": {
+  "en": "Page in background",
+  "es": "Página en segundo plano"
+ },
+ "菜单 / 暂停，不控制视角": {
+  "en": "Menu / paused, view not controlled",
+  "es": "Menú / pausa, la vista no se controla"
+ },
+ "陀螺仪已归零": {
+  "en": "Gyroscope reset",
+  "es": "Giroscopio restablecido"
+ },
+ "以当前握持姿势重新建立转动基准，停止转动即可保持瞄准。": {
+  "en": "The rotation baseline is re-set to your current grip. Stop rotating to hold your aim.",
+  "es": "Se restablece la referencia de giro con tu posición actual. Deja de girar para mantener la puntería."
+ },
+ "陀螺仪可用 · 角速度": {
+  "en": "Gyroscope available · angular rate",
+  "es": "Giroscopio disponible · velocidad angular"
+ },
+ "陀螺仪可用 · 姿态回退": {
+  "en": "Gyroscope available · orientation fallback",
+  "es": "Giroscopio disponible · modo de orientación"
+ },
+ "转动手机微调瞄准；进入游戏后生效。横屏、归零、暂停恢复时重新记录基准，不会突然跳转。": {
+  "en": "Rotate your phone to fine-tune aim; takes effect in game. The baseline is re-recorded on landscape, reset and resume from pause, so the view will not jump.",
+  "es": "Gira el móvil para afinar la puntería; funciona dentro de la partida. La referencia se vuelve a registrar al cambiar a horizontal, al restablecer y al reanudar tras la pausa, así que la vista no dará saltos."
+ },
+ "未收到有效传感器数据": {
+  "en": "No valid sensor data received",
+  "es": "No se recibieron datos válidos del sensor"
+ },
+ "收到事件，但没有可用转动数据。请展开诊断检查数值；在手机 Safari 中重新允许权限。": {
+  "en": "Events received, but no usable rotation data. Expand diagnostics to check the values; allow the permission again in Safari on your phone.",
+  "es": "Se recibieron eventos, pero no hay datos de giro utilizables. Despliega el diagnóstico para revisar los valores; vuelve a permitir el permiso en Safari del móvil."
+ },
+ "没有收到传感器事件。请确认 HTTPS、允许权限，并用原生 Safari 打开；内置浏览器可能屏蔽传感器。": {
+  "en": "No sensor events received. Make sure you use HTTPS, allow the permission and open the game in native Safari; in-app browsers may block sensors.",
+  "es": "No se recibieron eventos del sensor. Comprueba que usas HTTPS, permite el permiso y abre el juego en Safari nativo; los navegadores integrados pueden bloquear los sensores."
+ },
+ "未申请": {
+  "en": "not requested",
+  "es": "no solicitado"
+ },
+ "无需弹窗": {
+  "en": "no prompt needed",
+  "es": "sin ventana de permiso"
+ },
+ "允许": {
+  "en": "allowed",
+  "es": "permitido"
+ },
+ "拒绝": {
+  "en": "denied",
+  "es": "denegado"
+ },
+ "请求失败": {
+  "en": "request failed",
+  "es": "solicitud fallida"
+ },
+ "无接口": {
+  "en": "no API",
+  "es": "sin API"
+ },
+ "HTTPS / 安全环境": {
+  "en": "HTTPS / secure context",
+  "es": "HTTPS / contexto seguro"
+ },
+ "HTTP / 不安全": {
+  "en": "HTTP / not secure",
+  "es": "HTTP / no seguro"
+ },
+ "角速度": {
+  "en": "Angular rate",
+  "es": "Velocidad angular"
+ },
+ "姿态回退": {
+  "en": "orientation fallback",
+  "es": "orientación (alternativa)"
+ },
+ "等待数据": {
+  "en": "waiting for data",
+  "es": "esperando datos"
+ },
+ "· 屏幕": {
+  "en": "· screen",
+  "es": "· pantalla"
+ },
+ "权限：运动": {
+  "en": "Permission: motion",
+  "es": "Permiso: movimiento"
+ },
+ "/ 姿态": {
+  "en": "/ orientation",
+  "es": "/ orientación"
+ },
+ "事件：运动": {
+  "en": "Events: motion",
+  "es": "Eventos: movimiento"
+ },
+ "· 有效": {
+  "en": "· valid",
+  "es": "· válidos"
+ },
+ "角速度 β": {
+  "en": "Angular rate β",
+  "es": "Velocidad angular β"
+ },
+ "姿态 α": {
+  "en": "Orientation α",
+  "es": "Orientación α"
+ },
+ "当前：": {
+  "en": "Current:",
+  "es": "Actual:"
+ },
+ "已应用": {
+  "en": "applied",
+  "es": "aplicado"
+ },
+ "次 · 上次转动": {
+  "en": "times · last rotation",
+  "es": "veces · último giro"
+ },
+ "刺击": {
+  "en": "Stab",
+  "es": "Estocada"
+ },
+ "关镜": {
+  "en": "Unscope",
+  "es": "Quitar mirilla"
+ },
+ "开镜": {
+  "en": "Scope",
+  "es": "Mirilla"
+ },
+ "退出精瞄": {
+  "en": "Exit fine aim",
+  "es": "Salir de puntería fina"
+ },
+ "精瞄": {
+  "en": "Aim",
+  "es": "Apuntar"
+ },
+ "· 狙击镜": {
+  "en": "· sniper scope",
+  "es": "· mirilla de francotirador"
+ },
+ "移动": {
+  "en": "Move",
+  "es": "Moverse"
+ },
+ "前进": {
+  "en": "Move forward",
+  "es": "Avanzar"
+ },
+ "后退": {
+  "en": "Move back",
+  "es": "Retroceder"
+ },
+ "向左转": {
+  "en": "Turn left",
+  "es": "Girar a la izquierda"
+ },
+ "向右转": {
+  "en": "Turn right",
+  "es": "Girar a la derecha"
+ },
+ "向左平移": {
+  "en": "Strafe left",
+  "es": "Desplazarse a la izquierda"
+ },
+ "向右平移": {
+  "en": "Strafe right",
+  "es": "Desplazarse a la derecha"
+ },
+ "静步": {
+  "en": "Walk",
+  "es": "Caminar"
+ },
+ "跳跃": {
+  "en": "Jump",
+  "es": "Saltar"
+ },
+ "蹲下": {
+  "en": "Crouch",
+  "es": "Agacharse"
+ },
+ "抬头": {
+  "en": "Look up",
+  "es": "Mirar arriba"
+ },
+ "低头": {
+  "en": "Look down",
+  "es": "Mirar abajo"
+ },
+ "视角回正": {
+  "en": "Center view",
+  "es": "Centrar vista"
+ },
+ "平移修饰键（按住时转身键改成平移）": {
+  "en": "Strafe modifier (while held, turn keys strafe)",
+  "es": "Modificador de desplazamiento (al mantenerlo, las teclas de giro desplazan)"
+ },
+ "通讯": {
+  "en": "Communication",
+  "es": "Comunicación"
+ },
+ "语音": {
+  "en": "Voice",
+  "es": "Voz"
+ },
+ "聊天": {
+  "en": "Chat message",
+  "es": "Mensaje de chat"
+ },
+ "队伍聊天": {
+  "en": "Team message",
+  "es": "Mensaje de equipo"
+ },
+ "菜单": {
+  "en": "Menus",
+  "es": "Menús"
+ },
+ "购买菜单": {
+  "en": "Buy menu",
+  "es": "Menú de compra"
+ },
+ "买主武器弹药": {
+  "en": "Buy primary ammo",
+  "es": "Comprar munición primaria"
+ },
+ "买手枪弹药": {
+  "en": "Buy secondary ammo",
+  "es": "Comprar munición secundaria"
+ },
+ "自动购买": {
+  "en": "Auto-buy",
+  "es": "Compra automática"
+ },
+ "重复上次购买": {
+  "en": "Rebuy",
+  "es": "Repetir compra"
+ },
+ "菜单项 0": {
+  "en": "Menu item 0",
+  "es": "Opción de menú 0"
+ },
+ "菜单项 1 / 主武器": {
+  "en": "Menu item 1 / Primary weapon",
+  "es": "Opción de menú 1 / Arma principal"
+ },
+ "菜单项 2 / 手枪": {
+  "en": "Menu item 2 / Pistol",
+  "es": "Opción de menú 2 / Pistola"
+ },
+ "菜单项 3 / 匕首": {
+  "en": "Menu item 3 / Knife",
+  "es": "Opción de menú 3 / Cuchillo"
+ },
+ "菜单项 4 / 手雷": {
+  "en": "Menu item 4 / Grenade",
+  "es": "Opción de menú 4 / Granada"
+ },
+ "菜单项 5 / C4": {
+  "en": "Menu item 5 / C4",
+  "es": "Opción de menú 5 / C4"
+ },
+ "菜单项 6": {
+  "en": "Menu item 6",
+  "es": "Opción de menú 6"
+ },
+ "菜单项 7": {
+  "en": "Menu item 7",
+  "es": "Opción de menú 7"
+ },
+ "菜单项 8": {
+  "en": "Menu item 8",
+  "es": "Opción de menú 8"
+ },
+ "菜单项 9": {
+  "en": "Menu item 9",
+  "es": "Opción de menú 9"
+ },
+ "计分板": {
+  "en": "Scoreboard",
+  "es": "Marcador"
+ },
+ "任务简报": {
+  "en": "Mission briefing",
+  "es": "Informe de misión"
+ },
+ "战斗": {
+  "en": "Combat",
+  "es": "Combate"
+ },
+ "开火": {
+  "en": "Fire",
+  "es": "Disparar"
+ },
+ "武器特殊功能（开镜、刺）": {
+  "en": "Weapon special function (scope, stab)",
+  "es": "Función especial del arma (mirilla, apuñalar)"
+ },
+ "换弹": {
+  "en": "Reload",
+  "es": "Recargar"
+ },
+ "上一件武器": {
+  "en": "Previous weapon",
+  "es": "Arma anterior"
+ },
+ "下一件武器": {
+  "en": "Next weapon",
+  "es": "Arma siguiente"
+ },
+ "上次用的武器": {
+  "en": "Last weapon used",
+  "es": "Última arma usada"
+ },
+ "丢掉手里的武器": {
+  "en": "Drop current weapon",
+  "es": "Soltar el arma actual"
+ },
+ "其它": {
+  "en": "Miscellaneous",
+  "es": "Otros"
+ },
+ "使用（拆弹、救人质）": {
+  "en": "Use item (defuse, rescue hostages)",
+  "es": "Usar objeto (desactivar, rescatar rehenes)"
+ },
+ "手电筒": {
+  "en": "Flashlight",
+  "es": "Linterna"
+ },
+ "喷漆": {
+  "en": "Spray logo",
+  "es": "Pintar logotipo"
+ },
+ "空格": {
+  "en": "Space",
+  "es": "Espacio"
+ },
+ "回车": {
+  "en": "Enter",
+  "es": "Intro"
+ },
+ "退格": {
+  "en": "Backspace",
+  "es": "Retroceso"
+ },
+ "大写锁定": {
+  "en": "Caps Lock",
+  "es": "Bloq Mayús"
+ },
+ "鼠标右键": {
+  "en": "Right mouse button",
+  "es": "Botón derecho del ratón"
+ },
+ "鼠标中键": {
+  "en": "Middle mouse button",
+  "es": "Botón central del ratón"
+ },
+ "鼠标侧键 4": {
+  "en": "Mouse button 4",
+  "es": "Botón 4 del ratón"
+ },
+ "鼠标侧键 5": {
+  "en": "Mouse button 5",
+  "es": "Botón 5 del ratón"
+ },
+ "滚轮上": {
+  "en": "Wheel up",
+  "es": "Rueda arriba"
+ },
+ "滚轮下": {
+  "en": "Wheel down",
+  "es": "Rueda abajo"
+ },
+ "未绑定": {
+  "en": "Not bound",
+  "es": "Sin asignar"
+ },
+ "键盘": {
+  "en": "Keyboard",
+  "es": "Teclado"
+ },
+ "使用默认值": {
+  "en": "Use defaults",
+  "es": "Usar valores por defecto"
+ },
+ "点一行，再按想用的键（键盘、鼠标键、滚轮都可以）。Esc 取消。": {
+  "en": "Click a row, then press the key you want (keyboard, mouse buttons and wheel all work). Esc cancels.",
+  "es": "Haz clic en una fila y pulsa la tecla que quieras (vale teclado, botones del ratón y rueda). Esc cancela."
+ },
+ "动作": {
+  "en": "Action",
+  "es": "Acción"
+ },
+ "按键": {
+  "en": "Key",
+  "es": "Tecla"
+ },
+ "备用键": {
+  "en": "Alternate key",
+  "es": "Tecla alternativa"
+ },
+ "请按键…": {
+  "en": "Press a key...",
+  "es": "Pulsa una tecla..."
+ },
+ "清除": {
+  "en": "Clear",
+  "es": "Borrar"
+ },
+ "去掉这个动作的键": {
+  "en": "Remove the key for this action",
+  "es": "Quitar la tecla de esta acción"
+ },
+ "」的键已清除": {
+  "en": "\" key cleared",
+  "es": "\": tecla borrada"
+ },
+ "」：按想用的键。要用鼠标键就在这一行上按。Esc 取消。": {
+  "en": "\": press the key you want. To use a mouse button, press it on this row. Esc cancels.",
+  "es": "\": pulsa la tecla que quieras. Para usar un botón del ratón, púlsalo sobre esta fila. Esc cancela."
+ },
+ "原来是「": {
+  "en": "was \"",
+  "es": "era \""
+ },
+ "」，现在改给了「": {
+  "en": "\", now assigned to \"",
+  "es": "\", ahora asignada a \""
+ },
+ "」现在是": {
+  "en": "\" is now",
+  "es": "\" ahora es"
+ },
+ "已取消": {
+  "en": "Cancelled",
+  "es": "Cancelado"
+ },
+ "这个键用不了": {
+  "en": "This key can't be used",
+  "es": "No se puede usar esta tecla"
+ },
+ "守": {
+  "en": "D",
+  "es": "D"
+ },
+ "救": {
+  "en": "R",
+  "es": "R"
+ },
+ "微信内置浏览器限制网页全屏。请点右上角「…」，选择在浏览器中打开，再尝试全屏。": {
+  "en": "WeChat's built-in browser restricts fullscreen. Tap \"...\" at the top right, choose Open in Browser, then try fullscreen again.",
+  "es": "El navegador integrado de WeChat restringe la pantalla completa. Toca \"...\" arriba a la derecha, elige abrir en el navegador y vuelve a intentar la pantalla completa."
+ },
+ "当前 iPhone 浏览器不支持网页全屏。可在 Safari 分享菜单中选择「添加到主屏幕」，再从主屏幕打开；横屏可获得更大视野。": {
+  "en": "This iPhone browser does not support web fullscreen. In Safari's share menu choose \"Add to Home Screen\", then open the game from the home screen; landscape gives a wider view.",
+  "es": "Este navegador del iPhone no admite pantalla completa web. En el menú de compartir de Safari elige \"Añadir a pantalla de inicio\" y abre el juego desde ahí; en horizontal tendrás más campo de visión."
+ },
+ "当前浏览器未允许全屏。请使用最新版 Chrome 或 Safari，横屏后重试。": {
+  "en": "This browser did not allow fullscreen. Use the latest Chrome or Safari, switch to landscape and try again.",
+  "es": "Este navegador no permitió la pantalla completa. Usa la última versión de Chrome o Safari, pasa a horizontal e inténtalo de nuevo."
+ },
+ "全屏提示": {
+  "en": "Fullscreen tip",
+  "es": "Consejo de pantalla completa"
+ },
+ "关闭全屏提示": {
+  "en": "Dismiss fullscreen hint",
+  "es": "Cerrar aviso de pantalla completa"
+ },
+ "游戏程序": {
+  "en": "Game program",
+  "es": "Programa del juego"
+ },
+ "资源仍在加载。首次下载较大，建议使用 Wi-Fi；若长时间无变化，可检查网络后重试。": {
+  "en": "Resources are still loading. The first download is large, so Wi-Fi is recommended; if nothing changes for a long time, check your network and retry.",
+  "es": "Los recursos siguen cargando. La primera descarga es grande, se recomienda usar Wi-Fi; si no cambia nada durante mucho tiempo, revisa tu red y vuelve a intentarlo."
+ },
+ "程序运行异常，请重试。": {
+  "en": "The program ran into an error. Please retry.",
+  "es": "El programa tuvo un error. Inténtalo de nuevo."
+ },
+ "资源加载异常，请检查网络后重试。": {
+  "en": "Failed to load resources. Check your network and retry.",
+  "es": "Error al cargar los recursos. Revisa tu red e inténtalo de nuevo."
+ },
+ "未完成": {
+  "en": "Not finished",
+  "es": "Sin terminar"
+ },
+ "准备就绪": {
+  "en": "Ready",
+  "es": "Listo"
+ },
+ "沙砾": {
+  "en": "Gravel",
+  "es": "Grava"
+ },
+ "哨兵": {
+  "en": "Sentinel",
+  "es": "Centinela"
+ },
+ "砂蜂": {
+  "en": "Sand Wasp",
+  "es": "Avispa"
+ },
+ "闷雷": {
+  "en": "Thunder",
+  "es": "Trueno"
+ },
+ "猎隼": {
+  "en": "Falcon",
+  "es": "Halcón"
+ },
+ "劈砍 / 刺击": {
+  "en": "Slash / Stab",
+  "es": "Tajo / Estocada"
+ },
+ "刀": {
+  "en": "Knife",
+  "es": "Cuchillo"
+ },
+ "寒星": {
+  "en": "Frost Star",
+  "es": "Estrella"
+ },
+ "重锤": {
+  "en": "Hammer",
+  "es": "Martillo"
+ },
+ "雨燕": {
+  "en": "Swift",
+  "es": "Vencejo"
+ },
+ "发弹匣 ·": {
+  "en": "rd mag ·",
+  "es": "balas por cargador ·"
+ },
+ "基础伤害": {
+  "en": "base damage",
+  "es": "de daño base"
+ },
+ "对": {
+  "en": "vs",
+  "es": "vs"
+ },
+ "弹药补给": {
+  "en": "Ammo resupply",
+  "es": "Munición"
+ },
+ "补满所有枪械备用弹药": {
+  "en": "Refill reserve ammo for all guns",
+  "es": "Rellena la munición de reserva de todas las armas"
+ },
+ "最多携带 2 枚": {
+  "en": "Carry up to 2",
+  "es": "Máximo 2"
+ },
+ "护甲": {
+  "en": "Armor",
+  "es": "Blindaje"
+ },
+ "单机猴岛行动": {
+  "en": "Houdao Fire: Solo",
+  "es": "Houdao Fire: Solo"
+ },
+ "穿越沙尘，守住阵线。": {
+  "en": "Cross the dust and hold the line.",
+  "es": "Cruza el polvo y mantén la línea."
+ },
+ "与你的小队，完成下一次突入。": {
+  "en": "Pull off the next breach with your squad.",
+  "es": "Completa la próxima irrupción con tu escuadrón."
+ },
+ "调整人数": {
+  "en": "Adjust players",
+  "es": "Ajustar jugadores"
+ },
+ "击杀排名": {
+  "en": "Kill ranking",
+  "es": "Clasificación de bajas"
+ },
+ "持续对战": {
+  "en": "Continuous combat",
+  "es": "Combate continuo"
+ },
+ "作战地图": {
+  "en": "Battle map",
+  "es": "Mapa de batalla"
+ },
+ "行动玩法": {
+  "en": "Game mode",
+  "es": "Modo de juego"
+ },
+ "突入战场": {
+  "en": "Enter the battlefield",
+  "es": "Entrar al campo de batalla"
+ },
+ "行动设置": {
+  "en": "Operation settings",
+  "es": "Ajustes de la operación"
+ },
+ "战术手册": {
+  "en": "Tactical manual",
+  "es": "Manual táctico"
+ },
+ "开启声音": {
+  "en": "Enable sound",
+  "es": "Activar sonido"
+ },
+ "全屏": {
+  "en": "Fullscreen",
+  "es": "Pantalla completa"
+ },
+ "战场预览": {
+  "en": "Battlefield preview",
+  "es": "Vista previa del campo"
+ },
+ "地图预览暂不可用": {
+  "en": "Map preview unavailable",
+  "es": "Vista previa del mapa no disponible"
+ },
+ "作战区域": {
+  "en": "Combat zone",
+  "es": "Zona de combate"
+ },
+ "正在准备作战区域": {
+  "en": "Preparing combat zone",
+  "es": "Preparando la zona de combate"
+ },
+ "分享游戏": {
+  "en": "Share game",
+  "es": "Compartir juego"
+ },
+ "作战区域 / 01": {
+  "en": "Combat zone / 01",
+  "es": "Zona de combate / 01"
+ },
+ "沙漠仓储区": {
+  "en": "Desert Warehouse",
+  "es": "Almacén del desierto"
+ },
+ "正在准备本地资源": {
+  "en": "Preparing local assets",
+  "es": "Preparando recursos locales"
+ },
+ "鼠标瞄准": {
+  "en": "Mouse aim",
+  "es": "Apuntar con el ratón"
+ },
+ "换武器": {
+  "en": "Switch weapon",
+  "es": "Cambiar de arma"
+ },
+ "上一把": {
+  "en": "Previous",
+  "es": "Anterior"
+ },
+ "丢枪": {
+  "en": "Drop gun",
+  "es": "Soltar arma"
+ },
+ "左侧移动": {
+  "en": "Move on left",
+  "es": "Moverse a la izquierda"
+ },
+ "空白处瞄准": {
+  "en": "Aim on empty space",
+  "es": "Apuntar en zona libre"
+ },
+ "按住开火": {
+  "en": "Hold to fire",
+  "es": "Mantén para disparar"
+ },
+ "蓝方": {
+  "en": "Blue",
+  "es": "Azul"
+ },
+ "存活 3 / 3": {
+  "en": "Alive 3 / 3",
+  "es": "Vivos 3 / 3"
+ },
+ "团队击杀": {
+  "en": "Team kills",
+  "es": "Bajas del equipo"
+ },
+ "红方": {
+  "en": "Red",
+  "es": "Rojo"
+ },
+ "你 · 第 1 名": {
+  "en": "You · Rank 1",
+  "es": "Tú · Puesto 1"
+ },
+ "查看击杀排名": {
+  "en": "View kill ranking",
+  "es": "Ver clasificación de bajas"
+ },
+ "商店": {
+  "en": "Shop",
+  "es": "Tienda"
+ },
+ "出生区购买": {
+  "en": "Buy at spawn",
+  "es": "Compra en la zona de aparición"
+ },
+ "准备阶段": {
+  "en": "Warm-up",
+  "es": "Preparación"
+ },
+ "部署中": {
+  "en": "Deploying",
+  "es": "Desplegando"
+ },
+ "寻找掩体，准备交火": {
+  "en": "Find cover, get ready to fight",
+  "es": "Busca cobertura y prepárate para el combate"
+ },
+ "炸弹：CT 防守": {
+  "en": "Bomb: CTs defend",
+  "es": "Bomba: los CT defienden"
+ },
+ "生命值": {
+  "en": "Health",
+  "es": "Salud"
+ },
+ "点射，控制后坐力": {
+  "en": "Tap-fire, control recoil",
+  "es": "Dispara en ráfagas cortas y controla el retroceso"
+ },
+ "E 使用": {
+  "en": "E Use",
+  "es": "E Usar"
+ },
+ "主武器": {
+  "en": "Primary",
+  "es": "Principal"
+ },
+ "匕首": {
+  "en": "Knife",
+  "es": "Cuchillo"
+ },
+ "手雷": {
+  "en": "Grenade",
+  "es": "Granada"
+ },
+ "滚轮": {
+  "en": "Wheel",
+  "es": "Rueda"
+ },
+ "切换（点": {
+  "en": "switch (click ",
+  "es": "cambiar (clic "
+ },
+ "确认）": {
+  "en": " to confirm)",
+  "es": " para confirmar)"
+ },
+ "右键": {
+  "en": "Right button",
+  "es": "Botón derecho"
+ },
+ "购买": {
+  "en": "Buy",
+  "es": "Comprar"
+ },
+ "暂停": {
+  "en": "Pause",
+  "es": "Pausa"
+ },
+ "滑动瞄准": {
+  "en": "Swipe to aim",
+  "es": "Desliza para apuntar"
+ },
+ "目标": {
+  "en": "Objective",
+  "es": "Objetivo"
+ },
+ "切换": {
+  "en": "Switch",
+  "es": "Cambiar"
+ },
+ "跑步": {
+  "en": "Run",
+  "es": "Correr"
+ },
+ "蹲伏": {
+  "en": "Crouch",
+  "es": "Agacharse"
+ },
+ "行动暂停": {
+  "en": "Operation paused",
+  "es": "Operación en pausa"
+ },
+ "对战人数": {
+  "en": "Players",
+  "es": "Jugadores"
+ },
+ "蓝方包含你 1 人；手机推荐 3 对 3 或 5 对 5。": {
+  "en": "Blue includes you (1); 3v3 or 5v5 recommended on phones.",
+  "es": "El equipo azul te incluye (1); en móvil se recomienda 3 contra 3 o 5 contra 5."
+ },
+ "队友机器人": {
+  "en": "Teammate bots",
+  "es": "Bots aliados"
+ },
+ "不含自己 · 0–": {
+  "en": "Excluding you · 0–",
+  "es": "Sin contarte · 0–"
+ },
+ "对手机器人": {
+  "en": "Opponent bots",
+  "es": "Bots rivales"
+ },
+ "蓝方 3 人 · 红方 3 人": {
+  "en": "Blue 3 · Red 3",
+  "es": "Azul 3 · Rojo 3"
+ },
+ "完成": {
+  "en": "Done",
+  "es": "Listo"
+ },
+ "视角放大": {
+  "en": "View zoom",
+  "es": "Zoom de vista"
+ },
+ "放大目标会缩小两侧视野": {
+  "en": "Zooming in narrows your side vision",
+  "es": "Acercar reduce la visión lateral"
+ },
+ "瞄准灵敏度": {
+  "en": "Aim sensitivity",
+  "es": "Sensibilidad de apuntado"
+ },
+ "声音音量": {
+  "en": "Sound volume",
+  "es": "Volumen del sonido"
+ },
+ "触屏辅助瞄准": {
+  "en": "Touch aim assist",
+  "es": "Asistencia de apuntado táctil"
+ },
+ "触屏准星减速与轻微吸附": {
+  "en": "Slows and slightly snaps the touch crosshair",
+  "es": "Ralentiza y atrae ligeramente la mira táctil"
+ },
+ "开火拖动瞄准": {
+  "en": "Drag to aim while firing",
+  "es": "Arrastrar para apuntar al disparar"
+ },
+ "按住开火键滑动，同时调整准星": {
+  "en": "Hold the fire button and slide to adjust the crosshair",
+  "es": "Mantén el botón de disparo y desliza para ajustar la mira"
+ },
+ "陀螺仪瞄准": {
+  "en": "Gyroscope aim",
+  "es": "Apuntado con giroscopio"
+ },
+ "仅开镜 / 精瞄": {
+  "en": "Scope only",
+  "es": "Solo con mirilla"
+ },
+ "始终开启": {
+  "en": "Always on",
+  "es": "Siempre activo"
+ },
+ "陀螺仪灵敏度": {
+  "en": "Gyroscope sensitivity",
+  "es": "Sensibilidad del giroscopio"
+ },
+ "选择模式后，点击启用以检查手机传感器权限。": {
+  "en": "After choosing a mode, tap Enable to check the phone's sensor permission.",
+  "es": "Tras elegir un modo, toca Activar para comprobar el permiso del sensor del móvil."
+ },
+ "启用陀螺仪": {
+  "en": "Enable gyroscope",
+  "es": "Activar giroscopio"
+ },
+ "转动归零": {
+  "en": "Recenter",
+  "es": "Recentrar"
+ },
+ "横屏握稳手机，进入游戏后转动瞄准；“仅开镜”模式需要按住开镜 / 精瞄。": {
+  "en": "Hold your phone steady in landscape and turn it to aim in game; 'Scope only' needs the scope button held.",
+  "es": "Sujeta el móvil firme en horizontal y gíralo para apuntar en partida; el modo «Solo con mirilla» requiere mantener pulsado el botón de mirilla."
+ },
+ "传感器诊断": {
+  "en": "Sensor diagnostics",
+  "es": "Diagnóstico del sensor"
+ },
+ "iPhone 建议使用 Safari；微信、抖音等内置浏览器可能不开放权限。": {
+  "en": "On iPhone, use Safari; in-app browsers like WeChat or Douyin may block the permission.",
+  "es": "En iPhone usa Safari; los navegadores integrados como WeChat o Douyin pueden bloquear el permiso."
+ },
+ "画面质量": {
+  "en": "Graphics quality",
+  "es": "Calidad gráfica"
+ },
+ "流畅 · 推荐手机": {
+  "en": "Smooth · recommended for phones",
+  "es": "Fluido · recomendado para móvil"
+ },
+ "精细 · 更高画质": {
+  "en": "Detailed · higher quality",
+  "es": "Detallado · mayor calidad"
+ },
+ "双方战况": {
+  "en": "Match overview",
+  "es": "Resumen de la partida"
+ },
+ "成员": {
+  "en": "Member",
+  "es": "Miembro"
+ },
+ "状态": {
+  "en": "Status",
+  "es": "Estado"
+ },
+ "击杀 / 死亡": {
+  "en": "Kills / Deaths",
+  "es": "Bajas / Muertes"
+ },
+ "继续行动": {
+  "en": "Resume",
+  "es": "Continuar"
+ },
+ "试听音效": {
+  "en": "Test sounds",
+  "es": "Probar sonidos"
+ },
+ "返回主界面": {
+  "en": "Back to main menu",
+  "es": "Volver al menú principal"
+ },
+ "战斗时间已停止 · 设置自动保存在本机": {
+  "en": "Combat time stopped · settings are saved on this device",
+  "es": "Combate detenido · los ajustes se guardan en este dispositivo"
+ },
+ "点击试听，检查背景与战斗音效": {
+  "en": "Click to test background and combat sounds",
+  "es": "Haz clic para probar la música y los sonidos de combate"
+ },
+ "击杀排行榜": {
+  "en": "Kill leaderboard",
+  "es": "Clasificación de bajas"
+ },
+ "不限局数 · 阵亡 3 秒后复活 · 击杀相同时死亡少者优先": {
+  "en": "Unlimited rounds · respawn 3 s after death · ties broken by fewer deaths",
+  "es": "Sin límite de rondas · reaparición 3 s tras morir · en empate gana quien tenga menos muertes"
+ },
+ "排名": {
+  "en": "Rank",
+  "es": "Puesto"
+ },
+ "继续战斗": {
+  "en": "Keep fighting",
+  "es": "Seguir combatiendo"
+ },
+ "查看排名时战斗暂停 · 重新开始会清空本场排名": {
+  "en": "Combat pauses while viewing ranks · restarting clears this match's ranking",
+  "es": "El combate se pausa al ver la clasificación · reiniciar borra la clasificación de esta partida"
+ },
+ "补给商店": {
+  "en": "Supply shop",
+  "es": "Tienda de suministros"
+ },
+ "可用资金": {
+  "en": "Available funds",
+  "es": "Fondos disponibles"
+ },
+ "战斗已暂停": {
+  "en": "Combat paused",
+  "es": "Combate en pausa"
+ },
+ "其他装备": {
+  "en": "Other gear",
+  "es": "Otro equipo"
+ },
+ "选择商品购买": {
+  "en": "Select an item to buy",
+  "es": "Elige un artículo para comprar"
+ },
+ "购买 ·": {
+  "en": "Buy ·",
+  "es": "Comprar ·"
+ },
+ "返回战斗": {
+  "en": "Back to combat",
+  "es": "Volver al combate"
+ },
+ "守住据点": {
+  "en": "Hold the Point",
+  "es": "Defiende el punto"
+ },
+ "本次强化 · 三选一": {
+  "en": "Upgrade · pick 1 of 3",
+  "es": "Mejora · elige 1 de 3"
+ },
+ "波间补给": {
+  "en": "Between-wave supplies",
+  "es": "Suministros entre oleadas"
+ },
+ "生命与弹药已补满 · 购买枪械后自动装备": {
+  "en": "Health and ammo refilled · bought guns are equipped automatically",
+  "es": "Salud y munición repuestas · las armas compradas se equipan solas"
+ },
+ "开始第 1 波": {
+  "en": "Start wave 1",
+  "es": "Empezar oleada 1"
+ },
+ "任务完成": {
+  "en": "Mission complete",
+  "es": "Misión cumplida"
+ },
+ "蓝方小队赢得本次行动": {
+  "en": "The Blue squad wins this operation",
+  "es": "El escuadrón azul gana la operación"
+ },
+ "本场击杀": {
+  "en": "Match kills",
+  "es": "Bajas de la partida"
+ },
+ "再战一场": {
+  "en": "Play again",
+  "es": "Jugar otra vez"
+ },
+ "文中的键盘按键是默认键位，可以在暂停菜单的「键盘」里改": {
+  "en": "Keyboard keys shown are the defaults; change them under 'Keyboard' in the pause menu",
+  "es": "Las teclas mostradas son las predeterminadas; puedes cambiarlas en «Teclado» en el menú de pausa"
+ },
+ "支持 3v3、5v5、8v8、10v10。首局全员哨兵手枪、匕首和 $800，首局不可购买。每次击杀获得 $": {
+  "en": "Supports 3v3, 5v5, 8v8, 10v10. Round 1: everyone gets a Sentinel, knife and $800, no buying. Each kill earns $",
+  "es": "Admite 3v3, 5v5, 8v8 y 10v10. Primera ronda: todos tienen una Centinela, cuchillo y $800, sin compras. Cada baja da $"
+ },
+ "，余额带入下一回合，阵亡不扣钱。第二局起在己方出生补给区按 B 或点击商店购买，1–9 快捷购买；手雷限每局开始后 20 秒。每局无复活、无时间限制，全歼对方赢一局，双方同时全灭则平局，先赢 3 回合获胜。阵亡后观战队友，下局配发手枪；存活者保留装备和剩余弹药。机器人按相同经济购枪。新回合自动打开商店并暂停战斗，关闭商店后继续。": {
+  "en": ", and your balance carries over to the next round; dying costs nothing. From round 2, press B or click Shop in your spawn supply zone to buy, with 1–9 as quick-buy; grenades can only be bought in the first 20 seconds of a round. No respawns and no time limit: wipe out the enemy to win a round, a double wipe is a draw, and the first to win 3 rounds wins. After dying you spectate teammates and get a pistol next round; survivors keep their gear and remaining ammo. Bots buy under the same economy. A new round opens the shop and pauses combat; combat resumes when you close it.",
+  "es": ", y tu saldo pasa a la siguiente ronda; morir no resta dinero. Desde la segunda ronda, pulsa B o haz clic en Tienda en tu zona de suministros para comprar, con 1–9 como compra rápida; las granadas solo se compran en los primeros 20 segundos de la ronda. Sin reapariciones ni límite de tiempo: eliminar al rival gana la ronda, si caen ambos equipos es empate y gana quien consiga 3 rondas primero. Tras morir observas a tus compañeros y recibes una pistola en la siguiente ronda; los supervivientes conservan equipo y munición. Los bots compran con la misma economía. Cada ronda nueva abre la tienda y pausa el combate; al cerrarla se reanuda."
+ },
+ "刀战 / 手枪战": {
+  "en": "Knife / Pistol duel",
+  "es": "Duelo de cuchillo / pistola"
+ },
+ "蓝红两队持续交战，按击杀排名，阵亡 3 秒后复活。刀战全员只用匕首，可劈砍和刺击；手枪战全员只用哨兵，备用弹药不限，但仍需换弹。两种模式均不能切换其他武器、购买、拾枪或投雷。": {
+  "en": "Blue and Red fight continuously, ranked by kills, with respawn 3 seconds after death. In the knife duel everyone has only a knife, with slash and stab; in the pistol duel everyone has only a Sentinel with unlimited reserve ammo, but you still need to reload. Neither mode allows switching weapons, buying, picking up guns or throwing grenades.",
+  "es": "Azules y rojos combaten sin parar, clasificados por bajas, y reaparecen 3 segundos después de morir. En el duelo de cuchillo todos llevan solo cuchillo, con tajo y estocada; en el de pistola todos llevan solo una Centinela con munición de reserva ilimitada, pero hay que recargar. Ninguno de los dos modos permite cambiar de arma, comprar, recoger armas ni lanzar granadas."
+ },
+ "除自己外全是对手。沙砾 → 猎隼 → 砂蜂 → 闷雷 → 寒星 → 哨兵，每两杀升一级，最后一刀获胜。死亡保级，备用弹药不限；本模式不能购买、拾枪或投雷。": {
+  "en": "Everyone else is your enemy. Gravel → Falcon → Sand Wasp → Thunder → Frost Star → Sentinel, moving up a level every two kills; the final knife kill wins. Dying keeps your level, and reserve ammo is unlimited; this mode does not allow buying, picking up guns or throwing grenades.",
+  "es": "Todos los demás son tus enemigos. Grava → Halcón → Avispa → Trueno → Estrella → Centinela, subes de nivel cada dos bajas; gana quien consigue la baja final con cuchillo. Morir no te hace bajar de nivel y la munición de reserva es ilimitada; este modo no permite comprar, recoger armas ni lanzar granadas."
+ },
+ "枪械": {
+  "en": "Weapons",
+  "es": "Armas"
+ },
+ "蓝红两队持续交战，按个人击杀数排名，同分时死亡少者优先。阵亡 3 秒后复活，保留击杀、金钱和已获得枪械。复活保护持续 1.5 秒，开火或投雷即结束。": {
+  "en": "Blue and Red fight continuously, ranked by personal kills, with fewer deaths winning ties. You respawn 3 seconds after dying, keeping your kills, money and guns. Respawn protection lasts 1.5 seconds and ends when you fire or throw a grenade.",
+  "es": "Azules y rojos combaten sin parar, clasificados por bajas individuales; en empate gana quien tenga menos muertes. Reapareces 3 segundos tras morir y conservas bajas, dinero y armas. La protección al reaparecer dura 1,5 segundos y termina al disparar o lanzar una granada."
+ },
+ "投掷物": {
+  "en": "Throwables",
+  "es": "Lanzables"
+ },
+ "当前提供高爆手雷：按 4 拿在手里，按住鼠标左键拉环、松开扔出去（触屏点「手雷」）。在回合开局或复活后的 20 秒内，可在出生补给区购买，最多携带 2 枚、每条生命最多买 2 枚；没有烟雾弹或闪光弹。": {
+  "en": "Only the HE grenade is available now: press 4 to hold it, hold the left mouse button to pull the pin and release to throw (on touch, tap Grenade). In the first 20 seconds of a round or after respawning you can buy it in your spawn supply zone, carrying up to 2 and buying at most 2 per life; there are no smoke grenades or flashbangs.",
+  "es": "Por ahora solo hay granada HE: pulsa 4 para empuñarla, mantén el botón izquierdo para quitar la anilla y suéltalo para lanzarla (en táctil, toca Granada). En los primeros 20 segundos de la ronda o tras reaparecer puedes comprarla en tu zona de suministros; llevas hasta 2 y compras como máximo 2 por vida. No hay granadas de humo ni flashbangs."
+ },
+ "地面武器": {
+  "en": "Ground weapons",
+  "es": "Armas en el suelo"
+ },
+ "转动手机，进入战场": {
+  "en": "Rotate your phone to enter the battlefield",
+  "es": "Gira el móvil para entrar al campo de batalla"
+ },
+ "猴岛行动主界面": {
+  "en": "Houdao Fire main menu",
+  "es": "Menú principal de Houdao Fire"
+ },
+ "调整双方人数": {
+  "en": "Adjust team sizes",
+  "es": "Ajustar el tamaño de los equipos"
+ },
+ "所选地图预览": {
+  "en": "Selected map preview",
+  "es": "Vista previa del mapa elegido"
+ },
+ "地图加载进度": {
+  "en": "Map loading progress",
+  "es": "Progreso de carga del mapa"
+ },
+ "战斗状态": {
+  "en": "Combat status",
+  "es": "Estado de combate"
+ },
+ "开镜 · 3 倍狙击镜": {
+  "en": "Scope · 3x sniper scope",
+  "es": "Mira · mira de francotirador 3x"
+ },
+ "战术小地图：自己的位置、朝向与存活队友": {
+  "en": "Tactical minimap: your position, facing and living teammates",
+  "es": "Minimapa táctico: tu posición, orientación y compañeros vivos"
+ },
+ "查看击杀排行榜": {
+  "en": "Show scoreboard",
+  "es": "Ver marcador"
+ },
+ "暂停游戏": {
+  "en": "Pause game",
+  "es": "Pausar juego"
+ },
+ "打开补给商店": {
+  "en": "Open buy menu",
+  "es": "Abrir menú de compra"
+ },
+ "击杀记录": {
+  "en": "Kill feed",
+  "es": "Registro de bajas"
+ },
+ "随身武器": {
+  "en": "Carried weapons",
+  "es": "Armas equipadas"
+ },
+ "目标操作进度": {
+  "en": "Objective progress",
+  "es": "Progreso del objetivo"
+ },
+ "触屏操作": {
+  "en": "Touch controls",
+  "es": "Controles táctiles"
+ },
+ "拖动瞄准": {
+  "en": "Drag to aim",
+  "es": "Arrastra para apuntar"
+ },
+ "移动摇杆": {
+  "en": "Move joystick",
+  "es": "Joystick de movimiento"
+ },
+ "切换精细瞄准": {
+  "en": "Toggle precise aim",
+  "es": "Alternar puntería fina"
+ },
+ "安放或拆除炸弹": {
+  "en": "Plant or defuse the bomb",
+  "es": "Colocar o desactivar la bomba"
+ },
+ "投掷手雷": {
+  "en": "Throw grenade",
+  "es": "Lanzar granada"
+ },
+ "切换武器": {
+  "en": "Switch weapon",
+  "es": "Cambiar de arma"
+ },
+ "切换跑步": {
+  "en": "Toggle run",
+  "es": "Alternar correr"
+ },
+ "切换蹲伏": {
+  "en": "Toggle crouch",
+  "es": "Alternar agacharse"
+ },
+ "暂停与设置": {
+  "en": "Pause and settings",
+  "es": "Pausa y ajustes"
+ },
+ "关闭设置并返回": {
+  "en": "Close settings and go back",
+  "es": "Cerrar ajustes y volver"
+ },
+ "机器人配置": {
+  "en": "Bot setup",
+  "es": "Configuración de bots"
+ },
+ "双方人数预设": {
+  "en": "Team size presets",
+  "es": "Tamaños de equipo predefinidos"
+ },
+ "减少队友机器人": {
+  "en": "Fewer teammate bots",
+  "es": "Menos bots aliados"
+ },
+ "添加队友机器人": {
+  "en": "More teammate bots",
+  "es": "Más bots aliados"
+ },
+ "减少对手机器人": {
+  "en": "Fewer enemy bots",
+  "es": "Menos bots enemigos"
+ },
+ "添加对手机器人": {
+  "en": "More enemy bots",
+  "es": "Más bots enemigos"
+ },
+ "陀螺仪状态": {
+  "en": "Gyroscope status",
+  "es": "Estado del giroscopio"
+ },
+ "关闭排行榜": {
+  "en": "Close scoreboard",
+  "es": "Cerrar marcador"
+ },
+ "关闭商店": {
+  "en": "Close shop",
+  "es": "Cerrar tienda"
+ },
+ "枪械与补给": {
+  "en": "Weapons and supplies",
+  "es": "Armas y suministros"
+ },
+ "据点补给": {
+  "en": "Stronghold supplies",
+  "es": "Suministros de la base"
+ },
+ "对局结算": {
+  "en": "Match results",
+  "es": "Resultados de la partida"
+ },
+ "正在准备": {
+  "en": "Preparing",
+  "es": "Preparando"
+ },
+ "地图准备失败，请重试": {
+  "en": "Map failed to load, please retry",
+  "es": "No se pudo preparar el mapa, inténtalo de nuevo"
+ },
+ "地图预览": {
+  "en": "Map preview",
+  "es": "Vista previa del mapa"
+ },
+ "张地图": {
+  "en": "maps",
+  "es": "mapas"
+ },
+ "作战区域 /": {
+  "en": "Combat zone /",
+  "es": "Zona de combate /"
+ },
+ "刺击中": {
+  "en": "Stabbing",
+  "es": "Dando estocada"
+ },
+ "劈砍中": {
+  "en": "Slashing",
+  "es": "Dando tajo"
+ },
+ "刀战 · 左键劈砍 · 右键刺击": {
+  "en": "Knife duel · Left click slash · Right click stab",
+  "es": "Duelo de cuchillo · Clic izq. tajo · Clic der. estocada"
+ },
+ "装填中 ·": {
+  "en": "Reloading ·",
+  "es": "Recargando ·"
+ },
+ "手枪战 · 弹匣已空，请换弹": {
+  "en": "Pistol duel · Magazine empty, reload",
+  "es": "Duelo de pistola · Cargador vacío, recarga"
+ },
+ "手枪战 · 无限备用弹药": {
+  "en": "Pistol duel · Unlimited reserve ammo",
+  "es": "Duelo de pistola · Munición de reserva ilimitada"
+ },
+ "全歼赢一局 · 先赢 3 回合 · 阵亡观战队友 · 赏金跨局保留": {
+  "en": "Wipe out the enemy to win a round · First to 3 rounds · Spectate teammates after death · Bounty carries over",
+  "es": "Eliminar al rival gana la ronda · Gana quien consiga 3 rondas · Observas a tus compañeros al morir · El dinero se conserva"
+ },
+ "先赢 3 回合获胜 · 目标决定回合胜负 · 阵亡后观察队友，等待下一回合": {
+  "en": "First to 3 rounds · The objective decides each round · After death, spectate teammates and wait for the next round",
+  "es": "Gana quien consiga 3 rondas · El objetivo decide cada ronda · Al morir, observas a tus compañeros hasta la siguiente ronda"
+ },
+ "按武器阶段、本级击杀、死亡数排序 · 死亡保级 · 最后一刀获胜": {
+  "en": "Ranked by weapon stage, kills this level, deaths · Dying keeps your level · Final knife kill wins",
+  "es": "Clasificación por arma, bajas del nivel y muertes · Morir no baja de nivel · Gana la baja final con cuchillo"
+ },
+ "本地图采用固定胜利目标": {
+  "en": "This map uses a fixed win objective",
+  "es": "Este mapa usa un objetivo de victoria fijo"
+ },
+ "固定 3 人防守": {
+  "en": "Fixed 3-player defense",
+  "es": "Defensa fija de 3 jugadores"
+ },
+ "个人混战": {
+  "en": "Free-for-all",
+  "es": "Todos contra todos"
+ },
+ "全歼赢一局 · 先赢 3 回合": {
+  "en": "Wipe out the enemy to win a round · First to 3 rounds",
+  "es": "Eliminar al rival gana la ronda · Gana quien consiga 3 rondas"
+ },
+ "先赢 3 回合": {
+  "en": "First to 3 rounds",
+  "es": "Gana quien consiga 3 rondas"
+ },
+ "首局手枪 · 先赢 3 回合": {
+  "en": "Pistol round first · First to 3 rounds",
+  "es": "Primera ronda con pistola · Gana quien consiga 3 rondas"
+ },
+ "赏金回合 · 先赢 3 回合": {
+  "en": "Bounty rounds · First to 3 rounds",
+  "es": "Rondas con recompensa · Gana quien consiga 3 rondas"
+ },
+ "回合制": {
+  "en": "Round-based",
+  "es": "Por rondas"
+ },
+ "恐怖分子 T": {
+  "en": "Terrorists T",
+  "es": "Terroristas T"
+ },
+ "· 180 秒内救出全部人质": {
+  "en": "· Rescue all hostages within 180 seconds",
+  "es": "· Rescata a todos los rehenes en 180 segundos"
+ },
+ "· 回合 120 秒，安放 3 秒，引爆 40 秒；拆弹 10 秒 / 拆弹器 5 秒": {
+  "en": "· Round 120 s, plant 3 s, detonation 40 s; defuse 10 s / 5 s with kit",
+  "es": "· Ronda de 120 s, colocar 3 s, detonación 40 s; desactivar 10 s / 5 s con kit"
+ },
+ "包含你 1 人；手机推荐 3 对 3 或 5 对 5。": {
+  "en": "Includes you (1); 3v3 or 5v5 recommended on phones.",
+  "es": "Te incluye (1); en móvil se recomienda 3 contra 3 o 5 contra 5."
+ },
+ "战术小地图：绿色救援区、人质与存活队友": {
+  "en": "Tactical minimap: green rescue zone, hostages and living teammates",
+  "es": "Minimapa táctico: zona de rescate verde, rehenes y compañeros vivos"
+ },
+ "战术小地图：A / B 爆破区、已知炸弹与存活队友": {
+  "en": "Tactical minimap: A / B bomb sites, known bomb and living teammates",
+  "es": "Minimapa táctico: sitios de bomba A / B, bomba conocida y compañeros vivos"
+ },
+ "固定阵容": {
+  "en": "Fixed teams",
+  "es": "Equipos fijos"
+ },
+ "本模式采用固定阵容": {
+  "en": "This mode uses fixed teams",
+  "es": "Este modo usa equipos fijos"
+ },
+ "人混战": {
+  "en": "player free-for-all",
+  "es": "jugadores, todos contra todos"
+ },
+ "坚守 8 波": {
+  "en": "Hold out 8 waves",
+  "es": "Resiste 8 oleadas"
+ },
+ "据点守卫固定你与 2 名队友，敌人随波次增加": {
+  "en": "Hold the Point fixes you and 2 teammates; enemies grow with each wave",
+  "es": "Defiende el punto: tú y 2 compañeros fijos; los enemigos aumentan con cada oleada"
+ },
+ "首局统一手枪；第二局起在己方出生补给区购买，手雷限开局 20 秒。打开商店会暂停战斗，按图片或 1–9 购买，B / Esc 返回。": {
+  "en": "Everyone starts with a pistol; from round 2, buy in your spawn supply zone, grenades only in the first 20 seconds. Opening the shop pauses combat; click a picture or press 1–9 to buy, B / Esc to go back.",
+  "es": "Todos empiezan con pistola; desde la ronda 2 se compra en la zona de suministros, granadas solo en los primeros 20 segundos. Abrir la tienda pausa el combate; haz clic en una imagen o pulsa 1–9 para comprar, B / Esc para volver."
+ },
+ "战斗中无法购买。波间补给区可直接购买并装备武器。": {
+  "en": "You can't buy during combat. Between waves, buy and equip weapons directly in the supply zone.",
+  "es": "No se puede comprar en combate. Entre oleadas, compra y equipa armas directamente en la zona de suministros."
+ },
+ "每回合开始后 20 秒内，可在己方出生区域购买。按图片或 1–9 购买，B / Esc 返回。": {
+  "en": "Within 20 seconds of a round starting you can buy in your spawn area. Click a picture or press 1–9 to buy, B / Esc to go back.",
+  "es": "Durante los 20 segundos posteriores al inicio de ronda puedes comprar en tu zona de aparición. Haz clic en una imagen o pulsa 1–9 para comprar, B / Esc para volver."
+ },
+ "复活后 20 秒内，在出生补给区按图片或 1–9 购买。B / Esc 返回战斗。": {
+  "en": "Within 20 seconds of respawning, click a picture or press 1–9 in the spawn supply zone to buy. B / Esc returns to combat.",
+  "es": "Durante los 20 segundos posteriores a reaparecer, haz clic en una imagen o pulsa 1–9 en la zona de suministros para comprar. B / Esc vuelve al combate."
+ },
+ "开局 $800 · 击杀 +$": {
+  "en": "Start $800 · Kill +$",
+  "es": "Inicio $800 · Baja +$"
+ },
+ "· 余额跨局保留 · 阵亡不扣钱。存活保留装备，阵亡下局配发手枪；先赢 3 回合获胜。": {
+  "en": "· Balance carries over between rounds · Dying costs nothing. Survivors keep gear, dead players get a pistol next round; first to 3 rounds wins.",
+  "es": "· El saldo pasa entre rondas · Morir no resta dinero. Los supervivientes conservan el equipo y los caídos reciben pistola en la siguiente ronda; gana quien consiga 3 rondas primero."
+ },
+ "初始 $2000 · 击杀 +$300 · 阵亡 −$200 · 每波完成 +$650。波间生命、弹药补满，据点修复 12。": {
+  "en": "Start $2000 · Kill +$300 · Death −$200 · Each wave cleared +$650. Health and ammo refill between waves; point repaired by 12.",
+  "es": "Inicio $2000 · Baja +$300 · Muerte −$200 · Cada oleada superada +$650. Salud y munición se reponen entre oleadas; el punto se repara 12."
+ },
+ "开局 $800 · 击杀 +$300 · 阵亡 −$200 · 回合结束发放胜负奖励。阵亡后等待下一回合。": {
+  "en": "Start $800 · Kill +$300 · Death −$200 · Win/loss bonus at round end. After death, wait for the next round.",
+  "es": "Inicio $800 · Baja +$300 · Muerte −$200 · Bonificación por victoria o derrota al final de la ronda. Tras morir, espera a la siguiente ronda."
+ },
+ "开局 $800 · 击杀 +$300 · 阵亡 −$200。每次复活补满弹药并赠送 1 枚手雷。": {
+  "en": "Start $800 · Kill +$300 · Death −$200. Each respawn refills ammo and gives 1 grenade.",
+  "es": "Inicio $800 · Baja +$300 · Muerte −$200. Cada reaparición repone munición y regala 1 granada."
+ },
+ "蓝方获胜": {
+  "en": "Blue wins",
+  "es": "Gana el equipo azul"
+ },
+ "红方获胜": {
+  "en": "Red wins",
+  "es": "Gana el equipo rojo"
+ },
+ "率先赢得 3 回合 · 全场": {
+  "en": "First to win 3 rounds · Match",
+  "es": "Gana quien consiga 3 rondas · Partida"
+ },
+ "· 剩余赏金 $": {
+  "en": "· Bounty left $",
+  "es": "· Recompensa restante $"
+ },
+ "· 新开一场重置装备和余额": {
+  "en": "· Start a new match to reset gear and balance",
+  "es": "· Empieza una partida nueva para reiniciar equipo y saldo"
+ },
+ "军备竞赛 ·": {
+  "en": "Arms Race ·",
+  "es": "Carrera armamentística ·"
+ },
+ "· 最后一刀决胜": {
+  "en": "· last knife decides",
+  "es": "· el último cuchillo decide"
+ },
+ "领先": {
+  "en": "Leader",
+  "es": "Líder"
+ },
+ "· 第": {
+  "en": "· Level",
+  "es": "· Nivel"
+ },
+ "级": {
+  "en": "",
+  "es": ""
+ },
+ "据点守卫 · 第": {
+  "en": "Hold the Point · Wave",
+  "es": "Defiende el punto · Oleada"
+ },
+ "波": {
+  "en": "",
+  "es": ""
+ },
+ "据点": {
+  "en": "Point",
+  "es": "Punto"
+ },
+ "% · 剩余": {
+  "en": "% · left",
+  "es": "% · quedan"
+ },
+ "敌人正在破坏据点！": {
+  "en": "Enemies are breaking the point!",
+  "es": "¡Los enemigos están destruyendo el punto!"
+ },
+ "守住小地图上的金色据点": {
+  "en": "Hold the golden point on the minimap",
+  "es": "Defiende el punto dorado del minimapa"
+ },
+ "波间可购买": {
+  "en": "Buy between waves",
+  "es": "Compra entre oleadas"
+ },
+ "第": {
+  "en": "Wave",
+  "es": "Oleada"
+ },
+ "波已击退": {
+  "en": "repelled",
+  "es": "superada"
+ },
+ "守住据点，迎接八波攻势": {
+  "en": "Hold the point through eight waves",
+  "es": "Defiende el punto durante ocho oleadas"
+ },
+ "全队已补给，据点已修复": {
+  "en": "Team resupplied, stronghold repaired",
+  "es": "Equipo reabastecido, base reparada"
+ },
+ "你与 2 名队友共同防守": {
+  "en": "You and 2 teammates hold the line",
+  "es": "Tú y 2 compañeros defendéis juntos"
+ },
+ "据点耐久": {
+  "en": "Point health",
+  "es": "Durabilidad del punto"
+ },
+ "/ 100 · 下波": {
+  "en": "/ 100 · next wave",
+  "es": "/ 100 · próxima oleada"
+ },
+ "名敌人 ·": {
+  "en": "enemies ·",
+  "es": "enemigos ·"
+ },
+ "本场强化：装填": {
+  "en": "Upgrades: Reload",
+  "es": "Mejoras: Recarga"
+ },
+ "· 护甲": {
+  "en": "· Armor",
+  "es": "· Blindaje"
+ },
+ "· 急救": {
+  "en": "· First aid",
+  "es": "· Primeros auxilios"
+ },
+ "先选择本次强化": {
+  "en": "Pick an upgrade first",
+  "es": "Elige primero una mejora"
+ },
+ "开始第": {
+  "en": "Start wave",
+  "es": "Empezar oleada"
+ },
+ "波 →": {
+  "en": "→",
+  "es": "→"
+ },
+ "军备竞赛冠军": {
+  "en": "Arms Race champion",
+  "es": "Campeón de la carrera armamentística"
+ },
+ "竞赛结束": {
+  "en": "Race over",
+  "es": "Carrera terminada"
+ },
+ "以匕首完成最后击杀 · 你的最终阶段": {
+  "en": "Final kill with the knife · Your final stage",
+  "es": "Baja final con cuchillo · Tu etapa final"
+ },
+ "据点守卫成功": {
+  "en": "Point held",
+  "es": "Punto defendido"
+ },
+ "防线失守": {
+  "en": "Defense breached",
+  "es": "Defensa derrotada"
+ },
+ "· 完成": {
+  "en": "· Cleared",
+  "es": "· Superadas"
+ },
+ "/ 8 波 · 据点": {
+  "en": "/ 8 waves · Point",
+  "es": "/ 8 oleadas · Punto"
+ },
+ "备用弹药": {
+  "en": "Reserve ammo",
+  "es": "Munición de reserva"
+ },
+ "已补满": {
+  "en": "refilled",
+  "es": "recargado"
+ },
+ "已购买并装备": {
+  "en": "bought and equipped",
+  "es": "comprado y equipado"
+ },
+ "购买成功": {
+  "en": "purchased",
+  "es": "comprado"
+ },
+ "设置自动保存在本机": {
+  "en": "Settings are saved on this device",
+  "es": "Los ajustes se guardan en este dispositivo"
+ },
+ "你 · 第": {
+  "en": "You · Rank",
+  "es": "Tú · Puesto"
+ },
+ "名 ·": {
+  "en": "·",
+  "es": "·"
+ },
+ "· 查看排名": {
+  "en": "· View ranking",
+  "es": "· Ver clasificación"
+ },
+ "（你）": {
+  "en": "(you)",
+  "es": "(tú)"
+ },
+ "作战中": {
+  "en": "In combat",
+  "es": "En combate"
+ },
+ "本波阵亡": {
+  "en": "Dead this wave",
+  "es": "Caído esta oleada"
+ },
+ "待复活": {
+  "en": "Respawning",
+  "es": "Reapareciendo"
+ },
+ "本回合阵亡": {
+  "en": "Dead this round",
+  "es": "Caído esta ronda"
+ },
+ "已用时": {
+  "en": "Elapsed",
+  "es": "Transcurrido"
+ },
+ "炸弹引爆": {
+  "en": "Bomb detonation",
+  "es": "Detonación"
+ },
+ "倒计时": {
+  "en": "Countdown",
+  "es": "Cuenta atrás"
+ },
+ "存活": {
+  "en": "Alive",
+  "es": "Vivos"
+ },
+ "✕ 阵亡": {
+  "en": "✕ Dead",
+  "es": "✕ Caído"
+ },
+ "补给区 · 可购买": {
+  "en": "Supply zone · Can buy",
+  "es": "Zona de suministros · Compra disponible"
+ },
+ "/ 2 · 本条生命已购买": {
+  "en": "/ 2 · Bought this life",
+  "es": "/ 2 · Comprado en esta vida"
+ },
+ "赏金保留 · 等待下回合": {
+  "en": "Bounty kept · Wait for next round",
+  "es": "Recompensa conservada · Espera a la siguiente ronda"
+ },
+ "阵亡 −$": {
+  "en": "Death −$",
+  "es": "Muerte −$"
+ },
+ "击杀 +$": {
+  "en": "Kill +$",
+  "es": "Baja +$"
+ },
+ "队友生命": {
+  "en": "Teammate health",
+  "es": "Salud de aliados"
+ },
+ "已拉环 · 松开左键扔出去": {
+  "en": "Pin pulled · Release left click to throw",
+  "es": "Anilla quitada · Suelta el clic izquierdo para lanzar"
+ },
+ "按住左键拉环，松开扔出去": {
+  "en": "Hold left click to pull the pin, release to throw",
+  "es": "Mantén el clic izquierdo para quitar la anilla y suelta para lanzar"
+ },
+ "到 A / B 包点，站住按住左键安放": {
+  "en": "Go to site A / B, stand still and hold left click to plant",
+  "es": "Ve al sitio A / B, quédate quieto y mantén el clic izquierdo para colocar"
+ },
+ "左键劈砍 · 右键刺击": {
+  "en": "Left click slash · Right click stab",
+  "es": "Clic izq. tajo · Clic der. estocada"
+ },
+ "弹匣已空 · 请换弹": {
+  "en": "Magazine empty · Reload",
+  "es": "Cargador vacío · Recarga"
+ },
+ "开镜（两档）": {
+  "en": "Scope (2 levels)",
+  "es": "Mirilla (2 niveles)"
+ },
+ "跑步中": {
+  "en": "Running",
+  "es": "Corriendo"
+ },
+ "劈砍": {
+  "en": "Slash",
+  "es": "Tajo"
+ },
+ "拾取": {
+  "en": "Pick up",
+  "es": "Recoger"
+ },
+ "操作目标": {
+  "en": "Use objective",
+  "es": "Usar objetivo"
+ },
+ "走近": {
+  "en": "Approach",
+  "es": "Acércate"
+ },
+ "目标操作": {
+  "en": "Objective",
+  "es": "Objetivo"
+ },
+ "进度": {
+  "en": "Progress",
+  "es": "Progreso"
+ },
+ "跟随 / 等待": {
+  "en": "Follow / Wait",
+  "es": "Seguir / Esperar"
+ },
+ "到包点按住": {
+  "en": "Hold at the site",
+  "es": "Mantén en el sitio"
+ },
+ "拆弹": {
+  "en": "Defuse",
+  "es": "Desactivar"
+ },
+ "走过去捡枪": {
+  "en": "Walk over to pick up the gun",
+  "es": "Acércate para recoger el arma"
+ },
+ "按住「安放」安放 C4 · 保持静止 3 秒": {
+  "en": "Hold Plant to plant the C4 · Stay still for 3 s",
+  "es": "Mantén Colocar para colocar el C4 · Quédate quieto 3 s"
+ },
+ "按住「": {
+  "en": "Hold ",
+  "es": "Mantén "
+ },
+ "轻触「": {
+  "en": "Tap ",
+  "es": "Toca "
+ },
+ "先拿出": {
+  "en": "First equip",
+  "es": "Primero equipa"
+ },
+ "按 G 丢掉，再走过去捡": {
+  "en": "press G to drop it, then walk over to pick up",
+  "es": "pulsa G para soltarla y luego acércate a recoger"
+ },
+ "走过去就捡起来": {
+  "en": "Walk over to pick it up",
+  "es": "Acércate para recogerla"
+ },
+ "补充弹药": {
+  "en": "Refill ammo",
+  "es": "Repone munición"
+ },
+ "换为": {
+  "en": "Swap to",
+  "es": "Cambiar por"
+ },
+ "· 先赢 3 回合": {
+  "en": "· First to 3 rounds",
+  "es": "· Gana quien consiga 3 rondas"
+ },
+ "人质已救出": {
+  "en": "Hostages rescued",
+  "es": "Rehenes rescatados"
+ },
+ "护送": {
+  "en": "Escorting",
+  "es": "Escoltando"
+ },
+ "人 → 绿色救援区": {
+  "en": "hostage(s) → green rescue zone",
+  "es": "rehén(es) → zona de rescate verde"
+ },
+ "接近人质 · 轻触跟随": {
+  "en": "Approach a hostage · Tap Follow",
+  "es": "Acércate a un rehén · Toca Seguir"
+ },
+ "接近人质 · E 让其跟随": {
+  "en": "Approach a hostage · Press E to make them follow",
+  "es": "Acércate a un rehén · Pulsa E para que te siga"
+ },
+ "阻止人质抵达救援区": {
+  "en": "Stop the hostages reaching the rescue zone",
+  "es": "Evita que los rehenes lleguen a la zona de rescate"
+ },
+ "区 ·": {
+  "en": "site ·",
+  "es": "sitio ·"
+ },
+ "C4 已拆除": {
+  "en": "C4 defused",
+  "es": "C4 desactivado"
+ },
+ "C4 已引爆": {
+  "en": "C4 detonated",
+  "es": "C4 detonado"
+ },
+ "CT 防守 A / B": {
+  "en": "CTs defend A / B",
+  "es": "Los CT defienden A / B"
+ },
+ "C4 已掉落": {
+  "en": "C4 dropped",
+  "es": "C4 en el suelo"
+ },
+ "你携带 C4": {
+  "en": "You carry the C4",
+  "es": "Llevas el C4"
+ },
+ "携带 C4": {
+  "en": "carries the C4",
+  "es": "lleva el C4"
+ },
+ "正在拆除": {
+  "en": "Defusing",
+  "es": "Desactivando"
+ },
+ "靠近拆弹 ·": {
+  "en": "Get close to defuse ·",
+  "es": "Acércate para desactivar ·"
+ },
+ "守住炸弹，等待引爆": {
+  "en": "Hold the bomb until it detonates",
+  "es": "Defiende la bomba hasta que explote"
+ },
+ "阻止安放 · 安放后须拆弹": {
+  "en": "Stop the plant · After the plant, defuse is required",
+  "es": "Evita que la coloquen · Tras colocarla hay que desactivarla"
+ },
+ "在 A / B 拿出 C4（5），按住左键 3 秒": {
+  "en": "At A / B take out the C4 (5), hold left click for 3 s",
+  "es": "En A / B saca el C4 (5) y mantén el clic izquierdo 3 s"
+ },
+ "在 A / B 按住安放 3 秒": {
+  "en": "At A / B hold to plant for 3 s",
+  "es": "En A / B mantén para colocar 3 s"
+ },
+ "回合胜利": {
+  "en": "Round won",
+  "es": "Ronda ganada"
+ },
+ "回合平局": {
+  "en": "Round drawn",
+  "es": "Ronda empatada"
+ },
+ "下一回合即将开始": {
+  "en": "Next round starting soon",
+  "es": "La siguiente ronda empieza pronto"
+ },
+ "复活保护 · 开火后结束": {
+  "en": "Spawn protection · ends on fire",
+  "es": "Protección de aparición · termina al disparar"
+ },
+ "· 观察": {
+  "en": "· spectating",
+  "es": "· observando"
+ },
+ "你已阵亡 ·": {
+  "en": "You died ·",
+  "es": "Has muerto ·"
+ },
+ "秒后复活": {
+  "en": "s until respawn",
+  "es": "s para reaparecer"
+ },
+ "本回合阵亡 · 观察": {
+  "en": "Down this round · Spectating",
+  "es": "Caído en la ronda · Observando"
+ },
+ "· 等待下回合": {
+  "en": "· Waiting for next round",
+  "es": "· Esperando la siguiente ronda"
+ },
+ "你已阵亡 · 等待下一回合": {
+  "en": "You died · Waiting for next round",
+  "es": "Has muerto · Esperando la siguiente ronda"
+ },
+ "爆头击杀": {
+  "en": "Headshot kill",
+  "es": "Baja por disparo a la cabeza"
+ },
+ "恐怖分子获胜": {
+  "en": "Terrorists win",
+  "es": "Ganan los terroristas"
+ },
+ "行动结束": {
+  "en": "Operation over",
+  "es": "Operación terminada"
+ },
+ "行动失利": {
+  "en": "Operation failed",
+  "es": "Operación fallida"
+ },
+ "目标回合结束": {
+  "en": "Objective round over",
+  "es": "Ronda de objetivo terminada"
+ },
+ "红方小队赢得本次行动 · 整装，再战": {
+  "en": "The Red squad wins this operation · Gear up, fight again",
+  "es": "El escuadrón rojo gana la operación · Prepárate y vuelve a luchar"
+ },
+ "重试陀螺仪": {
+  "en": "Retry gyroscope",
+  "es": "Reintentar giroscopio"
+ },
+ "声音已关": {
+  "en": "Sound off",
+  "es": "Sonido desactivado"
+ },
+ "声音载入中": {
+  "en": "Loading sound",
+  "es": "Cargando sonido"
+ },
+ "声音已关 · 开启": {
+  "en": "Sound off · Enable",
+  "es": "Sonido desactivado · Activar"
+ },
+ "猴岛行动（浏览器版）· 键位和指令照经典射击游戏的默认": {
+  "en": "Houdao Fire (browser edition) · keys and commands follow classic shooter defaults",
+  "es": "Houdao Fire (versión para navegador) · teclas y comandos como los de los shooters clásicos por defecto"
+ },
+ "反恐部队": {
+  "en": "Counter-Terrorists",
+  "es": "Antiterroristas"
+ },
+ "。恐怖分子：把 C4 安放在 A 点或 B 点并守到爆炸。反恐部队：不让他们安放，或者在爆炸前拆掉。先赢 3 回合的一方获胜。": {
+  "en": ". Terrorists: plant the C4 at site A or B and defend it until it explodes. Counter-Terrorists: stop them from planting, or defuse it before it explodes. First side to win 3 rounds wins.",
+  "es": ". Terroristas: planta el C4 en el punto A o B y defiéndelo hasta que explote. Antiterroristas: impide que lo planten o desactívalo antes de que explote. Gana el primer bando que consiga 3 rondas."
+ },
+ "。反恐部队：把人质护送到救援区。恐怖分子：不让他们救走。先赢 3 回合的一方获胜。": {
+  "en": ". Counter-Terrorists: escort the hostages to the rescue zone. Terrorists: stop them from rescuing them. First side to win 3 rounds wins.",
+  "es": ". Antiterroristas: escolta a los rehenes hasta la zona de rescate. Terroristas: impide que los rescaten. Gana el primer bando que consiga 3 rondas."
+ },
+ "仅反恐部队可购买": {
+  "en": "Counter-Terrorists only",
+  "es": "Solo para antiterroristas"
+ },
+ "反恐部队全员阵亡，救援失败": {
+  "en": "Counter-Terrorists eliminated, rescue failed",
+  "es": "Antiterroristas eliminados, rescate fallido"
+ },
+ "反恐部队全部被消灭": {
+  "en": "All Counter-Terrorists eliminated",
+  "es": "Todos los antiterroristas han sido eliminados"
+ },
+ "验证：赏金回合": {
+  "en": "Check: bounty round",
+  "es": "Prueba: ronda de recompensa"
+ },
+ "人物的手必须直接挂在前臂骨头上：": {
+  "en": "The character's hand must be parented directly to the forearm bone:",
+  "es": "La mano del personaje debe colgar directamente del hueso del antebrazo:"
+ },
+ "arms.glb 里没有手形 arm-": {
+  "en": "arms.glb has no hand shape arm-",
+  "es": "arms.glb no tiene la forma de mano arm-"
+ },
+ "手臂没取到，这一局没有手臂": {
+  "en": "Arms failed to load; no arms this match",
+  "es": "No se cargaron los brazos; esta partida no tendrá brazos"
+ },
+ "原创手臂还没加载": {
+  "en": "The arms are not loaded yet",
+  "es": "Los brazos aún no se han cargado"
+ },
+ "匪徒（原创）": {
+  "en": "Bandit (original)",
+  "es": "Bandido (original)"
+ },
+ "突击手（原创）": {
+  "en": "Assaulter (original)",
+  "es": "Asaltante (original)"
+ },
+ "侦察员（原创）": {
+  "en": "Recon (original)",
+  "es": "Explorador (original)"
+ },
+ "丛林佣兵（原创）": {
+  "en": "Jungle mercenary (original)",
+  "es": "Mercenario de la selva (original)"
+ },
+ "重甲破门手（原创）": {
+  "en": "Heavy breacher (original)",
+  "es": "Ariete acorazado (original)"
+ },
+ "街头枪手（原创）": {
+  "en": "Street gunman (original)",
+  "es": "Pistolero callejero (original)"
+ },
+ "以上是默认键位（和经典射击游戏一样），可以在暂停菜单的「键盘」里改，或者按 ~ 打开控制台用 bind 改。": {
+  "en": "These are the default keys (same as classic shooters). You can change them under Keyboard in the pause menu, or press ~ to open the console and use bind.",
+  "es": "Estas son las teclas por defecto (como en los shooters clásicos). Puedes cambiarlas en Teclado, dentro del menú de pausa, o pulsar ~ para abrir la consola y usar bind."
+ },
+ "已恢复成经典的默认键位": {
+  "en": "Restored the classic default keys",
+  "es": "Se restauraron las teclas clásicas por defecto"
+ },
+ "赏金回合": {
+  "en": "Bounty rounds",
+  "es": "Rondas con recompensa"
+ },
+ "键位和经典射击游戏一样：1 主武器、2 手枪、3 匕首、4 手雷、5 C4，按数字键直接换，滚轮是选中后点鼠标左键确认，Q 换回上一把，G 丢掉手里的枪；主武器和手枪各只能带一把。触屏点击切枪。重锤为 8 发高伤害手枪，适合沉稳点射；寒星弹匣为 10 发。寒星按鼠标右键开镜，别的枪右键没有功能（和原版一样）；触屏另有「精瞄」按钮。步枪适合点射，霰弹用于近战，狙击适合远射。按 3 切匕首：左键或「劈砍」快速挥刀；右键或「刺击」向前突刺，伤害更高但收刀更慢。": {
+  "en": "Keys are the same as in classic shooters: 1 primary, 2 pistol, 3 knife, 4 grenade, 5 C4; press the number to switch directly. The mouse wheel selects, then left-click confirms; Q switches to the previous weapon, G drops the weapon in hand; you can carry only one primary and one pistol. On touch, tap to switch. The Hammer is an 8-round high-damage pistol suited to steady tap-fire; the Frost Star magazine holds 10 rounds. Right mouse button scopes the Frost Star; other guns have no right-click function (as in the original); touch has a separate Aim button. Rifles suit tap-fire, shotguns close quarters, snipers long range. Press 3 for the knife: left-click or Slash swings quickly; right-click or Stab thrusts forward for more damage but a slower recovery.",
+  "es": "Las teclas son las de los shooters clásicos: 1 principal, 2 pistola, 3 cuchillo, 4 granada, 5 C4; pulsa el número para cambiar directamente. La rueda del ratón selecciona y el clic izquierdo confirma; Q vuelve al arma anterior, G suelta el arma en la mano; solo puedes llevar una principal y una pistola. En táctil, toca para cambiar. La Martillo es una pistola de 8 balas y mucho daño, ideal para disparos pausados; el cargador del Estrella es de 10. El botón derecho del ratón activa la mirilla del Estrella; las demás armas no tienen función de clic derecho (como en el original); en táctil hay un botón Apuntar aparte. Los fusiles van bien en ráfagas cortas, las escopetas en corta distancia y los francotiradores a larga. Pulsa 3 para el cuchillo: clic izquierdo o Tajo da un golpe rápido; clic derecho o Estocada ataca hacia delante con más daño pero recuperación más lenta."
+ },
+ "在出生补给区按 B 打开原版式的购买菜单，照原版的位置按数字（B-4-2 买沙砾，B-4-3 买猎隼，B-1-2 买哨兵，B-8-1 买防弹衣，B-8-4 买手雷）；逗号、句号键买子弹，F1 自动购买，F2 重买上一回合买过的。点击战斗界面「商店」打开图形商店，面板内按 1–9 或点击图片购买，Esc 关闭；打开时战斗暂停。每回合开始或复活后 20 秒内可购买。弹药补给 $200，补满所有已持枪械的备用弹药，仍需正常换弹。赏金回合可随时购买；刀战、手枪战和军备竞赛固定装备。": {
+  "en": "In your spawn supply zone press B to open the classic buy menu and press numbers in the original order (B-4-2 buys a Gravel, B-4-3 a Falcon, B-1-2 a Sentinel, B-8-1 body armor, B-8-4 a grenade); comma and period buy ammo, F1 auto-buys, F2 rebuys last round's purchases. Click Shop in the battle screen for the graphical shop: press 1–9 or click a picture to buy, Esc closes; combat pauses while it is open. You can buy within 20 seconds of a round starting or of respawning. The ammo supply costs $200 and refills reserve ammo for all guns you hold; you still need to reload normally. Bounty rounds allow buying at any time; knife duel, pistol duel and Arms Race have fixed loadouts.",
+  "es": "En tu zona de suministros pulsa B para abrir el menú de compra clásico y pulsa los números en el orden original (B-4-2 compra un Grava, B-4-3 un Halcón, B-1-2 una Centinela, B-8-1 chaleco antibalas, B-8-4 una granada); coma y punto compran munición, F1 compra automáticamente y F2 repite la compra de la ronda anterior. Haz clic en Tienda en la pantalla de combate para abrir la tienda gráfica: pulsa 1–9 o haz clic en una imagen para comprar y Esc cierra; el combate se pausa mientras está abierta. Puedes comprar durante los 20 segundos posteriores al inicio de ronda o a reaparecer. El suministro de munición cuesta $200 y rellena la reserva de todas tus armas; aun así hay que recargar normalmente. Las rondas con recompensa permiten comprar en cualquier momento; el duelo de cuchillo, el de pistola y la carrera armamentística tienen equipo fijo."
+ },
+ "走到地上的枪上就会自动捡起来；这个栏位已经有枪时，先按 G 丢掉手里的再去捡（触屏点「拾取」直接换）；弹药显示在右下角。已有同款时补充弹药；复活补满已持有武器的弹药，地面补给每 20 秒刷新。": {
+  "en": "Walk over a gun on the ground to pick it up automatically. If that slot already holds a gun, press G to drop yours first, then pick up (on touch, tap Pick up to swap directly); ammo is shown at the bottom right. Picking up the same gun refills ammo; respawning refills ammo for weapons you hold, and ground supplies refresh every 20 seconds.",
+  "es": "Camina sobre un arma del suelo para recogerla automáticamente. Si esa ranura ya tiene arma, pulsa G para soltar la tuya y luego recoge la otra (en táctil, toca Recoger para cambiar directamente); la munición se muestra abajo a la derecha. Recoger el mismo arma repone munición; al reaparecer se repone la munición de las armas que llevas, y los suministros del suelo se renuevan cada 20 segundos."
+ },
+ "反恐部队 CT": {
+  "en": "Counter-Terrorists CT",
+  "es": "Antiterroristas CT"
+ },
+ "反恐部队获胜": {
+  "en": "Counter-Terrorists win",
+  "es": "Ganan los antiterroristas"
+ }
+}

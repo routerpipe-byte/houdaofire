@@ -1,0 +1,15 @@
+node_modules/
+dist/
+dist-*/
+work/
+.tmp/
+serverdata/
+qa-shots/
+outputs/
+secrets/
+.env
+.env.*
+*.key
+*.pem
+tools/i18n/keys/
+tools/i18n/todo/

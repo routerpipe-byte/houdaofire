@@ -1,0 +1,773 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!--i18n--><script>(function(){try{var q=/[?&]lang=([A-Za-z-]+)/.exec(location.search),s=null,l='en',i,x;try{s=localStorage.getItem('houdao-lang')}catch(e){}var c=q?[q[1]]:s?[s]:(navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||'en']);for(i=0;i<c.length;i++){x=String(c[i]).toLowerCase().slice(0,2);if(x==='zh'||x==='en'||x==='es'){l=x;break}}if(q){try{localStorage.setItem('houdao-lang',l)}catch(e){}}window.__LANG=l;document.documentElement.lang=l==='zh'?'zh-CN':l;window.__setLang=function(v){try{localStorage.setItem('houdao-lang',v)}catch(e){}var u=location.href.replace(/([?&])lang=[A-Za-z-]*&?/,'$1').replace(/[?&]$/,'');if(u===location.href)location.reload();else location.replace(u)};if(l!=='zh')document.write('<script src="./i18n/'+l+'.js"><\/script>');}catch(e){}})();</script><!--/i18n-->
+<title>猴岛行动 · 服务器管理</title>
+<style>
+/*
+ * 服务器管理界面。2026-11-25 用户说「可以按现代更优的 ui 做，不用照抄」，所以不再照 hlds.exe 的样子：
+ * 左边一列导航，右边是内容；打开就是概览（服务器一启动就已经在运行，没有启动框）。
+ * 参数名、指令名还是原版的（设置页每一项下面的小字、控制台），只是不再用原版的窗口样子。
+ * 颜色跟着系统的浅色 / 深色走。
+ */
+:root{
+  color-scheme:light;
+  --page:#f3f3f1; --surface:#fcfcfb; --raised:#ffffff; --line:#e3e2dd; --line-strong:#cfcec8;
+  --text:#0b0b0b; --text-2:#52514e; --text-3:#85837d;
+  --accent:#2a78d6; --accent-text:#ffffff; --accent-soft:rgba(42,120,214,.10);
+  --good:#0f7a3d; --good-soft:rgba(15,122,61,.10); --warn:#9a6200; --warn-soft:rgba(237,161,0,.14); --bad:#c0302f; --bad-soft:rgba(192,48,47,.09);
+  --series:#2a78d6; --shadow:0 1px 2px rgba(0,0,0,.05),0 4px 14px rgba(0,0,0,.04);
+  --mono:Consolas,"Cascadia Mono","SF Mono",Menlo,monospace;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    color-scheme:dark;
+    --page:#121211; --surface:#1a1a19; --raised:#222220; --line:#2f2f2c; --line-strong:#454541;
+    --text:#f0efec; --text-2:#c3c2b7; --text-3:#8d8c84;
+    --accent:#3987e5; --accent-text:#ffffff; --accent-soft:rgba(57,135,229,.16);
+    --good:#3fbf74; --good-soft:rgba(63,191,116,.14); --warn:#e0a53a; --warn-soft:rgba(224,165,58,.14); --bad:#e66767; --bad-soft:rgba(230,103,103,.13);
+    --series:#3987e5; --shadow:0 1px 2px rgba(0,0,0,.4);
+  }
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;background:var(--page);color:var(--text);font:14px/1.55 "Segoe UI","Microsoft YaHei","PingFang SC",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+[hidden]{display:none!important}
+button,input,select,textarea{font:inherit;color:inherit}
+h1,h2,h3,p{margin:0}
+
+.app{display:grid;grid-template-columns:232px minmax(0,1fr);min-height:100%}
+.side{background:var(--surface);border-right:1px solid var(--line);display:flex;flex-direction:column;padding:18px 12px;position:sticky;top:0;height:100vh}
+.brand{display:flex;align-items:center;gap:10px;padding:2px 8px 16px}
+.brand .logo{width:30px;height:30px;border-radius:8px;background:var(--accent);color:#fff;display:grid;place-items:center;font-weight:700;font-size:15px;flex:none}
+.brand .name{font-weight:650;line-height:1.25;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.brand .sub{font-size:12px;color:var(--text-3)}
+nav{display:flex;flex-direction:column;gap:2px}
+.nav{display:flex;align-items:center;gap:10px;padding:8px 10px;border:0;background:none;border-radius:8px;cursor:pointer;color:var(--text-2);text-align:left;width:100%}
+.nav svg{width:18px;height:18px;flex:none;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.nav:hover{background:var(--accent-soft);color:var(--text)}
+.nav[aria-current=page]{background:var(--accent-soft);color:var(--accent);font-weight:600}
+.nav .count{margin-left:auto;font-size:12px;font-weight:600;color:var(--text-3);font-variant-numeric:tabular-nums}
+.side .foot{margin-top:auto;display:flex;flex-direction:column;gap:10px;padding:0 4px}
+.side .foot select.lang{font:inherit;font-size:13px;padding:5px 8px;border-radius:8px;border:1px solid var(--line);background:transparent;color:var(--text-2);cursor:pointer}
+.link-state{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--text-3);padding:0 6px}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--text-3);flex:none}
+.dot.good{background:var(--good)} .dot.bad{background:var(--bad)} .dot.warn{background:var(--warn)}
+
+main{padding:26px 32px 48px;max-width:1120px;width:100%}
+.head{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:20px}
+.head h1{font-size:22px;font-weight:650;letter-spacing:-.01em}
+.head .grow{flex:1}
+.pill{display:inline-flex;align-items:center;gap:7px;padding:3px 11px;border-radius:999px;font-size:13px;font-weight:600;background:var(--good-soft);color:var(--good)}
+.pill.bad{background:var(--bad-soft);color:var(--bad)} .pill.warn{background:var(--warn-soft);color:var(--warn)}
+.pill .dot{background:currentColor}
+.muted{color:var(--text-2)} .faint{color:var(--text-3)} .small{font-size:12.5px}
+.mono{font-family:var(--mono);font-size:13px}
+
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);padding:18px 20px}
+.card + .card,.grid + .card,.card + .grid,.alert + .card,.alert + .grid{margin-top:16px}
+.card h2{font-size:15px;font-weight:650;margin-bottom:12px}
+.card h2 .hint{font-weight:400;font-size:12.5px;color:var(--text-3);margin-left:8px}
+.grid{display:grid;gap:16px;align-items:start}
+.grid > .card{margin-top:0}
+.tiles + .grid{margin-top:16px}
+.grid.two{grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}
+.alert{border-radius:12px;padding:14px 18px;border:1px solid;display:flex;gap:14px;align-items:flex-start;flex-wrap:wrap}
+#net-check-result{margin-top:6px;border-top:1px solid var(--line,rgba(128,128,128,.25));padding-top:10px}
+.check-line{display:flex;gap:10px;align-items:flex-start;padding:7px 0;font-size:13.5px;line-height:1.55}
+.check-mark{flex:none;width:20px;height:20px;border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:700;color:#fff;margin-top:1px;background:var(--text-3)}
+.check-line.ok .check-mark{background:var(--good,#16a34a)}.check-line.warn .check-mark{background:var(--warn)}.check-line.bad .check-mark{background:var(--bad)}
+.check-line.bad{font-weight:600}
+.alert.bad{background:var(--bad-soft);border-color:color-mix(in srgb,var(--bad) 35%,transparent)}
+.alert.warn{background:var(--warn-soft);border-color:color-mix(in srgb,var(--warn) 35%,transparent)}
+.alert .body{flex:1;min-width:240px}
+.alert .title{font-weight:650;margin-bottom:2px}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:7px 14px;border-radius:8px;border:1px solid var(--line-strong);background:var(--raised);cursor:pointer;font-weight:550;white-space:nowrap;transition:background .12s,border-color .12s}
+.btn:hover{border-color:var(--text-3)}
+.btn:active{transform:translateY(1px)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-text)}
+.btn.primary:hover{filter:brightness(1.07)}
+.btn.danger{color:var(--bad);border-color:color-mix(in srgb,var(--bad) 40%,var(--line-strong))}
+.btn.danger:hover{background:var(--bad-soft)}
+.btn.ghost{border-color:transparent;background:none;color:var(--text-2)}
+.btn.ghost:hover{background:var(--accent-soft);color:var(--text)}
+.btn.sm{padding:4px 10px;font-size:13px}
+.btn:disabled{opacity:.5;cursor:default}
+:is(.btn,.nav,input,select,textarea,.seg button,.switch input):focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+input[type=text],input[type=number],input[type=password],select,textarea{background:var(--raised);border:1px solid var(--line-strong);border-radius:8px;padding:7px 10px;min-width:0;width:100%}
+input:focus,select:focus,textarea:focus{border-color:var(--accent);outline:none;box-shadow:0 0 0 3px var(--accent-soft)}
+textarea{resize:vertical;min-height:84px;line-height:1.5}
+.seg{display:inline-flex;background:var(--page);border:1px solid var(--line);border-radius:9px;padding:3px;gap:2px}
+.seg button{border:0;background:none;padding:5px 14px;border-radius:6px;cursor:pointer;color:var(--text-2);font-weight:550}
+.seg button:disabled{opacity:.4;cursor:not-allowed}
+.seg button[aria-pressed=true]{background:var(--raised);color:var(--text);box-shadow:0 1px 2px rgba(0,0,0,.14)}
+.switch{position:relative;display:inline-block;width:40px;height:23px;flex:none}
+.switch input{position:absolute;inset:0;opacity:0;margin:0;cursor:pointer;width:100%;height:100%}
+.switch i{position:absolute;inset:0;border-radius:999px;background:var(--line-strong);transition:background .15s;pointer-events:none}
+.switch i::after{content:"";position:absolute;left:3px;top:3px;width:17px;height:17px;border-radius:50%;background:#fff;transition:transform .15s;box-shadow:0 1px 2px rgba(0,0,0,.3)}
+.switch input:checked + i{background:var(--accent)}
+.switch input:checked + i::after{transform:translateX(17px)}
+
+/* 概览 */
+.hero{display:flex;gap:24px;flex-wrap:wrap}
+.hero .info{flex:1;min-width:260px}
+.hero .info .name{font-size:19px;font-weight:650}
+.facts{display:flex;gap:6px 22px;flex-wrap:wrap;margin-top:8px;color:var(--text-2);font-size:13.5px}
+.facts b{color:var(--text);font-weight:600}
+.join{flex:1.2;min-width:300px}
+.join .label{font-size:12.5px;color:var(--text-3);margin-bottom:6px}
+.url{display:flex;align-items:center;gap:8px;padding:6px 6px 6px 12px;border:1px solid var(--line);border-radius:9px;background:var(--raised)}
+.url + .url{margin-top:8px}
+.url code{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-family:var(--mono);font-size:13.5px}
+.url .tag{font-size:12px;color:var(--text-3);white-space:nowrap}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(168px,1fr));gap:12px}
+.tile{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px 10px;box-shadow:var(--shadow);min-width:0}
+.tile .label{font-size:12.5px;color:var(--text-2)}
+.tile .value{font-size:26px;font-weight:650;letter-spacing:-.02em;line-height:1.25;font-variant-numeric:tabular-nums}
+.tile .value small{font-size:13px;font-weight:500;color:var(--text-3);letter-spacing:0;margin-left:4px}
+.tile .note{font-size:12px;color:var(--text-3);min-height:18px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.spark{position:relative;height:38px;margin-top:6px}
+.spark svg{display:block;width:100%;height:100%;overflow:visible}
+.spark .line{fill:none;stroke:var(--series);stroke-width:2;stroke-linejoin:round;stroke-linecap:round;vector-effect:non-scaling-stroke}
+.spark .area{fill:var(--series);opacity:.10;stroke:none}
+.spark .cross{stroke:var(--text-3);stroke-width:1;vector-effect:non-scaling-stroke}
+.spark .tip{position:absolute;bottom:100%;transform:translateX(-50%);background:var(--text);color:var(--surface);font-size:12px;padding:2px 7px;border-radius:6px;white-space:nowrap;pointer-events:none;font-variant-numeric:tabular-nums}
+.spark .pin{position:absolute;width:8px;height:8px;border-radius:50%;background:var(--series);border:2px solid var(--surface);transform:translate(-50%,-50%);pointer-events:none}
+.field{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.field + .field{margin-top:14px}
+.field > .name{width:92px;color:var(--text-2);flex:none}
+.field > .grow{flex:1;min-width:160px}
+.loglines{font-family:var(--mono);font-size:12.5px;line-height:1.7;color:var(--text-2);overflow:hidden}
+.loglines div{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.loglines .t,.console .t{color:var(--text-3)}
+
+/* 表格 */
+.tablewrap{overflow:auto;margin:0 -20px -18px;border-top:1px solid var(--line)}
+table{border-collapse:collapse;width:100%}
+th{text-align:left;font-weight:550;font-size:12.5px;color:var(--text-3);padding:9px 12px;white-space:nowrap;border-bottom:1px solid var(--line)}
+td{padding:10px 12px;border-bottom:1px solid var(--line);white-space:nowrap;font-variant-numeric:tabular-nums}
+th:first-child,td:first-child{padding-left:20px} th:last-child,td:last-child{padding-right:20px}
+tbody tr:last-child td{border-bottom:0}
+tbody tr:hover td{background:var(--accent-soft)}
+td.num,th.num{text-align:right}
+td.act{text-align:right}
+td.act .btn + .btn{margin-left:6px}
+.team{display:inline-flex;align-items:center;gap:6px}
+.team i{width:8px;height:8px;border-radius:2px;background:var(--text-3)}
+.team.blue i{background:#3987e5} .team.red i{background:#d95926}
+.empty{padding:38px 20px;text-align:center;color:var(--text-3)}
+
+/* 设置 */
+.set{display:grid;grid-template-columns:minmax(0,1fr) 220px;gap:6px 20px;align-items:center;padding:13px 0;border-bottom:1px solid var(--line)}
+.set:last-child{border-bottom:0;padding-bottom:0} .set:first-of-type{padding-top:2px}
+.set .what .title{font-weight:550}
+.set .what .desc{font-size:12.5px;color:var(--text-3)}
+.set .what code{font-family:var(--mono);font-size:12px;color:var(--text-3);background:var(--page);padding:0 5px;border-radius:4px;margin-right:6px}
+.set .ctl{display:flex;justify-content:flex-end;align-items:center;gap:8px}
+.set.wide{grid-template-columns:1fr}
+.set.wide .ctl{justify-content:flex-start;flex-wrap:wrap}
+details.card > summary{cursor:pointer;font-weight:650;font-size:15px;list-style:none;display:flex;align-items:center;gap:8px}
+details.card > summary::-webkit-details-marker{display:none}
+details.card > summary::before{content:"›";display:inline-block;transition:transform .15s;color:var(--text-3);font-size:18px;line-height:1}
+details.card[open] > summary::before{transform:rotate(90deg)}
+details.card[open] > summary{margin-bottom:10px}
+.badge{font-size:11.5px;font-weight:600;padding:1px 8px;border-radius:999px;background:var(--warn-soft);color:var(--warn)}
+@media (max-width:640px){.set{grid-template-columns:1fr}.set .ctl{justify-content:flex-start}}
+
+/* 控制台 */
+.console{font-family:var(--mono);font-size:13px;line-height:1.6;background:var(--page);border:1px solid var(--line);border-radius:10px;padding:12px 14px;height:min(58vh,560px);overflow:auto;white-space:pre-wrap;word-break:break-all}
+.console .cmd{color:var(--accent);font-weight:600}
+.inline{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.inline > input,.inline > select{flex:1;min-width:140px}
+.inline > select.fit{flex:0 0 auto;width:auto}
+
+dialog{border:1px solid var(--line);border-radius:14px;background:var(--surface);color:var(--text);padding:22px 24px;width:min(420px,calc(100vw - 32px));box-shadow:0 20px 60px rgba(0,0,0,.35)}
+dialog::backdrop{background:rgba(0,0,0,.45)}
+dialog h2{font-size:17px;margin-bottom:6px}
+dialog .actions{display:flex;justify-content:flex-end;gap:8px;margin-top:20px}
+dialog label.check{display:flex;align-items:center;gap:8px;margin-top:8px}
+.toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%);background:var(--text);color:var(--surface);padding:9px 18px;border-radius:10px;box-shadow:0 8px 30px rgba(0,0,0,.3);max-width:min(560px,calc(100vw - 32px));z-index:20;font-weight:500}
+.gone{min-height:100vh;display:grid;place-items:center;text-align:center;padding:24px}
+.gone h1{font-size:22px;margin-bottom:8px}
+
+@media (max-width:860px){
+  .app{grid-template-columns:1fr}
+  .side{position:static;height:auto;flex-direction:row;align-items:center;gap:8px;padding:10px 12px;border-right:0;border-bottom:1px solid var(--line);overflow-x:auto}
+  .brand{padding:0 8px 0 0}.brand .text{display:none}
+  nav{flex-direction:row}.nav span.label{display:none}.nav .count{margin-left:0}
+  .side .foot{margin:0 0 0 auto;flex-direction:row;align-items:center}.link-state span{display:none}
+  main{padding:18px 16px 40px}
+}
+</style>
+</head>
+<body>
+<div class="app" id="app" hidden>
+  <aside class="side">
+    <div class="brand"><div class="logo" aria-hidden="true">猴</div><div class="text" style="min-width:0"><div class="name" id="brand-name">猴岛行动服务器</div><div class="sub">服务器管理</div></div></div>
+    <nav aria-label="页面">
+      <button class="nav" data-page="overview" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13h6V4H4zM14 20h6v-9h-6zM4 20h6v-3H4zM14 7h6V4h-6z"/></svg><span class="label">概览</span></button>
+      <button class="nav" data-page="players" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 19c.6-3.2 2.9-5 6-5s5.400 1.800 6 5M16 5.200a3.200 3.200 0 0 1 0 5.600M18 14.500c1.700.700 2.700 2.200 3 4.500"/></svg><span class="label">玩家</span><span class="count" id="nav-players"></span></button>
+      <button class="nav" data-page="settings" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></svg><span class="label">设置</span></button>
+      <button class="nav" data-page="bans" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M6.500 6.500l11 11"/></svg><span class="label">封禁</span><span class="count" id="nav-bans"></span></button>
+      <button class="nav" data-page="console" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.500"/><path d="M7 10l3 2.500L7 15M13 15h4"/></svg><span class="label">控制台</span></button>
+    </nav>
+    <div class="foot">
+      <div class="link-state"><i class="dot good" id="link-dot"></i><span id="link-text">已连接服务器程序</span></div>
+      <button class="btn danger" id="quit" type="button">关闭服务器</button>
+      <select class="lang" id="lang" translate="no" aria-label="Language" onchange="__setLang(this.value)"><option value="zh">中文</option><option value="en">English</option><option value="es">Español</option></select><script>document.getElementById('lang').value=window.__LANG||'zh'</script>
+    </div>
+  </aside>
+
+  <main>
+    <div class="head"><h1 id="page-title">概览</h1><span class="pill" id="status-pill"><i class="dot"></i><span id="status-text">运行中</span></span><span class="grow"></span><span class="muted small" id="head-facts"></span></div>
+    <div class="alert warn" id="lost" hidden><div class="body"><div class="title">和服务器程序断开了</div><div class="small muted">黑窗口是不是关了？重新双击「启动服务器.bat」，这个页面会自己恢复。</div></div></div>
+
+    <!-- 概览 -->
+    <section id="page-overview" hidden>
+      <div class="alert bad" id="not-started" hidden>
+        <div class="body"><div class="title">服务器没有开起来</div><div class="small" id="start-error"></div></div>
+        <div class="inline"><label for="retry-port" class="small muted">网页端口</label><input id="retry-port" type="number" min="1" max="65535" style="width:110px;flex:none"><button class="btn primary" id="retry-start" type="button">启动</button></div>
+      </div>
+      <div class="card hero">
+        <div class="info">
+          <div class="name" id="ov-name"></div>
+          <div class="facts"><span>地图 <b id="ov-map"></b></span><span>模式 <b id="ov-mode"></b></span><span>已运行 <b id="ov-uptime"></b></span><span>比分 <b id="ov-score"></b></span><span id="ov-timeleft-box" hidden>这一场还剩 <b id="ov-timeleft"></b></span><span>密码 <b id="ov-password"></b></span></div>
+          <div class="facts"><span id="ov-network"></span></div>
+        </div>
+        <div class="join"><div class="label">玩家入口：把网址发给玩家，用浏览器打开就进游戏</div><div id="ov-urls"></div></div>
+      </div>
+      <div class="tiles" id="tiles" style="margin-top:16px"></div>
+      <div class="grid two">
+        <div class="card">
+          <h2>对局</h2>
+          <div class="field"><span class="name"><label for="ov-map-select">地图</label></span><select id="ov-map-select" class="grow"></select></div>
+          <div class="field"><span class="name">游戏模式</span><div class="seg" id="ov-mode-seg" role="group" aria-label="游戏模式"><button type="button" data-mode="deathmatch">团队死斗</button><button type="button" data-mode="demolition">爆破</button></div></div>
+          <div class="field"><span class="name"><label for="ov-bots">机器人</label></span><select id="ov-bots" class="grow"></select></div>
+          <div class="field"><span class="name">本局</span><button class="btn" id="ov-restart" type="button">重新开始</button><span class="small faint">比分清零，所有人回出生点</span></div>
+          <p class="small faint" style="margin-top:14px" id="ov-map-note"></p>
+        </div>
+        <div class="card">
+          <h2>对所有人说</h2>
+          <div class="inline"><input id="say-text" type="text" maxlength="200" placeholder="显示在每个玩家的聊天栏里"><button class="btn primary" id="say-send" type="button">发送</button></div>
+          <h2 style="margin-top:20px">最近的日志 <button class="btn ghost sm" type="button" data-goto="console" style="float:right;margin-top:-4px">打开控制台</button></h2>
+          <div class="loglines" id="ov-log"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 玩家 -->
+    <section id="page-players" hidden>
+      <div class="card">
+        <h2>在线玩家 <span class="hint" id="pl-summary"></span></h2>
+        <div class="tablewrap"><table><thead><tr><th>#</th><th>名字</th><th>队伍</th><th class="num">击杀</th><th class="num">阵亡</th><th class="num">延迟</th><th class="num">帧率</th><th class="num">在线</th><th>IP 地址</th><th>身份</th><th></th></tr></thead><tbody id="pl-body"></tbody></table><div class="empty" id="pl-empty">现在没有玩家在线。把概览页的入口网址发给他们。</div></div>
+      </div>
+    </section>
+
+    <!-- 设置 -->
+    <section id="page-settings" hidden>
+      <div class="card" id="set-basic"><h2>基本</h2></div>
+      <div class="card" id="set-game"><h2>对局规则 <span class="hint">改了马上生效，并写进 server.cfg</span></h2></div>
+      <div class="card" id="set-net">
+        <h2>网络 <span class="hint">这一组改了要重启服务器，在线的玩家会断开再自动连回来</span></h2>
+        <div class="set"><div class="what"><div class="title"><label for="net-port">网页端口</label></div><div class="desc">玩家用浏览器打开的端口（TCP）。80 的话网址后面不用写端口；被别的程序占了就换一个，比如 8080</div></div><div class="ctl"><input id="net-port" type="number" min="1" max="65535"></div></div>
+        <div class="set"><div class="what"><div class="title"><label for="net-udp">对局数据端口段</label></div><div class="desc">UDP，每个在线玩家占其中一个。防火墙、路由器要放行这一段</div></div><div class="ctl"><input id="net-udp" type="text" maxlength="11" placeholder="27015-27045"></div></div>
+        <div class="set"><div class="what"><div class="title">谁能进</div><div class="desc">局域网：同一个路由器下的电脑、手机。互联网：这台电脑要有外面连得进来的公网 IP（家用宽带常常没有，点下面的「联网自检」能查），并放行上面两种端口。互联网（打洞）：没有公网 IP 时用，不用设路由器</div></div><div class="ctl"><div class="seg" id="net-kind" role="group" aria-label="网络"><button type="button" data-net="lan">局域网</button><button type="button" data-net="internet">互联网</button><button type="button" data-net="punch">互联网（打洞）</button></div></div></div>
+        <div class="set" id="net-rv-row"><div class="what"><div class="title"><label for="net-rv">牵线服务的地址</label></div><div class="desc">这台电脑没有外面连得进来的公网 IP 时用：服务器自己连到牵线服务上，外面的玩家打开牵线服务的网址进来，对局数据在玩家和这台电脑之间直接打通。填 Cloudflare 上那个 Worker 的网址</div></div><div class="ctl"><input id="net-rv" type="url" maxlength="120" placeholder="https://houdao-play.xxx.workers.dev" style="min-width:300px"></div></div>
+        <div class="set" id="net-ip-row"><div class="what"><div class="title"><label for="net-ip">公网 IP</label></div><div class="desc">云服务器的公网 IP 通常不在网卡上，要在这里写明，公网的玩家才连得上</div></div><div class="ctl"><input id="net-ip" type="text" maxlength="45" placeholder="例如 203.0.113.9"></div></div>
+        <div class="set wide"><div class="ctl"><button class="btn primary" id="net-save" type="button" disabled>保存并重启服务器</button><button class="btn ghost" id="net-reset" type="button" disabled>放弃修改</button><span class="small faint" id="net-hint"></span></div></div>
+        <div class="set"><div class="what"><div class="title">联网自检</div><div class="desc">查一遍：局域网里别人用哪个地址进、防火墙放行了没有、端口够不够、这台电脑能不能当公网服务器。会向外查询一次本机的公网地址，大约 10 秒</div></div><div class="ctl"><button class="btn" id="net-check" type="button">开始自检</button></div></div>
+        <div id="net-check-result" hidden></div>
+      </div>
+      <div class="card" id="set-admin">
+        <h2>远程管理 <span class="hint">在别的电脑上用浏览器管理这台服务器，要先用管理密码登录</span></h2>
+        <div class="set"><div class="what"><div class="title">管理密码</div><div class="desc" id="adm-pass-desc"></div></div><div class="ctl"><button class="btn" id="adm-pass-toggle" type="button">设置密码</button></div></div>
+        <div class="set wide" id="adm-pass-form" hidden><div class="ctl">
+          <input type="password" id="adm-current" placeholder="现在的密码" autocomplete="current-password" maxlength="128" style="max-width:190px" hidden>
+          <input type="password" id="adm-new" placeholder="新密码（至少 8 位）" autocomplete="new-password" maxlength="128" style="max-width:190px">
+          <input type="password" id="adm-again" placeholder="再输一遍" autocomplete="new-password" maxlength="128" style="max-width:190px">
+          <button class="btn primary" id="adm-pass-save" type="button">保存密码</button><button class="btn ghost" id="adm-pass-clear" type="button" hidden>去掉密码</button>
+        </div></div>
+        <div class="set"><div class="what"><div class="title">远程管理</div><div class="desc" id="adm-remote-desc"></div></div><div class="ctl"><button class="btn" id="adm-remote" type="button"></button></div></div>
+        <div class="set wide" id="adm-urls-row" hidden><div class="what"><div class="title">在别的电脑上打开</div><div class="mono" id="adm-urls" style="margin:4px 0;word-break:break-all"></div><div class="desc">防火墙要放行这个端口（TCP）。这是普通的 http，密码在网上是明文传的：在信不过的网络上用，前面套一层 https（比如 Nginx），或者走 SSH 转发。连续输错密码会被暂时挡住。</div></div></div>
+        <div class="set" id="adm-logout-row" hidden><div class="what"><div class="title">退出登录</div><div class="desc">你现在是从别的电脑登录进来的</div></div><div class="ctl"><button class="btn" id="adm-logout" type="button">退出登录</button></div></div>
+      </div>
+      <details class="card" id="set-dead"><summary>还不起作用的原版选项 <span class="badge" id="dead-count"></span></summary><p class="small faint" style="margin-bottom:6px">这些是原版里有、本游戏还没有对应功能的项。可以先设好（会存进 server.cfg），功能做出来以后才生效。</p></details>
+      <div class="card"><h2>文件位置</h2><p class="mono" id="set-dir" style="word-break:break-all"></p><p class="small faint" style="margin-top:6px">server.cfg（上面的设置）、banned.cfg 和 listip.cfg（封禁名单）、motd.txt（进服公告）、logs/（每天一个日志文件）</p></div>
+    </section>
+
+    <!-- 封禁 -->
+    <section id="page-bans" hidden>
+      <div class="card">
+        <h2>添加封禁</h2>
+        <div class="inline">
+          <select id="bn-kind" class="fit" aria-label="封什么"><option value="ip">IP 地址</option><option value="id">身份</option></select>
+          <input id="bn-value" type="text" maxlength="64" placeholder="例如 192.168.1.23" aria-label="要封的 IP 或身份">
+          <select id="bn-minutes" class="fit" aria-label="期限"><option value="0">永久</option><option value="5">5 分钟</option><option value="30">30 分钟</option><option value="1440">1 天</option></select>
+          <button class="btn primary" id="bn-add" type="button">添加</button>
+        </div>
+        <p class="small faint" style="margin-top:10px">要封在线的人，去「玩家」页点他那一行的「封禁」更快。按身份封不牢靠（对方清一下浏览器数据就换了身份），要管用请封 IP。有期限的封禁重启服务器后就没了。</p>
+      </div>
+      <div class="card">
+        <h2>封禁名单</h2>
+        <div class="tablewrap"><table><thead><tr><th>类型</th><th>IP 地址 / 身份</th><th>期限</th><th></th></tr></thead><tbody id="bn-body"></tbody></table><div class="empty" id="bn-empty">封禁名单是空的</div></div>
+      </div>
+    </section>
+
+    <!-- 控制台 -->
+    <section id="page-console" hidden>
+      <div class="card">
+        <h2>控制台 <span class="hint">指令和经典射击游戏的服务器一样：status、kick、banid、addip、changelevel、say……敲 help 看全部</span></h2>
+        <div class="console" id="console-log" tabindex="0" aria-label="服务器日志"></div>
+        <div class="inline" style="margin-top:12px"><input id="console-input" class="mono" type="text" maxlength="400" placeholder="敲指令，回车发送" autocomplete="off" spellcheck="false" aria-label="指令"><button class="btn primary" id="console-send" type="button">发送</button></div>
+      </div>
+    </section>
+  </main>
+</div>
+
+<div class="gone" id="gone" hidden><div><h1>服务器已经关闭</h1><p class="muted">要重新开服，再双击一次「启动服务器.bat」。这个页面可以关掉了。</p></div></div>
+<div class="gone" id="login" hidden><form id="login-form" style="width:min(340px,86vw)">
+  <h1>服务器管理</h1>
+  <p class="muted" style="margin:6px 0 16px">这是远程管理，先输入管理密码。</p>
+  <input type="password" id="login-password" autocomplete="current-password" placeholder="管理密码" maxlength="128" aria-label="管理密码">
+  <button class="btn primary" type="submit" id="login-button" style="width:100%;margin-top:10px">登录</button>
+  <p class="small" id="login-error" role="alert" style="color:var(--bad);min-height:20px;margin-top:10px"></p>
+  <p class="small faint" id="login-plain" hidden>这条连接没有加密，密码在网上是明文传的：不要在信不过的网络（比如公共 Wi-Fi）上登录。</p>
+</form></div>
+<div class="gone" id="waiting"><div><h1>正在连接服务器程序…</h1><p class="muted">如果一直停在这里，说明服务器程序没有在运行：双击「启动服务器.bat」。</p></div></div>
+
+<dialog id="ban-dialog">
+  <h2 id="ban-who"></h2>
+  <p class="small muted" id="ban-hint">封禁后会马上把他踢出去。</p>
+  <div class="field" style="margin-top:14px"><span class="name"><label for="ban-minutes">期限</label></span><select id="ban-minutes" class="grow"><option value="0">永久</option><option value="5">5 分钟</option><option value="30">30 分钟</option><option value="1440">1 天</option></select></div>
+  <label class="check"><input type="checkbox" id="ban-ip" checked> 封他的 IP 地址 <span class="small faint" id="ban-ip-note"></span></label>
+  <label class="check"><input type="checkbox" id="ban-id" checked> 封他的身份 <span class="small faint">（存在对方浏览器里，不牢靠）</span></label>
+  <div class="actions"><button class="btn" id="ban-cancel" type="button">取消</button><button class="btn primary" id="ban-ok" type="button">封禁并踢出</button></div>
+</dialog>
+<dialog id="confirm-dialog">
+  <h2 id="confirm-title"></h2>
+  <p class="muted" id="confirm-text"></p>
+  <div class="actions"><button class="btn" id="confirm-no" type="button">取消</button><button class="btn primary" id="confirm-yes" type="button">确定</button></div>
+</dialog>
+<div class="toast" id="toast" role="status" hidden></div>
+
+<script>
+'use strict';
+const $ = id => document.getElementById(id);
+/** 造一个元素。玩家的名字、聊天这些别人写的字只走 textContent，不拼进 HTML */
+function h(tag, props, ...kids) {
+  const el = document.createElement(tag);
+  for (const [key, value] of Object.entries(props || {})) { if (key === 'class') el.className = value; else if (key in el) el[key] = value; else el.setAttribute(key, value); }
+  for (const kid of kids) if (kid !== null && kid !== undefined) el.append(kid);
+  return el;
+}
+const pad = n => String(n).padStart(2, '0');
+const span = seconds => (seconds >= 3600 ? Math.floor(seconds / 3600) + ':' : '') + pad(Math.floor(seconds / 60) % 60) + ':' + pad(Math.floor(seconds) % 60);
+const MODES = { deathmatch: '团队死斗', demolition: '爆破' };
+const PAGES = { overview: '概览', players: '玩家', settings: '设置', bans: '封禁', console: '控制台' };
+/** 地图在界面上的名字（指令里用的是括号里的原名）；名字和能打的模式由服务器程序给 */
+const mapLabel = map => state && state.mapInfo && state.mapInfo[map] ? state.mapInfo[map].label + '（' + map + '）' : map;
+const mapModes = map => state && state.mapInfo && state.mapInfo[map] ? state.mapInfo[map].modes : ['deathmatch', 'demolition'];
+
+async function api(path, body) {
+  const response = await fetch(path, body === undefined ? { cache: 'no-store' } : { method: 'POST', headers: { 'Content-Type': 'application/json', 'X-Houdao-Admin': '1' }, body: JSON.stringify(body) });
+  if (response.status === 401) throw Object.assign(new Error('要先登录'), { login: true });
+  if (!response.ok) throw new Error('服务器程序拒绝了请求（' + response.status + '）');
+  return response.json();
+}
+
+// ── 管理密码、远程管理 ───────────────────────────────────
+/** 从别的电脑打开、还没登录：只显示登录页 */
+function showLogin() {
+  if (!$('login').hidden) return;
+  $('app').hidden = true; $('waiting').hidden = true; $('gone').hidden = true; $('login').hidden = false;
+  $('login-plain').hidden = location.protocol === 'https:';
+  $('login-password').focus();
+}
+let loginWait = 0;
+$('login-form').addEventListener('submit', async event => {
+  event.preventDefault();
+  const button = $('login-button'), input = $('login-password');
+  if (button.disabled || !input.value) return;
+  button.disabled = true; $('login-error').textContent = '';
+  try {
+    const result = await api('/api/login', { password: input.value });
+    if (result.ok) { input.value = ''; $('login').hidden = true; $('waiting').hidden = false; button.disabled = false; await refresh(); return; }
+    input.value = ''; input.focus();
+    clearInterval(loginWait);
+    let left = Number(result.wait) || 0;
+    const show = () => { $('login-error').textContent = result.error + (left > 0 ? '（还要等 ' + (left >= 60 ? Math.ceil(left / 60) + ' 分钟' : left + ' 秒') + '）' : ''); button.disabled = left > 0; };
+    show();
+    if (left > 0) loginWait = setInterval(() => { left--; show(); if (left <= 0) { clearInterval(loginWait); $('login-error').textContent = ''; } }, 1000);
+  } catch (error) { $('login-error').textContent = error.login ? '服务器没有接受这次登录，刷新页面再试' : error.message; button.disabled = false; }
+});
+async function adminPost(path, body, done) {
+  try { const result = await api(path, body); if (!result.ok) { toast(result.error || '没有改成'); return false; } if (done) toast(done); await refresh(); return true; }
+  catch (error) { if (error.login) showLogin(); else toast(error.message); return false; }
+}
+$('adm-pass-toggle').addEventListener('click', () => { const form = $('adm-pass-form'); form.hidden = !form.hidden; if (!form.hidden) (state.admin.local || !state.admin.hasPassword ? $('adm-new') : $('adm-current')).focus(); });
+$('adm-pass-save').addEventListener('click', async () => {
+  const fresh = $('adm-new').value, again = $('adm-again').value;
+  if (fresh !== again) { toast('两次输的新密码不一样'); return; }
+  if (await adminPost('/api/admin/password', { password: fresh, current: $('adm-current').value }, '管理密码已保存')) { $('adm-new').value = $('adm-again').value = $('adm-current').value = ''; $('adm-pass-form').hidden = true; }
+});
+$('adm-pass-clear').addEventListener('click', async () => {
+  if (!confirm('去掉管理密码？远程管理会跟着关闭，以后只能在这台电脑上管理。')) return;
+  if (await adminPost('/api/admin/password', { password: '' }, '管理密码已去掉，远程管理已关闭')) $('adm-pass-form').hidden = true;
+});
+$('adm-remote').addEventListener('click', async () => {
+  const on = !state.admin.remote;
+  if (!on && !state.admin.local && !confirm('关掉远程管理以后，你这边就进不来了，要到服务器那台电脑上才能再打开。确定关掉？')) return;
+  await adminPost('/api/admin/remote', { on }, on ? '远程管理已打开' : '远程管理已关闭');
+});
+$('adm-logout').addEventListener('click', async () => { try { await api('/api/logout', {}); } catch { /* 反正要回登录页 */ } state = null; showLogin(); });
+function renderAdmin() {
+  const a = state.admin; if (!a) return;
+  $('adm-pass-desc').textContent = a.hasPassword ? '已经设了。' + (a.local ? '在这台电脑上改不用输旧密码' : '改密码要先输现在的密码') : '还没有设。设了才能打开远程管理';
+  $('adm-pass-toggle').textContent = a.hasPassword ? '修改密码' : '设置密码';
+  $('adm-current').hidden = a.local || !a.hasPassword; $('adm-pass-clear').hidden = !(a.local && a.hasPassword);
+  $('adm-remote-desc').textContent = a.remote ? '开着：别的电脑用管理密码登录后可以管理这台服务器' + (a.sessions ? '（现在有 ' + a.sessions + ' 个登录着）' : '') : a.hasPassword ? '关着：只有这台电脑能打开管理界面' : '关着。先设一个管理密码才能打开';
+  $('adm-remote').textContent = a.remote ? '关闭远程管理' : '打开远程管理'; $('adm-remote').className = 'btn' + (a.remote ? '' : ' primary');
+  $('adm-remote').disabled = !a.remote && (!a.hasPassword || !a.local);
+  $('adm-urls-row').hidden = !a.remote; $('adm-urls').textContent = a.urls.join('　　');
+  $('adm-logout-row').hidden = a.local;
+}
+/** 第一次在本机打开管理界面：问一下要不要设管理密码（概览页顶上的一块，设了或者点了「暂不设置」就不再出现） */
+function renderAdminSetup() {
+  const a = state.admin, want = !!a && a.local && !a.asked;
+  let card = document.getElementById('admin-setup');
+  if (want && !card) {
+    const first = h('input', { type: 'password', placeholder: '管理密码（至少 8 位）', autocomplete: 'new-password', maxLength: 128, style: 'max-width:200px' });
+    const second = h('input', { type: 'password', placeholder: '再输一遍', autocomplete: 'new-password', maxLength: 128, style: 'max-width:200px' });
+    const save = h('button', { class: 'btn primary', type: 'button' }, '设置密码'), skip = h('button', { class: 'btn ghost', type: 'button' }, '暂不设置');
+    save.addEventListener('click', async () => {
+      if (first.value !== second.value) { toast('两次输的密码不一样'); return; }
+      if (await adminPost('/api/admin/password', { password: first.value }, '管理密码设好了。要让别的电脑也能管理，在这里打开「远程管理」')) showPage('settings');
+    });
+    skip.addEventListener('click', () => adminPost('/api/admin/asked', {}));
+    card = h('div', { class: 'alert', id: 'admin-setup', style: 'background:var(--accent-soft);border-color:var(--line-strong)' },
+      h('div', { class: 'body' }, h('div', { class: 'title' }, '要不要给管理界面设一个密码？'), h('div', { class: 'small muted' }, '设了密码并打开「远程管理」以后，别的电脑也能用浏览器管理这台服务器，要先输这个密码。不设的话只能在这台电脑上管理。以后都可以在「设置」里改。')),
+      h('div', { style: 'display:flex;gap:8px;align-items:center;flex-wrap:wrap' }, first, second, save, skip));
+    $('page-overview').prepend(card);
+  }
+  if (card) card.hidden = !want;
+}
+let toastTimer = 0;
+function toast(text) { const el = $('toast'); el.textContent = text; el.hidden = false; clearTimeout(toastTimer); toastTimer = setTimeout(() => { el.hidden = true; }, 3400); }
+async function command(line, quiet) { try { const result = await api('/api/command', { line }); if (!quiet && result.out.length) toast(result.out[result.out.length - 1]); await refresh(); return result.out; } catch (error) { toast(error.message); return []; } }
+async function setCvar(name, value) { try { const result = await api('/api/cvar', { name, value }); if (!result.ok) toast(result.error || '没有改成'); await refresh(); return result; } catch (error) { toast(error.message); return { ok: false }; } }
+/** 要人点一下「确定」才做的事（关服、重启这类会让玩家掉线的） */
+function ask(title, text, yes) {
+  return new Promise(resolve => {
+    const dialog = $('confirm-dialog'); $('confirm-title').textContent = title; $('confirm-text').textContent = text; $('confirm-yes').textContent = yes || '确定';
+    const done = value => { dialog.close(); $('confirm-yes').onclick = $('confirm-no').onclick = dialog.oncancel = null; resolve(value); };
+    $('confirm-yes').onclick = () => done(true); $('confirm-no').onclick = () => done(false); dialog.oncancel = () => done(false);
+    dialog.showModal();
+  });
+}
+
+let state = null, logSeq = 0, quitting = false, misses = 0, settingsBuilt = false, motdLoaded = false, netDirty = false;
+const cvar = name => state.cvars.find(item => item.name === name);
+const logLines = [];
+
+// ── 换页 ─────────────────────────────────────────────────
+let page = 'overview';
+function showPage(name, quiet) {
+  page = PAGES[name] ? name : 'overview';
+  document.querySelectorAll('.nav').forEach(el => { if (el.dataset.page === page) el.setAttribute('aria-current', 'page'); else el.removeAttribute('aria-current'); });
+  document.querySelectorAll('main > section').forEach(el => { el.hidden = el.id !== 'page-' + page; });
+  $('page-title').textContent = PAGES[page];
+  if (!quiet && location.hash !== '#' + page) history.replaceState(null, '', '#' + page);
+  if (page === 'console') { const log = $('console-log'); log.scrollTop = log.scrollHeight; $('console-input').focus(); }
+  if (state) render();
+}
+document.querySelectorAll('.nav').forEach(el => el.addEventListener('click', () => showPage(el.dataset.page)));
+document.querySelectorAll('[data-goto]').forEach(el => el.addEventListener('click', () => showPage(el.dataset.goto)));
+addEventListener('hashchange', () => showPage(location.hash.slice(1), true));
+
+// ── 概览 ─────────────────────────────────────────────────
+const botOptions = () => [['0', '不要机器人'], ...[2, 4, 6, 8, 10, 12].map(n => [String(n), '凑够 ' + n + ' 人（每队 ' + n / 2 + ' 个，真人进来顶掉机器人）'])];
+const fillSelect = (el, options, value) => { if (el.options.length !== options.length) el.replaceChildren(...options.map(([v, label]) => h('option', { value: v }, label))); if (document.activeElement !== el && value !== undefined) el.value = value; };
+/**
+ * 每个指标一个格子：现在的数 + 最近 5 分钟的走势（每秒一个点）。
+ * 几个指标单位不一样，所以各画各的，不挤在一张图里共用一根纵轴。
+ */
+const TILES = [
+  { key: 'players', label: '在线玩家', unit: '人', digits: 0, top: () => Math.max(2, state.info.maxplayers) },
+  { key: 'cpu', label: '处理器占用', unit: '%', digits: 1, top: data => Math.max(25, ...data) * 1.1 },
+  { key: 'outKb', label: '发出', unit: 'KB/秒', digits: 1, top: data => Math.max(8, ...data) * 1.15 },
+  { key: 'inKb', label: '接收', unit: 'KB/秒', digits: 1, top: data => Math.max(8, ...data) * 1.15 },
+  { key: 'fps', label: '服务器帧率', unit: '帧/秒', digits: 0, top: () => 70 },
+];
+const SPARK_W = 300, SPARK_H = 38;
+/** 横向一共画多少秒：刚开服时数据少，先按 1 分钟画，攒多了再放到 5 分钟（服务器最多留 300 个点） */
+const sparkSlots = count => Math.max(60, Math.min(300, count));
+function buildTiles() {
+  $('tiles').replaceChildren(...TILES.map(tile => {
+    const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+    svg.setAttribute('viewBox', '0 0 ' + SPARK_W + ' ' + SPARK_H); svg.setAttribute('preserveAspectRatio', 'none'); svg.setAttribute('role', 'img'); svg.setAttribute('aria-label', tile.label + '最近几分钟的走势');
+    const make = name => { const el = document.createElementNS('http://www.w3.org/2000/svg', name === 'cross' ? 'line' : 'path'); el.setAttribute('class', name); svg.append(el); return el; };
+    tile.area = make('area'); tile.line = make('line'); tile.cross = make('cross'); tile.cross.setAttribute('y1', 0); tile.cross.setAttribute('y2', SPARK_H); tile.cross.style.display = 'none';
+    tile.tip = h('div', { class: 'tip', hidden: true }); tile.pin = h('div', { class: 'pin', hidden: true });
+    tile.value = h('span'); tile.note = h('div', { class: 'note' });
+    tile.spark = h('div', { class: 'spark' }, svg, tile.pin, tile.tip);
+    // 鼠标移上去：一根竖线 + 那一秒的数
+    tile.spark.addEventListener('pointermove', event => { tile.hover = (event.clientX - tile.spark.getBoundingClientRect().left) / tile.spark.clientWidth; drawTile(tile); });
+    tile.spark.addEventListener('pointerleave', () => { tile.hover = null; drawTile(tile); });
+    return h('div', { class: 'tile' }, h('div', { class: 'label' }, tile.label), h('div', { class: 'value' }, tile.value, h('small', {}, tile.unit)), tile.note, tile.spark);
+  }));
+}
+function drawTile(tile) {
+  const data = state.stats.map(sample => sample[tile.key]), last = data.length ? data[data.length - 1] : 0, top = tile.top(data) || 1;
+  tile.value.textContent = last.toFixed(tile.digits);
+  const slots = sparkSlots(data.length), x = i => SPARK_W - (data.length - 1 - i) * (SPARK_W / (slots - 1)), y = v => SPARK_H - 2 - Math.min(1, Math.max(0, v / top)) * (SPARK_H - 5);
+  const path = data.map((v, i) => (i ? 'L' : 'M') + x(i).toFixed(1) + ' ' + y(v).toFixed(1)).join('');
+  tile.line.setAttribute('d', path); tile.area.setAttribute('d', data.length > 1 ? path + 'L' + SPARK_W + ' ' + SPARK_H + 'L' + x(0).toFixed(1) + ' ' + SPARK_H + 'Z' : '');
+  const at = tile.hover === null || tile.hover === undefined || !data.length ? -1 : Math.max(0, Math.min(data.length - 1, Math.round(data.length - 1 - (1 - tile.hover) * (slots - 1))));
+  const shown = at >= 0 && x(at) >= 0;
+  tile.cross.style.display = shown ? '' : 'none'; tile.tip.hidden = tile.pin.hidden = !shown;
+  if (shown) {
+    const left = x(at) / SPARK_W * 100 + '%', ago = data.length - 1 - at;
+    tile.cross.setAttribute('x1', x(at)); tile.cross.setAttribute('x2', x(at));
+    tile.pin.style.left = left; tile.pin.style.top = y(data[at]) / SPARK_H * 100 + '%';
+    tile.tip.style.left = 'clamp(48px,' + left + ',calc(100% - 48px))'; tile.tip.textContent = data[at].toFixed(tile.digits) + ' ' + tile.unit + ' · ' + (ago ? ago + ' 秒前' : '现在');
+  }
+}
+function renderOverview() {
+  renderAdminSetup();
+  const s = state.startup, info = state.info;
+  // 有新版本的服务器程序：概览页顶上出一条
+  let notice = document.getElementById('update-notice');
+  if (state.update && !notice) { notice = h('div', { class: 'alert warn', id: 'update-notice' }, h('div', { class: 'body' }, h('div', { class: 'title', id: 'update-title' }), h('div', { id: 'update-notes' })), h('div', { id: 'update-links', style: 'display:flex;gap:10px;align-items:center;flex-wrap:wrap' })); $('page-overview').prepend(notice); }
+  if (notice) {
+    notice.hidden = !state.update;
+    if (state.update) {
+      $('update-title').textContent = '有新版本的服务器程序：' + state.update.latest + '（你现在用的是 ' + state.version + '）';
+      $('update-notes').textContent = state.update.notes || '';
+      // 点一下就下载：下的是这台服务器对应系统的那个包。下载站的 /download/latest-<系统>.zip 永远指向最新的一版。
+      // 系统以服务器程序说的为准（state.platform）；老版本的服务器程序不说，就按打开这个页面的电脑猜
+      let origin = ''; try { const url = new URL(state.update.url); if (url.protocol === 'https:') origin = url.origin; } catch { /* 没有下载地址 */ }
+      const windows = state.platform ? state.platform === 'win32' : /Windows/i.test(navigator.userAgent), key = origin + '|' + state.update.latest + '|' + windows;
+      const links = $('update-links');
+      if (links.dataset.key !== key) {
+        links.dataset.key = key; links.replaceChildren();
+        if (origin) {
+          const mine = windows ? ['windows', 'Windows 版'] : ['linux-mac', 'Linux / macOS 版'], other = windows ? ['linux-mac', 'Linux / macOS 版'] : ['windows', 'Windows 版'];
+          links.append(h('a', { class: 'btn primary', href: origin + '/download/latest-' + mine[0] + '.zip' }, '下载 ' + state.update.latest + '（' + mine[1] + '）'),
+            h('a', { class: 'btn ghost', href: origin + '/download/latest-' + other[0] + '.zip' }, other[1]));
+        }
+      }
+    }
+  }
+  $('not-started').hidden = state.started;
+  if (!state.started) { $('start-error').textContent = state.startError || '服务器现在是停着的。'; if (document.activeElement !== $('retry-port') && !$('retry-port').value) $('retry-port').value = /占用/.test(state.startError) && s.port === 80 ? 8080 : s.port; }
+  $('ov-name').textContent = info.hostname; $('ov-map').textContent = mapLabel(s.map); $('ov-mode').textContent = MODES[info.mode] || info.mode;
+  $('ov-uptime').textContent = state.started ? span(state.uptime) : '—'; $('ov-password').textContent = info.password ? '已设置' : '没有设';
+  const PUNCH = { online: '已连上牵线服务', connecting: '正在连牵线服务…', retrying: '牵线服务连不上，正在重试', refused: '牵线服务不接受', off: '' };
+  $('ov-network').textContent = (s.network === 'lan' ? '局域网' : s.network === 'punch' ? '互联网（打洞）· ' + (state.punch ? PUNCH[state.punch.state] + (state.punch.error ? '：' + state.punch.error : '') + (state.punch.state === 'online' && state.punch.portal ? ' · ' + ((state.cvars.find(c => c.name === 'sv_listed') || {}).value === '0' ? '没有列在大厅里' : '已列在大厅 ' + state.punch.portal.replace(/^https?:\/\//, '')) : '') : '还没有填牵线服务的地址') : '互联网' + (s.publicIp ? '（' + s.publicIp + '）' : '（还没有填公网 IP）')) + ' · 网页端口 ' + s.port + ' · UDP ' + s.udpPorts;
+  const urls = $('ov-urls'), key = state.joinUrls.join('|');
+  if (urls.dataset.key !== key) {
+    urls.dataset.key = key;
+    const tag = url => /\/\/127\.0\.0\.1/.test(url) ? '这台电脑' : s.publicIp && url.includes(s.publicIp) || url.includes('/?s=') ? '互联网' : '局域网';
+    urls.replaceChildren(...(state.joinUrls.length ? state.joinUrls.map(url => h('div', { class: 'url' }, h('code', {}, url), h('span', { class: 'tag' }, tag(url)), h('button', { class: 'btn sm', type: 'button', onclick: () => copy(url) }, '复制'), h('button', { class: 'btn sm ghost', type: 'button', onclick: () => window.open(url, '_blank', 'noopener') }, '打开'))) : [h('div', { class: 'small faint' }, '服务器开起来以后这里会列出网址')]));
+  }
+  if (!$('tiles').childElementCount) buildTiles();
+  for (const tile of TILES) drawTile(tile);
+  $('ov-timeleft-box').hidden = state.timeLeft === null || state.timeLeft === undefined; if (state.timeLeft !== null && state.timeLeft !== undefined) $('ov-timeleft').textContent = span(state.timeLeft);
+  fillSelect($('ov-map-select'), state.maps.map(map => [map, mapLabel(map) + (mapModes(map).includes('demolition') ? '' : ' · 只能打团队死斗')]), s.map);
+  const bombOk = mapModes(s.map).includes('demolition');
+  $('ov-map-note').textContent = (bombOk ? '' : '这张图没有包点，打不了爆破，所以现在是团队死斗。') + '换地图、换模式和原版换地图一样：在线的人断开几秒，自动进新的一局。';
+  $('ov-score').textContent = state.score[0] + ' : ' + state.score[1] + (info.mode === 'demolition' ? '（第 ' + state.round + ' 回合）' : '');
+  TILES[0].note.textContent = '上限 ' + info.maxplayers + ' 人' + (state.bots ? ' · 机器人 ' + state.bots + ' 个' : '');
+  TILES[1].note.textContent = '100% 是占满一个核';
+  TILES[4].note.textContent = '正常是 60';
+  document.querySelectorAll('#ov-mode-seg button').forEach(el => { el.setAttribute('aria-pressed', String(el.dataset.mode === info.mode)); el.disabled = !mapModes(s.map).includes(el.dataset.mode); el.title = el.disabled ? '这张地图打不了这个模式' : ''; });
+  fillSelect($('ov-bots'), botOptions(), String(Math.ceil(Number(cvar('bot_quota').value) / 2) * 2));
+  $('ov-log').replaceChildren(...logLines.slice(-7).map(logRow));
+}
+async function copy(text) { try { await navigator.clipboard.writeText(text); toast('已复制：' + text); } catch { toast('复制不了，请手动选中网址'); } }
+document.querySelectorAll('#ov-mode-seg button').forEach(el => el.addEventListener('click', async () => {
+  const mode = el.dataset.mode; if (!state || mode === state.info.mode) return;
+  if (state.info.players && !await ask('换成' + MODES[mode] + '？', '在线的 ' + state.info.players + ' 个玩家会断开一两秒，然后自动回到新的一局。', '换模式')) return;
+  const result = await setCvar('sv_gamemode', mode); if (result.ok) toast('模式已换成' + MODES[mode]);
+}));
+$('ov-map-select').addEventListener('change', async () => {
+  const map = $('ov-map-select').value; if (!state || map === state.startup.map) return;
+  if (state.info.players && !await ask('换成 ' + mapLabel(map) + '？', '在线的 ' + state.info.players + ' 个玩家会断开几秒，然后自动进新地图。', '换地图')) { $('ov-map-select').value = state.startup.map; return; }
+  $('ov-map-select').blur(); command('changelevel ' + map);
+});
+$('ov-bots').addEventListener('change', () => setCvar('bot_quota', $('ov-bots').value).then(result => { if (result.ok) toast($('ov-bots').value === '0' ? '机器人已撤掉' : '机器人已改成凑够 ' + $('ov-bots').value + ' 人'); }));
+$('ov-restart').addEventListener('click', () => command('sv_restartround 1'));
+const sendSay = () => { const input = $('say-text'), text = input.value.trim(); if (!text) return; input.value = ''; command('say "' + text.replace(/"/g, "'") + '"', true).then(() => toast('已发送')); };
+$('say-send').addEventListener('click', sendSay);
+$('say-text').addEventListener('keydown', event => { if (event.key === 'Enter') sendSay(); });
+$('retry-start').addEventListener('click', async () => {
+  const button = $('retry-start'); button.disabled = true;
+  try { const result = await api('/api/start', { port: Number($('retry-port').value) || undefined }); if (result.ok) toast('服务器已启动'); else toast(result.error || '启动失败'); } catch (error) { toast(error.message); }
+  button.disabled = false; await refresh();
+});
+$('quit').addEventListener('click', async () => { if (await ask('关闭服务器？', '在线的玩家都会断开，黑窗口也会关掉。要再开服就重新双击「启动服务器.bat」。', '关闭服务器')) { quitting = true; command('quit', true); } });
+
+// ── 玩家 ─────────────────────────────────────────────────
+const TEAM = { blue: ['blue', '蓝方（CT）'], red: ['red', '红方（T）'], CT: ['blue', 'CT'], T: ['red', 'T'] };
+function renderPlayers() {
+  const rows = state.players;
+  $('pl-summary').textContent = rows.length + ' / ' + state.info.maxplayers + (state.bots ? ' · 另有 ' + state.bots + ' 个机器人（不在这张表里）' : '');
+  $('pl-body').replaceChildren(...rows.map(row => { const team = TEAM[row.team] || ['', row.team || '—'];
+    return h('tr', {}, h('td', { class: 'faint' }, String(row.userid)), h('td', {}, h('b', {}, row.name)), h('td', {}, h('span', { class: 'team ' + team[0] }, h('i'), team[1])),
+      h('td', { class: 'num' }, String(row.frags)), h('td', { class: 'num' }, String(row.deaths)), h('td', { class: 'num' }, row.ping === null ? '—' : row.ping + ' ms'), h('td', { class: 'num' }, row.fps === null || row.fps === undefined ? '—' : String(row.fps)), h('td', { class: 'num' }, span(row.seconds)),
+      h('td', { class: 'mono' }, row.ip || '?'), h('td', { class: 'mono faint' }, row.uid || '—'),
+      h('td', { class: 'act' }, h('button', { class: 'btn sm', type: 'button', onclick: () => command('kick #' + row.userid) }, '踢出'), h('button', { class: 'btn sm danger', type: 'button', onclick: () => openBan(row.userid) }, '封禁'))); }));
+  $('pl-empty').hidden = rows.length > 0;
+}
+let banTarget = 0;
+function openBan(userid) {
+  const who = state.players.find(row => row.userid === userid); if (!who) return; banTarget = userid;
+  $('ban-who').textContent = '封禁 ' + who.name + '？';
+  $('ban-id').disabled = !who.uid; $('ban-id').checked = !!who.uid;
+  // 本机地址不能封（封了这台电脑上谁都进不来）
+  const local = who.ip === '127.0.0.1' || who.ip === '::1'; $('ban-ip').disabled = local; $('ban-ip').checked = !local;
+  $('ban-ip-note').textContent = local ? '（他就在这台电脑上，本机地址不能封）' : '（' + (who.ip || '?') + '）';
+  // 既在本机、又没有身份（不是从浏览器进来的）：没有东西可封，只能踢
+  $('ban-ok').disabled = local && !who.uid; $('ban-hint').textContent = local && !who.uid ? '这个人在本机、又没有浏览器身份，没有东西可封，只能踢出。' : '封禁后会马上把他踢出去。';
+  $('ban-dialog').showModal();
+}
+$('ban-cancel').addEventListener('click', () => $('ban-dialog').close());
+$('ban-ok').addEventListener('click', async () => {
+  const who = state.players.find(row => row.userid === banTarget), minutes = $('ban-minutes').value; if (!who) { $('ban-dialog').close(); return; }
+  if (!$('ban-ip').checked && !$('ban-id').checked) { toast('IP 和身份至少选一样'); return; }
+  $('ban-dialog').close();
+  if ($('ban-id').checked && who.uid) await command('banid ' + minutes + ' ' + who.uid, true);
+  if ($('ban-ip').checked && who.ip) await command('addip ' + minutes + ' ' + who.ip, true);
+  await command('kick #' + who.userid + ' 已被封禁', true);
+  toast(who.name + ' 已被封禁并踢出');
+});
+
+// ── 设置 ─────────────────────────────────────────────────
+// 「基本」和「对局规则」里放哪些项、按什么顺序；游戏模式和机器人在概览页也能改。只在局域网（sv_lan）归「网络」那一组管
+const BASIC = ['hostname', 'sv_game', 'sv_listed', 'sv_password', 'rcon_password', 'maxplayers', 'sv_timeout', 'sv_checkupdate'];
+function control(item) {
+  let input, read;
+  if (item.kind === 'bool') { input = h('input', { type: 'checkbox' }); read = () => input.checked ? '1' : '0'; }
+  else if (item.kind === 'choice') { input = h('select', {}, ...item.choices.map(([value, label]) => h('option', { value }, label))); read = () => input.value; }
+  else { input = h('input', { type: item.kind === 'number' ? 'number' : 'text', step: 'any' }); if (item.kind !== 'number') input.maxLength = 64; read = () => input.value; }
+  if (item.min !== undefined) input.min = item.min; if (item.max !== undefined) input.max = item.max;
+  input.dataset.cvar = item.name; input.id = 'cv-' + item.name;
+  input.addEventListener('change', () => setCvar(item.name, read()).then(result => { if (result.ok) toast(item.label + '：' + (item.kind === 'bool' ? (result.value === '1' ? '开' : '关') : item.kind === 'password' ? (result.value ? '已设置' : '已清空') : item.kind === 'choice' ? (item.choices.find(([value]) => value === result.value) || [0, result.value])[1] : result.value || '（空）')); }));
+  return item.kind === 'bool' ? h('label', { class: 'switch' }, input, h('i')) : input;
+}
+function settingRow(item) {
+  return h('div', { class: 'set' }, h('div', { class: 'what' }, h('div', { class: 'title' }, h('label', { htmlFor: 'cv-' + item.name }, item.label)), h('div', { class: 'desc' }, h('code', {}, item.name), item.note || (item.live ? '' : '本游戏还没有这一项'))), h('div', { class: 'ctl' }, control(item)));
+}
+function buildSettings() {
+  settingsBuilt = true;
+  const live = state.cvars.filter(item => item.live && item.name !== 'sv_lan'), dead = state.cvars.filter(item => !item.live);
+  $('set-basic').append(...BASIC.map(name => live.find(item => item.name === name)).filter(Boolean).map(settingRow),
+    h('div', { class: 'set wide' }, h('div', { class: 'what' }, h('div', { class: 'title' }, h('label', { htmlFor: 'motd' }, '进服公告')), h('div', { class: 'desc' }, h('code', {}, 'motd.txt'), '玩家进服时显示在聊天栏里，最多 6 行')),
+      h('div', { class: 'ctl' }, h('textarea', { id: 'motd', maxLength: 2000, rows: 3 }), h('button', { class: 'btn', type: 'button', id: 'motd-save', onclick: saveMotd }, '保存公告'))));
+  $('set-game').append(...live.filter(item => !BASIC.includes(item.name)).map(settingRow));
+  $('set-dead').append(...dead.map(settingRow)); $('dead-count').textContent = dead.length + ' 项';
+}
+async function saveMotd() { try { await api('/api/file', { name: 'motd.txt', text: $('motd').value }); toast('公告已保存，新进服的人会看到'); } catch (error) { toast(error.message); } }
+let netKind = 'lan';
+function showNet() { document.querySelectorAll('#net-kind button').forEach(el => el.setAttribute('aria-pressed', String(el.dataset.net === netKind))); $('net-ip-row').hidden = netKind !== 'internet'; $('net-rv-row').hidden = netKind !== 'punch'; $('net-save').disabled = $('net-reset').disabled = !netDirty; $('net-hint').textContent = netDirty ? '有没保存的修改' : ''; }
+function fillNet() { const s = state.startup; $('net-port').value = s.port; $('net-udp').value = s.udpPorts; $('net-ip').value = s.publicIp; $('net-rv').value = s.rendezvous || ''; netKind = s.network; netDirty = false; showNet(); }
+for (const id of ['net-port', 'net-udp', 'net-ip', 'net-rv']) $(id).addEventListener('input', () => { netDirty = true; showNet(); });
+document.querySelectorAll('#net-kind button').forEach(el => el.addEventListener('click', () => { if (netKind === el.dataset.net) return; netKind = el.dataset.net; if (netKind === 'punch' && !$('net-rv').value.trim() && state.defaultRendezvous) $('net-rv').value = state.defaultRendezvous; netDirty = true; showNet(); }));
+$('net-reset').addEventListener('click', fillNet);
+$('net-check').addEventListener('click', async () => {
+  const button = $('net-check'), box = $('net-check-result'); button.disabled = true; button.textContent = '正在查…';
+  try {
+    const d = await api('/api/netcheck', {});
+    const mark = { ok: '✓', warn: '!', bad: '✕', info: 'i' };
+    box.replaceChildren(...d.lines.map(line => h('div', { class: 'check-line ' + line.level }, h('span', { class: 'check-mark' }, mark[line.level] || ''), h('span', {}, line.text.replace(/\*\*/g, '')))));
+    box.hidden = false;
+  } catch (error) { toast(error.message); }
+  button.disabled = false; button.textContent = '再查一遍';
+});
+$('net-save').addEventListener('click', async () => {
+  const port = Number($('net-port').value), udp = $('net-udp').value.trim(), range = /^(\d{2,5})-(\d{2,5})$/.exec(udp);
+  if (!(port >= 1 && port <= 65535)) { toast('网页端口要在 1 到 65535 之间'); return; }
+  if (!range || Number(range[1]) > Number(range[2]) || Number(range[2]) > 65535) { toast('对局数据端口段要写成「起-止」，例如 27015-27045'); return; }
+  if (state.started && state.info.players && !await ask('重启服务器？', '在线的 ' + state.info.players + ' 个玩家会断开。端口没变的话他们会自动连回来；端口变了要把新的网址发给他们。', '保存并重启')) return;
+  const button = $('net-save'); button.disabled = true;
+  try {
+    if (netKind === 'punch' && !/^https?:\/\/[^\s/]+/.test($('net-rv').value.trim())) { toast('打洞要填牵线服务的地址，以 https:// 开头'); button.disabled = false; return; }
+    const result = await api('/api/restart', { port, udpPorts: udp, network: netKind, publicIp: $('net-ip').value.trim(), rendezvous: $('net-rv').value.trim() });
+    await refresh();
+    if (result.ok) { toast('已按新的设置重新开服'); fillNet(); } else { toast('没有改成：' + (result.error || '启动失败') + (state.started ? '。服务器还按原来的设置开着' : '')); showNet(); }
+  } catch (error) { toast(error.message); showNet(); }
+});
+function renderSettings() {
+  if (!settingsBuilt) buildSettings();
+  for (const item of state.cvars) { const input = document.getElementById('cv-' + item.name); if (!input || document.activeElement === input) continue; if (input.type === 'checkbox') input.checked = item.value === '1'; else input.value = item.value; }
+  if (!netDirty && !['net-port', 'net-udp', 'net-ip', 'net-rv'].includes(document.activeElement && document.activeElement.id)) fillNet();
+  $('set-dir').textContent = state.dir;
+  renderAdmin();
+  if (!motdLoaded) { motdLoaded = true; api('/api/file?name=motd.txt').then(result => { $('motd').value = result.text; }).catch(() => {}); }
+}
+
+// ── 封禁 ─────────────────────────────────────────────────
+function renderBans() {
+  const now = state.now, rows = [...state.bans.ips.map(ban => ({ kind: 'ip', ...ban })), ...state.bans.ids.map(ban => ({ kind: 'id', ...ban }))];
+  $('bn-body').replaceChildren(...rows.map(row => h('tr', {}, h('td', {}, row.kind === 'ip' ? 'IP 地址' : '身份'), h('td', { class: 'mono' }, row.id), h('td', {}, row.until ? '还有 ' + Math.max(1, Math.ceil((row.until - now) / 60000)) + ' 分钟' : '永久'),
+    h('td', { class: 'act' }, h('button', { class: 'btn sm', type: 'button', onclick: () => command((row.kind === 'ip' ? 'removeip ' : 'removeid ') + row.id) }, '解除')))));
+  $('bn-empty').hidden = rows.length > 0;
+}
+$('bn-kind').addEventListener('change', () => { $('bn-value').placeholder = $('bn-kind').value === 'ip' ? '例如 192.168.1.23' : '「玩家」页里「身份」那一列的内容'; });
+const addBan = () => { const value = $('bn-value').value.trim(); if (!value) { toast('先填要封的 IP 或者身份'); return; } command(($('bn-kind').value === 'ip' ? 'addip ' : 'banid ') + $('bn-minutes').value + ' ' + value).then(() => { $('bn-value').value = ''; }); };
+$('bn-add').addEventListener('click', addBan);
+$('bn-value').addEventListener('keydown', event => { if (event.key === 'Enter') addBan(); });
+
+// ── 控制台 ───────────────────────────────────────────────
+const typed = []; let typedAt = 0;
+function logRow(line) { const at = new Date(line.time); return h('div', { class: line.text.startsWith('] ') ? 'cmd' : '' }, h('span', { class: 't' }, pad(at.getHours()) + ':' + pad(at.getMinutes()) + ':' + pad(at.getSeconds()) + '  '), line.text); }
+function appendLog(lines) {
+  if (!lines.length) return;
+  const log = $('console-log'), stick = log.scrollHeight - log.scrollTop - log.clientHeight < 30;
+  for (const line of lines) { log.append(logRow(line)); logLines.push(line); logSeq = Math.max(logSeq, line.seq); }
+  while (log.childElementCount > 1000) log.firstElementChild.remove();
+  if (logLines.length > 50) logLines.splice(0, logLines.length - 50);
+  if (stick) log.scrollTop = log.scrollHeight;
+}
+function sendConsole() { const input = $('console-input'), line = input.value.trim(); if (!line) return; typed.push(line); typedAt = typed.length; input.value = ''; if (/^(quit|exit)$/i.test(line)) quitting = true; command(line, true); }
+$('console-send').addEventListener('click', sendConsole);
+$('console-input').addEventListener('keydown', event => {
+  if (event.key === 'Enter') sendConsole();
+  else if (event.key === 'ArrowUp' && typed.length) { typedAt = Math.max(0, typedAt - 1); event.target.value = typed[typedAt]; event.preventDefault(); }
+  else if (event.key === 'ArrowDown' && typed.length) { typedAt = Math.min(typed.length, typedAt + 1); event.target.value = typed[typedAt] || ''; event.preventDefault(); }
+});
+
+// ── 每秒向服务器程序要一次状态 ───────────────────────────
+function render() {
+  $('waiting').hidden = true; $('gone').hidden = true; $('app').hidden = false;
+  const info = state.info, bans = state.bans.ips.length + state.bans.ids.length;
+  $('brand-name').textContent = info.hostname; document.title = info.hostname + ' · 服务器管理';
+  $('status-pill').className = 'pill' + (state.started ? '' : ' bad'); $('status-text').textContent = state.started ? '运行中' : '没有启动';
+  $('head-facts').textContent = state.started ? (MODES[info.mode] || info.mode) + ' · ' + info.players + ' / ' + info.maxplayers + ' 人 · 已运行 ' + span(state.uptime) : '';
+  $('nav-players').textContent = info.players ? String(info.players) : ''; $('nav-bans').textContent = bans ? String(bans) : '';
+  if (page === 'overview') renderOverview(); else if (page === 'players') renderPlayers(); else if (page === 'settings') renderSettings(); else if (page === 'bans') renderBans();
+}
+function linkState(ok) { $('link-dot').className = 'dot ' + (ok ? 'good' : 'bad'); $('link-text').textContent = ok ? '已连接服务器程序' : '和服务器程序断开了'; $('lost').hidden = ok; }
+async function refresh() {
+  try {
+    const next = await api('/api/state?log=' + logSeq);
+    state = next; misses = 0; appendLog(next.log); linkState(true);
+    if (!$('login').hidden) $('login').hidden = true;
+    render();
+  } catch (error) {
+    // 从别的电脑打开、还没登录（或者登录过期了）
+    if (error && error.login) { showLogin(); return; }
+    misses++;
+    if (quitting) { $('app').hidden = true; $('waiting').hidden = true; $('gone').hidden = false; }
+    else if (misses >= 3 && state) linkState(false);
+  }
+}
+showPage(location.hash.slice(1), true);
+refresh();
+setInterval(refresh, 1000);
+</script>
+</body>
+</html>

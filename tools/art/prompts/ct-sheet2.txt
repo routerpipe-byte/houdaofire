@@ -1,0 +1,7 @@
+Professional video game character model sheet, orthographic turnaround of ONE original counter-terror police operator, exactly three full-body views of the same character at the same scale standing in a row on one horizontal baseline: FRONT view on the left, LEFT SIDE profile view in the middle (facing left), BACK view on the right. Each view fully visible from helmet top to boot soles with clear empty space between the views.
+
+Pose: rigid symmetric A-pose. Both arms straight, held away from the body at 45 degrees below horizontal with a clear wide gap between each arm and the torso, hands closed in relaxed fists. Legs straight and slightly apart with a clear gap between them, feet pointing forward.
+
+Outfit: dark navy blue tactical uniform with realistic fabric folds and stitched seams, black plate carrier vest with four magazine pouches and MOLLE webbing, black tactical belt with small pouches, matte black ballistic helmet with side rails, tinted goggles resting on the helmet, black balaclava showing only the eyes, black gloves, black hard knee pads, black lace-up combat boots. Symmetric gear on both sides, no holster, no backpack, no weapon.
+
+Style: high-detail realistic AAA game character concept render, sharp focus, rich material detail. Perfectly flat even studio lighting from all sides, no cast shadows, no ground shadow, no floor. Solid uniform light grey background (#c8c8c8). No text, no labels, no logos, no flags, no brand marks, no insignia, no watermark.

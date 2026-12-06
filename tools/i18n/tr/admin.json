@@ -1,0 +1,2842 @@
+{
+ "团队死斗": {
+  "en": "Team Deathmatch",
+  "es": "Duelo por equipos"
+ },
+ "爆破": {
+  "en": "Demolition",
+  "es": "Demolición"
+ },
+ "概览": {
+  "en": "Overview",
+  "es": "Resumen"
+ },
+ "玩家": {
+  "en": "Players",
+  "es": "Jugadores"
+ },
+ "设置": {
+  "en": "Settings",
+  "es": "Ajustes"
+ },
+ "封禁": {
+  "en": "Bans",
+  "es": "Bloqueos"
+ },
+ "控制台": {
+  "en": "Console",
+  "es": "Consola"
+ },
+ "要先登录": {
+  "en": "Please sign in first",
+  "es": "Primero debes iniciar sesión"
+ },
+ "服务器程序拒绝了请求（": {
+  "en": "The server program rejected the request (",
+  "es": "El programa del servidor rechazó la solicitud ("
+ },
+ "（还要等": {
+  "en": "(wait another",
+  "es": "(espera otros"
+ },
+ "分钟": {
+  "en": "min",
+  "es": "min"
+ },
+ "秒": {
+  "en": "s",
+  "es": "s"
+ },
+ "服务器没有接受这次登录，刷新页面再试": {
+  "en": "The server did not accept this sign-in, refresh the page and try again",
+  "es": "El servidor no aceptó este inicio de sesión, recarga la página e inténtalo de nuevo"
+ },
+ "没有改成": {
+  "en": "Not changed",
+  "es": "No se cambió"
+ },
+ "两次输的新密码不一样": {
+  "en": "The two new passwords don't match",
+  "es": "Las dos claves nuevas no coinciden"
+ },
+ "管理密码已保存": {
+  "en": "Admin password saved",
+  "es": "Clave de administración guardada"
+ },
+ "去掉管理密码？远程管理会跟着关闭，以后只能在这台电脑上管理。": {
+  "en": "Remove the admin password? Remote admin will be turned off too, and you will only be able to manage the server from this computer.",
+  "es": "¿Quitar la clave de administración? La administración remota también se desactivará y solo podrás administrar desde este equipo."
+ },
+ "管理密码已去掉，远程管理已关闭": {
+  "en": "Admin password removed, remote admin turned off",
+  "es": "Clave de administración quitada, administración remota desactivada"
+ },
+ "关掉远程管理以后，你这边就进不来了，要到服务器那台电脑上才能再打开。确定关掉？": {
+  "en": "Once remote admin is turned off you won't be able to get in from here, and it can only be turned back on at the server computer. Turn it off?",
+  "es": "Al desactivar la administración remota ya no podrás entrar desde aquí y solo se podrá volver a activar en el equipo del servidor. ¿Desactivarla?"
+ },
+ "远程管理已打开": {
+  "en": "Remote admin turned on",
+  "es": "Administración remota activada"
+ },
+ "远程管理已关闭": {
+  "en": "Remote admin turned off",
+  "es": "Administración remota desactivada"
+ },
+ "已经设了。": {
+  "en": "Already set.",
+  "es": "Ya está establecida."
+ },
+ "在这台电脑上改不用输旧密码": {
+  "en": "On this computer you don't need the old password to change it",
+  "es": "En este equipo no necesitas la clave anterior para cambiarla"
+ },
+ "改密码要先输现在的密码": {
+  "en": "To change the password, enter the current one first",
+  "es": "Para cambiar la clave, primero escribe la actual"
+ },
+ "还没有设。设了才能打开远程管理": {
+  "en": "Not set yet. You need one to turn on remote admin",
+  "es": "Aún no está establecida. Se necesita para activar la administración remota"
+ },
+ "修改密码": {
+  "en": "Change password",
+  "es": "Cambiar clave"
+ },
+ "设置密码": {
+  "en": "Set password",
+  "es": "Establecer clave"
+ },
+ "开着：别的电脑用管理密码登录后可以管理这台服务器": {
+  "en": "On: other computers can manage this server after signing in with the admin password",
+  "es": "Activada: otros equipos pueden administrar este servidor tras iniciar sesión con la clave de administración"
+ },
+ "（现在有": {
+  "en": "(currently",
+  "es": "(ahora hay"
+ },
+ "个登录着）": {
+  "en": "signed in)",
+  "es": "con sesión iniciada)"
+ },
+ "关着：只有这台电脑能打开管理界面": {
+  "en": "Off: only this computer can open the admin page",
+  "es": "Desactivada: solo este equipo puede abrir el panel de administración"
+ },
+ "关着。先设一个管理密码才能打开": {
+  "en": "Off. Set an admin password first to turn it on",
+  "es": "Desactivada. Establece primero una clave de administración para activarla"
+ },
+ "关闭远程管理": {
+  "en": "Turn off remote admin",
+  "es": "Desactivar administración remota"
+ },
+ "打开远程管理": {
+  "en": "Turn on remote admin",
+  "es": "Activar administración remota"
+ },
+ "管理密码（至少 8 位）": {
+  "en": "Admin password (at least 8 characters)",
+  "es": "Clave de administración (mínimo 8 caracteres)"
+ },
+ "再输一遍": {
+  "en": "Repeat it",
+  "es": "Escríbela otra vez"
+ },
+ "暂不设置": {
+  "en": "Not now",
+  "es": "Ahora no"
+ },
+ "两次输的密码不一样": {
+  "en": "The two passwords don't match",
+  "es": "Las dos claves no coinciden"
+ },
+ "管理密码设好了。要让别的电脑也能管理，在这里打开「远程管理」": {
+  "en": "Admin password set. To let other computers manage the server too, turn on 'Remote admin' here",
+  "es": "Clave de administración establecida. Para que otros equipos también puedan administrar, activa 'Administración remota' aquí"
+ },
+ "要不要给管理界面设一个密码？": {
+  "en": "Set a password for the admin page?",
+  "es": "¿Quieres poner una clave al panel de administración?"
+ },
+ "设了密码并打开「远程管理」以后，别的电脑也能用浏览器管理这台服务器，要先输这个密码。不设的话只能在这台电脑上管理。以后都可以在「设置」里改。": {
+  "en": "Once you set a password and turn on 'Remote admin', other computers can manage this server from a browser after entering it. Without one, you can only manage from this computer. You can change this later in 'Settings'.",
+  "es": "Cuando pongas una clave y actives 'Administración remota', otros equipos podrán administrar este servidor desde un navegador tras escribirla. Sin clave, solo se puede administrar desde este equipo. Puedes cambiarlo más tarde en 'Ajustes'."
+ },
+ "确定": {
+  "en": "OK",
+  "es": "Aceptar"
+ },
+ "不要机器人": {
+  "en": "No bots",
+  "es": "Sin bots"
+ },
+ "凑够": {
+  "en": "Fill up to",
+  "es": "Completar hasta"
+ },
+ "人（每队": {
+  "en": "players (",
+  "es": "jugadores ("
+ },
+ "个，真人进来顶掉机器人）": {
+  "en": "per team; real players replace bots)",
+  "es": "por equipo; los jugadores reales reemplazan a los bots)"
+ },
+ "在线玩家": {
+  "en": "Players online",
+  "es": "Jugadores en línea"
+ },
+ "人": {
+  "en": "players",
+  "es": "jugadores"
+ },
+ "处理器占用": {
+  "en": "CPU usage",
+  "es": "Uso de CPU"
+ },
+ "发出": {
+  "en": "Sent",
+  "es": "Enviado"
+ },
+ "KB/秒": {
+  "en": "KB/s",
+  "es": "KB/s"
+ },
+ "接收": {
+  "en": "Received",
+  "es": "Recibido"
+ },
+ "服务器帧率": {
+  "en": "Server frame rate",
+  "es": "Fotogramas del servidor"
+ },
+ "帧/秒": {
+  "en": "fps",
+  "es": "fps"
+ },
+ "最近几分钟的走势": {
+  "en": "Trend over the last few minutes",
+  "es": "Tendencia de los últimos minutos"
+ },
+ "秒前": {
+  "en": "s ago",
+  "es": "s atrás"
+ },
+ "现在": {
+  "en": "now",
+  "es": "ahora"
+ },
+ "有新版本的服务器程序：": {
+  "en": "New server version:",
+  "es": "Hay una versión nueva del servidor:"
+ },
+ "（你现在用的是": {
+  "en": "(you are using",
+  "es": "(estás usando"
+ },
+ "Windows 版": {
+  "en": "Windows version",
+  "es": "Versión para Windows"
+ },
+ "Linux / macOS 版": {
+  "en": "Linux / macOS version",
+  "es": "Versión para Linux / macOS"
+ },
+ "下载": {
+  "en": "Download",
+  "es": "Descargar"
+ },
+ "服务器现在是停着的。": {
+  "en": "The server is stopped.",
+  "es": "El servidor está detenido."
+ },
+ "已设置": {
+  "en": "Set",
+  "es": "Establecida"
+ },
+ "没有设": {
+  "en": "Not set",
+  "es": "Sin establecer"
+ },
+ "已连上牵线服务": {
+  "en": "Connected to the matchmaking service",
+  "es": "Conectado al servicio de emparejamiento"
+ },
+ "正在连牵线服务…": {
+  "en": "Connecting to the matchmaking service...",
+  "es": "Conectando al servicio de emparejamiento..."
+ },
+ "牵线服务连不上，正在重试": {
+  "en": "Can't reach the matchmaking service, retrying",
+  "es": "No se puede conectar con el servicio de emparejamiento, reintentando"
+ },
+ "牵线服务不接受": {
+  "en": "The matchmaking service rejected it",
+  "es": "El servicio de emparejamiento lo rechazó"
+ },
+ "局域网": {
+  "en": "LAN",
+  "es": "LAN"
+ },
+ "互联网（打洞）·": {
+  "en": "Internet (hole punching) ·",
+  "es": "Internet (perforación NAT) ·"
+ },
+ "没有列在大厅里": {
+  "en": "Not listed in the lobby",
+  "es": "No aparece en la sala pública"
+ },
+ "已列在大厅": {
+  "en": "Listed in the lobby",
+  "es": "Aparece en la sala pública"
+ },
+ "还没有填牵线服务的地址": {
+  "en": "The matchmaking service address is not filled in yet",
+  "es": "Aún no has indicado la dirección del servicio de emparejamiento"
+ },
+ "互联网": {
+  "en": "Internet",
+  "es": "Internet"
+ },
+ "（还没有填公网 IP）": {
+  "en": "(public IP not filled in yet)",
+  "es": "(aún no has indicado la IP pública)"
+ },
+ "· 网页端口": {
+  "en": "· web port",
+  "es": "· puerto web"
+ },
+ "这台电脑": {
+  "en": "This computer",
+  "es": "Este equipo"
+ },
+ "复制": {
+  "en": "Copy",
+  "es": "Copiar"
+ },
+ "打开": {
+  "en": "Open",
+  "es": "Abrir"
+ },
+ "服务器开起来以后这里会列出网址": {
+  "en": "The addresses will be listed here once the server is running",
+  "es": "Las direcciones aparecerán aquí cuando el servidor esté en marcha"
+ },
+ "· 只能打团队死斗": {
+  "en": "· Team Deathmatch only",
+  "es": "· solo Duelo por equipos"
+ },
+ "这张图没有包点，打不了爆破，所以现在是团队死斗。": {
+  "en": "This map has no bomb sites and can't be played in Demolition, so it is Team Deathmatch now.",
+  "es": "Este mapa no tiene zonas de bomba y no se puede jugar en Demolición, así que ahora es Duelo por equipos."
+ },
+ "换地图、换模式和原版换地图一样：在线的人断开几秒，自动进新的一局。": {
+  "en": "Changing the map or mode works like in the original game: online players disconnect for a few seconds, then join the new round automatically.",
+  "es": "Cambiar de mapa o de modo funciona como en el juego original: los jugadores en línea se desconectan unos segundos y entran solos en la nueva partida."
+ },
+ "（第": {
+  "en": "(round",
+  "es": "(ronda"
+ },
+ "回合）": {
+  "en": ")",
+  "es": ")"
+ },
+ "上限": {
+  "en": "limit",
+  "es": "límite"
+ },
+ "· 机器人": {
+  "en": "· bots",
+  "es": "· bots"
+ },
+ "个": {
+  "en": "",
+  "es": ""
+ },
+ "100% 是占满一个核": {
+  "en": "100% means one full core",
+  "es": "100% equivale a un núcleo completo"
+ },
+ "正常是 60": {
+  "en": "Normal is 60",
+  "es": "Lo normal es 60"
+ },
+ "这张地图打不了这个模式": {
+  "en": "This map can't be played in this mode",
+  "es": "Este mapa no admite este modo"
+ },
+ "已复制：": {
+  "en": "Copied:",
+  "es": "Copiado:"
+ },
+ "复制不了，请手动选中网址": {
+  "en": "Couldn't copy, please select the address manually",
+  "es": "No se pudo copiar, selecciona la dirección manualmente"
+ },
+ "换成": {
+  "en": "Switch to",
+  "es": "Cambiar a"
+ },
+ "在线的": {
+  "en": "The",
+  "es": "Los"
+ },
+ "个玩家会断开一两秒，然后自动回到新的一局。": {
+  "en": "players online will disconnect for a second or two, then rejoin a new round automatically.",
+  "es": "jugadores en línea se desconectarán uno o dos segundos y volverán solos a una nueva partida."
+ },
+ "换模式": {
+  "en": "Change mode",
+  "es": "Cambiar modo"
+ },
+ "模式已换成": {
+  "en": "Mode changed to",
+  "es": "Modo cambiado a"
+ },
+ "个玩家会断开几秒，然后自动进新地图。": {
+  "en": "players online will disconnect for a few seconds, then join the new map automatically.",
+  "es": "jugadores en línea se desconectarán unos segundos y entrarán solos al nuevo mapa."
+ },
+ "换地图": {
+  "en": "Change map",
+  "es": "Cambiar mapa"
+ },
+ "机器人已撤掉": {
+  "en": "Bots removed",
+  "es": "Bots retirados"
+ },
+ "机器人已改成凑够": {
+  "en": "Bots set to fill up to",
+  "es": "Bots configurados para completar hasta"
+ },
+ "已发送": {
+  "en": "Sent",
+  "es": "Enviado"
+ },
+ "服务器已启动": {
+  "en": "Server started",
+  "es": "Servidor iniciado"
+ },
+ "启动失败": {
+  "en": "Failed to start",
+  "es": "No se pudo iniciar"
+ },
+ "关闭服务器？": {
+  "en": "Shut down the server?",
+  "es": "¿Apagar el servidor?"
+ },
+ "在线的玩家都会断开，黑窗口也会关掉。要再开服就重新双击「启动服务器.bat」。": {
+  "en": "All online players will be disconnected and the black console window will close. To start the server again, double-click '启动服务器.bat' again.",
+  "es": "Todos los jugadores en línea se desconectarán y la ventana negra de la consola se cerrará. Para volver a abrir el servidor, haz doble clic otra vez en '启动服务器.bat'."
+ },
+ "关闭服务器": {
+  "en": "Shut down server",
+  "es": "Apagar servidor"
+ },
+ "蓝方（CT）": {
+  "en": "Blue (CT)",
+  "es": "Azul (CT)"
+ },
+ "红方（T）": {
+  "en": "Red (T)",
+  "es": "Rojo (T)"
+ },
+ "· 另有": {
+  "en": "· plus",
+  "es": "· y además"
+ },
+ "个机器人（不在这张表里）": {
+  "en": "bots (not in this table)",
+  "es": "bots (no aparecen en esta tabla)"
+ },
+ "踢出": {
+  "en": "Kick",
+  "es": "Expulsar"
+ },
+ "（他就在这台电脑上，本机地址不能封）": {
+  "en": "(they are on this computer, the local address can't be banned)",
+  "es": "(está en este equipo, la dirección local no se puede bloquear)"
+ },
+ "这个人在本机、又没有浏览器身份，没有东西可封，只能踢出。": {
+  "en": "This player is on this computer and has no browser identity, so there is nothing to ban. You can only kick them.",
+  "es": "Este jugador está en este equipo y no tiene identidad de navegador, así que no hay nada que bloquear. Solo puedes expulsarlo."
+ },
+ "封禁后会马上把他踢出去。": {
+  "en": "Banning kicks them out immediately.",
+  "es": "Al bloquearlo se le expulsa de inmediato."
+ },
+ "IP 和身份至少选一样": {
+  "en": "Pick at least one of IP and identity",
+  "es": "Elige al menos una opción entre IP e identidad"
+ },
+ "已被封禁": {
+  "en": "has been banned",
+  "es": "ha sido bloqueado"
+ },
+ "已被封禁并踢出": {
+  "en": "has been banned and kicked",
+  "es": "ha sido bloqueado y expulsado"
+ },
+ "开": {
+  "en": "On",
+  "es": "Sí"
+ },
+ "关": {
+  "en": "Off",
+  "es": "No"
+ },
+ "已清空": {
+  "en": "Cleared",
+  "es": "Vaciado"
+ },
+ "（空）": {
+  "en": "(empty)",
+  "es": "(vacío)"
+ },
+ "本游戏还没有这一项": {
+  "en": "Not available in this game yet",
+  "es": "Este juego aún no tiene esta opción"
+ },
+ "进服公告": {
+  "en": "Welcome message",
+  "es": "Anuncio de bienvenida"
+ },
+ "玩家进服时显示在聊天栏里，最多 6 行": {
+  "en": "Shown in the chat box when a player joins, up to 6 lines",
+  "es": "Se muestra en el chat cuando un jugador entra, hasta 6 líneas"
+ },
+ "保存公告": {
+  "en": "Save message",
+  "es": "Guardar anuncio"
+ },
+ "项": {
+  "en": "items",
+  "es": "opciones"
+ },
+ "公告已保存，新进服的人会看到": {
+  "en": "Message saved, players who join from now on will see it",
+  "es": "Anuncio guardado, lo verán los jugadores que entren a partir de ahora"
+ },
+ "有没保存的修改": {
+  "en": "There are unsaved changes",
+  "es": "Hay cambios sin guardar"
+ },
+ "正在查…": {
+  "en": "Checking...",
+  "es": "Comprobando..."
+ },
+ "再查一遍": {
+  "en": "Check again",
+  "es": "Comprobar de nuevo"
+ },
+ "网页端口要在 1 到 65535 之间": {
+  "en": "The web port must be between 1 and 65535",
+  "es": "El puerto web debe estar entre 1 y 65535"
+ },
+ "对局数据端口段要写成「起-止」，例如 27015-27045": {
+  "en": "The match data port range must be written as 'start-end', e.g. 27015-27045",
+  "es": "El rango de puertos de datos de partida debe escribirse como 'inicio-fin', p. ej. 27015-27045"
+ },
+ "重启服务器？": {
+  "en": "Restart the server?",
+  "es": "¿Reiniciar el servidor?"
+ },
+ "个玩家会断开。端口没变的话他们会自动连回来；端口变了要把新的网址发给他们。": {
+  "en": "players online will be disconnected. If the ports haven't changed they will reconnect automatically; if they have, send them the new address.",
+  "es": "jugadores en línea se desconectarán. Si los puertos no cambian, se reconectarán solos; si cambian, envíales la dirección nueva."
+ },
+ "保存并重启": {
+  "en": "Save and restart",
+  "es": "Guardar y reiniciar"
+ },
+ "打洞要填牵线服务的地址，以 https:// 开头": {
+  "en": "Hole punching needs the matchmaking service address, starting with https://",
+  "es": "La perforación NAT necesita la dirección del servicio de emparejamiento, que empieza por https://"
+ },
+ "已按新的设置重新开服": {
+  "en": "Server restarted with the new settings",
+  "es": "Servidor reiniciado con los ajustes nuevos"
+ },
+ "没有改成：": {
+  "en": "Not changed:",
+  "es": "No se cambió:"
+ },
+ "。服务器还按原来的设置开着": {
+  "en": "The server is still running with the old settings",
+  "es": "El servidor sigue funcionando con los ajustes anteriores"
+ },
+ "IP 地址": {
+  "en": "IP address",
+  "es": "Dirección IP"
+ },
+ "身份": {
+  "en": "Identity",
+  "es": "Identidad"
+ },
+ "还有": {
+  "en": "Remaining:",
+  "es": "Quedan:"
+ },
+ "永久": {
+  "en": "Permanent",
+  "es": "Permanente"
+ },
+ "解除": {
+  "en": "Unban",
+  "es": "Desbloquear"
+ },
+ "例如 192.168.1.23": {
+  "en": "e.g. 192.168.1.23",
+  "es": "p. ej. 192.168.1.23"
+ },
+ "「玩家」页里「身份」那一列的内容": {
+  "en": "The contents of the 'Identity' column on the 'Players' page",
+  "es": "El contenido de la columna 'Identidad' en la página 'Jugadores'"
+ },
+ "先填要封的 IP 或者身份": {
+  "en": "Enter the IP or identity to ban first",
+  "es": "Primero escribe la IP o la identidad que quieres bloquear"
+ },
+ "· 服务器管理": {
+  "en": "· Server admin",
+  "es": "· Administración del servidor"
+ },
+ "运行中": {
+  "en": "Running",
+  "es": "En marcha"
+ },
+ "没有启动": {
+  "en": "Not started",
+  "es": "No iniciado"
+ },
+ "人 · 已运行": {
+  "en": "players · running for",
+  "es": "jugadores · en marcha desde hace"
+ },
+ "已连接服务器程序": {
+  "en": "Connected to the server program",
+  "es": "Conectado al programa del servidor"
+ },
+ "和服务器程序断开了": {
+  "en": "Disconnected from the server program",
+  "es": "Desconectado del programa del servidor"
+ },
+ "猴岛行动 · 服务器管理": {
+  "en": "Houdao Fire · Server admin",
+  "es": "Houdao Fire · Administración del servidor"
+ },
+ "猴": {
+  "en": "H",
+  "es": "H"
+ },
+ "猴岛行动服务器": {
+  "en": "Houdao Server",
+  "es": "Servidor Houdao"
+ },
+ "服务器管理": {
+  "en": "Server admin",
+  "es": "Administración del servidor"
+ },
+ "中文": {
+  "en": "中文",
+  "es": "中文"
+ },
+ "黑窗口是不是关了？重新双击「启动服务器.bat」，这个页面会自己恢复。": {
+  "en": "Did the black console window get closed? Double-click '启动服务器.bat' again and this page will recover by itself.",
+  "es": "¿Se cerró la ventana negra de la consola? Haz doble clic otra vez en '启动服务器.bat' y esta página se recuperará sola."
+ },
+ "服务器没有开起来": {
+  "en": "The server did not start",
+  "es": "El servidor no se pudo iniciar"
+ },
+ "网页端口": {
+  "en": "Web port",
+  "es": "Puerto web"
+ },
+ "启动": {
+  "en": "Start",
+  "es": "Iniciar"
+ },
+ "地图": {
+  "en": "Map",
+  "es": "Mapa"
+ },
+ "模式": {
+  "en": "Mode",
+  "es": "Modo"
+ },
+ "已运行": {
+  "en": "Uptime",
+  "es": "En marcha"
+ },
+ "比分": {
+  "en": "Score",
+  "es": "Marcador"
+ },
+ "这一场还剩": {
+  "en": "Time left in this match",
+  "es": "Tiempo restante de esta partida"
+ },
+ "密码": {
+  "en": "Password",
+  "es": "Clave"
+ },
+ "玩家入口：把网址发给玩家，用浏览器打开就进游戏": {
+  "en": "Player entrance: send the address to players, and they join by opening it in a browser",
+  "es": "Entrada de jugadores: envía la dirección a los jugadores y entrarán al juego abriéndola en el navegador"
+ },
+ "对局": {
+  "en": "Match",
+  "es": "Partida"
+ },
+ "游戏模式": {
+  "en": "Game mode",
+  "es": "Modo de juego"
+ },
+ "机器人": {
+  "en": "Bots",
+  "es": "Bots"
+ },
+ "本局": {
+  "en": "This round",
+  "es": "Esta partida"
+ },
+ "重新开始": {
+  "en": "Restart",
+  "es": "Reiniciar"
+ },
+ "比分清零，所有人回出生点": {
+  "en": "Scores reset to zero and everyone goes back to spawn",
+  "es": "El marcador vuelve a cero y todos regresan al punto de aparición"
+ },
+ "对所有人说": {
+  "en": "Say to everyone",
+  "es": "Decir a todos"
+ },
+ "发送": {
+  "en": "Send",
+  "es": "Enviar"
+ },
+ "最近的日志": {
+  "en": "Recent log",
+  "es": "Registro reciente"
+ },
+ "打开控制台": {
+  "en": "Open console",
+  "es": "Abrir consola"
+ },
+ "名字": {
+  "en": "Name",
+  "es": "Nombre"
+ },
+ "队伍": {
+  "en": "Team",
+  "es": "Equipo"
+ },
+ "击杀": {
+  "en": "Kills",
+  "es": "Bajas"
+ },
+ "阵亡": {
+  "en": "Deaths",
+  "es": "Muertes"
+ },
+ "延迟": {
+  "en": "Ping",
+  "es": "Ping"
+ },
+ "帧率": {
+  "en": "FPS",
+  "es": "FPS"
+ },
+ "在线": {
+  "en": "Online",
+  "es": "En línea"
+ },
+ "现在没有玩家在线。把概览页的入口网址发给他们。": {
+  "en": "No players online right now. Send them the entrance address from the Overview page.",
+  "es": "No hay jugadores en línea ahora. Envíales la dirección de entrada de la página Resumen."
+ },
+ "基本": {
+  "en": "Basic",
+  "es": "Básico"
+ },
+ "对局规则": {
+  "en": "Match rules",
+  "es": "Reglas de la partida"
+ },
+ "改了马上生效，并写进 server.cfg": {
+  "en": "Takes effect immediately and is written to server.cfg",
+  "es": "Surte efecto al instante y se guarda en server.cfg"
+ },
+ "网络": {
+  "en": "Network",
+  "es": "Red"
+ },
+ "这一组改了要重启服务器，在线的玩家会断开再自动连回来": {
+  "en": "Changing this group requires a server restart; online players will disconnect and then reconnect automatically",
+  "es": "Cambiar este grupo requiere reiniciar el servidor; los jugadores en línea se desconectarán y volverán a conectarse solos"
+ },
+ "玩家用浏览器打开的端口（TCP）。80 的话网址后面不用写端口；被别的程序占了就换一个，比如 8080": {
+  "en": "The port players open in their browser (TCP). With 80 you don't need to add the port to the address; if another program is using it, pick another one, such as 8080",
+  "es": "El puerto que los jugadores abren en el navegador (TCP). Con 80 no hace falta añadir el puerto a la dirección; si otro programa lo usa, elige otro, como 8080"
+ },
+ "对局数据端口段": {
+  "en": "Match data port range",
+  "es": "Rango de puertos de datos de partida"
+ },
+ "UDP，每个在线玩家占其中一个。防火墙、路由器要放行这一段": {
+  "en": "UDP, each online player uses one of them. The firewall and router must allow this range",
+  "es": "UDP, cada jugador en línea usa uno. El cortafuegos y el router deben permitir este rango"
+ },
+ "谁能进": {
+  "en": "Who can join",
+  "es": "Quién puede entrar"
+ },
+ "局域网：同一个路由器下的电脑、手机。互联网：这台电脑要有外面连得进来的公网 IP（家用宽带常常没有，点下面的「联网自检」能查），并放行上面两种端口。互联网（打洞）：没有公网 IP 时用，不用设路由器": {
+  "en": "LAN: computers and phones on the same router. Internet: this computer needs a public IP reachable from outside (home broadband often doesn't have one; click 'Network self-check' below to find out) and both ports above must be allowed. Internet (hole punching): use it when you have no public IP; no router setup needed",
+  "es": "LAN: equipos y móviles conectados al mismo router. Internet: este equipo necesita una IP pública accesible desde fuera (la banda ancha doméstica a menudo no la tiene; pulsa 'Autocomprobación de red' abajo para saberlo) y hay que permitir los dos puertos de arriba. Internet (perforación NAT): úsalo cuando no tengas IP pública; no hace falta configurar el router"
+ },
+ "互联网（打洞）": {
+  "en": "Internet (hole punching)",
+  "es": "Internet (perforación NAT)"
+ },
+ "牵线服务的地址": {
+  "en": "Matchmaking service address",
+  "es": "Dirección del servicio de emparejamiento"
+ },
+ "这台电脑没有外面连得进来的公网 IP 时用：服务器自己连到牵线服务上，外面的玩家打开牵线服务的网址进来，对局数据在玩家和这台电脑之间直接打通。填 Cloudflare 上那个 Worker 的网址": {
+  "en": "Use this when this computer has no public IP reachable from outside: the server connects to the matchmaking service itself, outside players come in through the matchmaking service's address, and match data is punched through directly between the player and this computer. Enter the address of the Worker on Cloudflare",
+  "es": "Úsalo cuando este equipo no tenga una IP pública accesible desde fuera: el servidor se conecta por sí mismo al servicio de emparejamiento, los jugadores de fuera entran por la dirección de ese servicio y los datos de la partida se abren camino directamente entre el jugador y este equipo. Indica la dirección del Worker en Cloudflare"
+ },
+ "公网 IP": {
+  "en": "Public IP",
+  "es": "IP pública"
+ },
+ "云服务器的公网 IP 通常不在网卡上，要在这里写明，公网的玩家才连得上": {
+  "en": "A cloud server's public IP is usually not on its network card, so write it here or players from the internet can't connect",
+  "es": "La IP pública de un servidor en la nube normalmente no está en la tarjeta de red; indícala aquí o los jugadores de Internet no podrán conectarse"
+ },
+ "保存并重启服务器": {
+  "en": "Save and restart server",
+  "es": "Guardar y reiniciar servidor"
+ },
+ "放弃修改": {
+  "en": "Discard changes",
+  "es": "Descartar cambios"
+ },
+ "联网自检": {
+  "en": "Network self-check",
+  "es": "Autocomprobación de red"
+ },
+ "查一遍：局域网里别人用哪个地址进、防火墙放行了没有、端口够不够、这台电脑能不能当公网服务器。会向外查询一次本机的公网地址，大约 10 秒": {
+  "en": "Checks which address others on the LAN should use, whether the firewall allows it, whether there are enough ports, and whether this computer can act as a public server. It looks up this machine's public address once from outside, about 10 seconds",
+  "es": "Comprueba qué dirección deben usar los demás en la LAN, si el cortafuegos lo permite, si hay puertos suficientes y si este equipo puede funcionar como servidor público. Consulta una vez la dirección pública de este equipo desde fuera, unos 10 segundos"
+ },
+ "开始自检": {
+  "en": "Start check",
+  "es": "Iniciar comprobación"
+ },
+ "远程管理": {
+  "en": "Remote admin",
+  "es": "Administración remota"
+ },
+ "在别的电脑上用浏览器管理这台服务器，要先用管理密码登录": {
+  "en": "Manage this server from a browser on another computer; you must sign in with the admin password first",
+  "es": "Administra este servidor desde un navegador en otro equipo; primero hay que iniciar sesión con la clave de administración"
+ },
+ "管理密码": {
+  "en": "Admin password",
+  "es": "Clave de administración"
+ },
+ "保存密码": {
+  "en": "Save password",
+  "es": "Guardar clave"
+ },
+ "去掉密码": {
+  "en": "Remove password",
+  "es": "Quitar clave"
+ },
+ "在别的电脑上打开": {
+  "en": "Open on another computer",
+  "es": "Abrir en otro equipo"
+ },
+ "防火墙要放行这个端口（TCP）。这是普通的 http，密码在网上是明文传的：在信不过的网络上用，前面套一层 https（比如 Nginx），或者走 SSH 转发。连续输错密码会被暂时挡住。": {
+  "en": "The firewall must allow this port (TCP). This is plain http and the password is sent in clear text: on untrusted networks, put https in front (e.g. Nginx) or use SSH forwarding. Repeated wrong passwords are temporarily blocked.",
+  "es": "El cortafuegos debe permitir este puerto (TCP). Es http normal y la clave viaja en texto plano: en redes poco fiables, pon https por delante (por ejemplo Nginx) o usa reenvío por SSH. Si te equivocas varias veces con la clave, se bloquea temporalmente."
+ },
+ "退出登录": {
+  "en": "Sign out",
+  "es": "Cerrar sesión"
+ },
+ "你现在是从别的电脑登录进来的": {
+  "en": "You are signed in from another computer",
+  "es": "Has iniciado sesión desde otro equipo"
+ },
+ "还不起作用的原版选项": {
+  "en": "Original options that don't work yet",
+  "es": "Opciones del juego original que aún no funcionan"
+ },
+ "文件位置": {
+  "en": "File locations",
+  "es": "Ubicación de los archivos"
+ },
+ "server.cfg（上面的设置）、banned.cfg 和 listip.cfg（封禁名单）、motd.txt（进服公告）、logs/（每天一个日志文件）": {
+  "en": "server.cfg (the settings above), banned.cfg and listip.cfg (ban lists), motd.txt (welcome message), logs/ (one log file per day)",
+  "es": "server.cfg (los ajustes de arriba), banned.cfg y listip.cfg (listas de bloqueo), motd.txt (anuncio de bienvenida), logs/ (un archivo de registro por día)"
+ },
+ "添加封禁": {
+  "en": "Add a ban",
+  "es": "Añadir bloqueo"
+ },
+ "5 分钟": {
+  "en": "5 minutes",
+  "es": "5 minutos"
+ },
+ "30 分钟": {
+  "en": "30 minutes",
+  "es": "30 minutos"
+ },
+ "1 天": {
+  "en": "1 day",
+  "es": "1 día"
+ },
+ "添加": {
+  "en": "Add",
+  "es": "Añadir"
+ },
+ "要封在线的人，去「玩家」页点他那一行的「封禁」更快。按身份封不牢靠（对方清一下浏览器数据就换了身份），要管用请封 IP。有期限的封禁重启服务器后就没了。": {
+  "en": "To ban someone who is online, it's quicker to click 'Ban' on their row in the 'Players' page. Banning by identity is unreliable (they get a new identity by clearing browser data); ban the IP to make it stick. Timed bans are lost when the server restarts.",
+  "es": "Para bloquear a alguien que está en línea, es más rápido pulsar 'Bloquear' en su fila de la página 'Jugadores'. Bloquear por identidad no es fiable (basta con borrar los datos del navegador para cambiarla); bloquea la IP para que funcione. Los bloqueos con duración se pierden al reiniciar el servidor."
+ },
+ "封禁名单": {
+  "en": "Ban list",
+  "es": "Lista de bloqueos"
+ },
+ "类型": {
+  "en": "Type",
+  "es": "Tipo"
+ },
+ "IP 地址 / 身份": {
+  "en": "IP address / identity",
+  "es": "Dirección IP / identidad"
+ },
+ "期限": {
+  "en": "Duration",
+  "es": "Duración"
+ },
+ "封禁名单是空的": {
+  "en": "The ban list is empty",
+  "es": "La lista de bloqueos está vacía"
+ },
+ "服务器已经关闭": {
+  "en": "The server has shut down",
+  "es": "El servidor se ha apagado"
+ },
+ "要重新开服，再双击一次「启动服务器.bat」。这个页面可以关掉了。": {
+  "en": "To start the server again, double-click '启动服务器.bat' once more. You can close this page now.",
+  "es": "Para volver a abrir el servidor, haz doble clic otra vez en '启动服务器.bat'. Ya puedes cerrar esta página."
+ },
+ "这是远程管理，先输入管理密码。": {
+  "en": "This is remote admin, enter the admin password first.",
+  "es": "Esto es administración remota, escribe primero la clave de administración."
+ },
+ "登录": {
+  "en": "Sign in",
+  "es": "Iniciar sesión"
+ },
+ "这条连接没有加密，密码在网上是明文传的：不要在信不过的网络（比如公共 Wi-Fi）上登录。": {
+  "en": "This connection is not encrypted and the password is sent in clear text: don't sign in over untrusted networks (such as public Wi-Fi).",
+  "es": "Esta conexión no está cifrada y la clave viaja en texto plano: no inicies sesión en redes poco fiables (como el Wi-Fi público)."
+ },
+ "正在连接服务器程序…": {
+  "en": "Connecting to the server program...",
+  "es": "Conectando con el programa del servidor..."
+ },
+ "如果一直停在这里，说明服务器程序没有在运行：双击「启动服务器.bat」。": {
+  "en": "If it stays here, the server program isn't running: double-click '启动服务器.bat'.",
+  "es": "Si se queda aquí, el programa del servidor no se está ejecutando: haz doble clic en '启动服务器.bat'."
+ },
+ "封他的 IP 地址": {
+  "en": "Ban their IP address",
+  "es": "Bloquear su dirección IP"
+ },
+ "封他的身份": {
+  "en": "Ban their identity",
+  "es": "Bloquear su identidad"
+ },
+ "（存在对方浏览器里，不牢靠）": {
+  "en": "(stored in their browser, unreliable)",
+  "es": "(se guarda en su navegador, no es fiable)"
+ },
+ "取消": {
+  "en": "Cancel",
+  "es": "Cancelar"
+ },
+ "封禁并踢出": {
+  "en": "Ban and kick",
+  "es": "Bloquear y expulsar"
+ },
+ "页面": {
+  "en": "Page",
+  "es": "Página"
+ },
+ "显示在每个玩家的聊天栏里": {
+  "en": "Shown in every player's chat box",
+  "es": "Se muestra en el chat de cada jugador"
+ },
+ "例如 203.0.113.9": {
+  "en": "e.g. 203.0.113.9",
+  "es": "p. ej. 203.0.113.9"
+ },
+ "现在的密码": {
+  "en": "Current password",
+  "es": "Clave actual"
+ },
+ "新密码（至少 8 位）": {
+  "en": "New password (at least 8 characters)",
+  "es": "Clave nueva (mínimo 8 caracteres)"
+ },
+ "封什么": {
+  "en": "What to ban",
+  "es": "Qué bloquear"
+ },
+ "要封的 IP 或身份": {
+  "en": "IP or identity to ban",
+  "es": "IP o identidad a bloquear"
+ },
+ "服务器日志": {
+  "en": "Server log",
+  "es": "Registro del servidor"
+ },
+ "敲指令，回车发送": {
+  "en": "Type a command, press Enter to send",
+  "es": "Escribe un comando y pulsa Intro para enviarlo"
+ },
+ "指令": {
+  "en": "Command",
+  "es": "Comando"
+ },
+ "通": {
+  "en": "OK",
+  "es": "OK"
+ },
+ "不通": {
+  "en": "Failed",
+  "es": "Falló"
+ },
+ "注意": {
+  "en": "Warning",
+  "es": "Atención"
+ },
+ "本机": {
+  "en": "This machine",
+  "es": "Este equipo"
+ },
+ "内网": {
+  "en": "Local network",
+  "es": "Red local"
+ },
+ "运营商内网": {
+  "en": "ISP network (CGNAT)",
+  "es": "Red del operador (CGNAT)"
+ },
+ "公网": {
+  "en": "Internet",
+  "es": "Internet"
+ },
+ "牵线服务和服务器": {
+  "en": "Matchmaking service and server",
+  "es": "Servicio de emparejamiento y servidor"
+ },
+ "网页端口（TCP": {
+  "en": "Web port (TCP",
+  "es": "Puerto web (TCP"
+ },
+ "这个服务器现在不在线。": {
+  "en": "This server is offline right now.",
+  "es": "Este servidor no está en línea ahora."
+ },
+ "服务器不在线：服主没开，或者服务器代码不对。": {
+  "en": "Server offline: the host hasn't started it, or the server code is wrong.",
+  "es": "Servidor fuera de línea: el anfitrión no lo ha abierto o el código del servidor es incorrecto."
+ },
+ "服务器没有回应。": {
+  "en": "The server did not respond.",
+  "es": "El servidor no respondió."
+ },
+ "服务器「": {
+  "en": "Server",
+  "es": "Servidor"
+ },
+ "」，地图": {
+  "en": ", map",
+  "es": ", mapa"
+ },
+ "，在线": {
+  "en": ", online",
+  "es": ", en línea"
+ },
+ "，回应": {
+  "en": ", response",
+  "es": ", respuesta"
+ },
+ "毫秒": {
+  "en": "ms",
+  "es": "ms"
+ },
+ "页面打开了但问不到服务器的信息，服务器可能刚关。": {
+  "en": "The page opened but the server's info couldn't be retrieved; the server may have just shut down.",
+  "es": "La página se abrió pero no se pudo obtener la información del servidor; puede que acabe de cerrarse."
+ },
+ "进服请求": {
+  "en": "Join request",
+  "es": "Solicitud de entrada"
+ },
+ "这个浏览器不支持联机要用的技术（WebRTC），换 Chrome、Edge、Safari 或 Firefox 的新版本。": {
+  "en": "This browser doesn't support the technology needed for online play (WebRTC). Switch to a recent version of Chrome, Edge, Safari or Firefox.",
+  "es": "Este navegador no admite la tecnología necesaria para jugar en línea (WebRTC). Usa una versión reciente de Chrome, Edge, Safari o Firefox."
+ },
+ "浏览器不支持。": {
+  "en": "Browser not supported.",
+  "es": "Navegador no compatible."
+ },
+ "你这边的网络类型": {
+  "en": "Your network type",
+  "es": "Tu tipo de red"
+ },
+ "对外端口是固定的：": {
+  "en": "The outside port is fixed:",
+  "es": "El puerto exterior es fijo:"
+ },
+ "台探测服务器看到的都是": {
+  "en": "probe servers all saw",
+  "es": "servidores de sondeo vieron todos"
+ },
+ "。这种网络可以打洞。": {
+  "en": ". Hole punching works on this kind of network.",
+  "es": ". En este tipo de red la perforación NAT funciona."
+ },
+ "每连一个新地方就换一个端口（「对称型」）：几台探测服务器看到的不一样，": {
+  "en": "A different port for each new destination ('symmetric' NAT): the probe servers saw different ones,",
+  "es": "Un puerto distinto para cada destino nuevo (NAT 'simétrico'): los servidores de sondeo vieron puertos distintos,"
+ },
+ "这种网络打洞多半打不通。开着 VPN、代理、加速器的话先关掉再查一遍；没开的话换一个网络（手机流量换成 Wi-Fi，或者反过来）。": {
+  "en": "Hole punching usually fails on this kind of network. If a VPN, proxy or game booster is on, turn it off and check again; if not, try another network (switch from mobile data to Wi-Fi, or the other way round).",
+  "es": "En este tipo de red la perforación NAT suele fallar. Si tienes una VPN, un proxy o un acelerador activos, apágalos y comprueba de nuevo; si no, prueba con otra red (cambia de datos móviles a Wi-Fi, o al revés)."
+ },
+ "量不出来：只有 1 台探测服务器回了话（看到的是": {
+  "en": "Could not tell: only 1 probe server answered (it saw",
+  "es": "No se pudo determinar: solo respondió 1 servidor de sondeo (vio"
+ },
+ "），要两台才比得出来。": {
+  "en": "); two are needed to compare.",
+  "es": "); hacen falta dos para comparar."
+ },
+ "没问到自己对外的地址：": {
+  "en": "Could not find this device's outside address:",
+  "es": "No se pudo averiguar la dirección exterior de este dispositivo:"
+ },
+ "台探测服务器都没回话。": {
+  "en": "probe servers were asked and none answered.",
+  "es": "servidores de sondeo consultados y ninguno respondió."
+ },
+ "UDP 可能被这个网络拦了（公司、学校的网络常见）。换一个网络再试。": {
+  "en": "This network may be blocking UDP (common on office and school networks). Try another network.",
+  "es": "Puede que esta red bloquee UDP (habitual en redes de empresas y escuelas). Prueba con otra red."
+ },
+ "服务器不让进：": {
+  "en": "The server won't let you in:",
+  "es": "El servidor no te deja entrar:"
+ },
+ "服务器拒绝了：": {
+  "en": "The server refused:",
+  "es": "El servidor lo rechazó:"
+ },
+ "进服请求没有回应。": {
+  "en": "The join request got no response.",
+  "es": "La solicitud de entrada no obtuvo respuesta."
+ },
+ "服务器报的地址：": {
+  "en": "Address reported by the server:",
+  "es": "Dirección que indica el servidor:"
+ },
+ "没有": {
+  "en": "none",
+  "es": "ninguna"
+ },
+ "；UDP 端口": {
+  "en": "; UDP port",
+  "es": "; puerto UDP"
+ },
+ "。你这边对外的地址：": {
+  "en": ". Your address as seen from outside:",
+  "es": ". Tu dirección vista desde fuera:"
+ },
+ "没问到": {
+  "en": "not found",
+  "es": "no se obtuvo"
+ },
+ "对局数据通道（UDP，打洞）": {
+  "en": "Match data channel (UDP, hole punching)",
+  "es": "Canal de datos de partida (UDP, perforación NAT)"
+ },
+ "对局数据通道（UDP）": {
+  "en": "Match data channel (UDP)",
+  "es": "Canal de datos de partida (UDP)"
+ },
+ "等了 12 秒没连上": {
+  "en": "No connection after waiting 12 s",
+  "es": "Sin conexión tras esperar 12 s"
+ },
+ "你这边没问到自己对外的地址，UDP 可能被这个网络拦了（公司、学校的网络常见）。换一个网络再试。": {
+  "en": "Couldn't find your own outside address; UDP may be blocked by this network (common on company and school networks). Try another network.",
+  "es": "No se pudo obtener tu dirección externa; esta red puede estar bloqueando UDP (es habitual en redes de empresas y escuelas). Prueba con otra red."
+ },
+ "服务器没报出它对外的地址，打洞没法打。让服主看看服务器那边的网络。": {
+  "en": "The server didn't report its outside address, so hole punching can't work. Ask the host to check the network on the server side.",
+  "es": "El servidor no indicó su dirección externa, así que la perforación NAT no puede funcionar. Pide al anfitrión que revise la red del servidor."
+ },
+ "打洞没打通，原因在你这边的网络：它每连一个新地方就换一个端口（上面量出来的「对称型」），服主那边猜不到端口就连不过来。开着 VPN、代理、加速器的话关掉再查一遍；没开的话换一个网络（手机流量换成 Wi-Fi，或者反过来）。": {
+  "en": "Hole punching failed, and the cause is your network: it uses a different port for each new destination (the 'symmetric' NAT measured above), so the host can't guess the port and can't reach you. If a VPN, proxy or game booster is on, turn it off and check again; if not, try another network (switch from mobile data to Wi-Fi, or the other way round).",
+  "es": "La perforación NAT falló y la causa está en tu red: usa un puerto distinto para cada destino nuevo (el NAT 'simétrico' medido arriba), así que el anfitrión no puede adivinar el puerto y no llega hasta ti. Si tienes una VPN, un proxy o un acelerador activos, apágalos y comprueba de nuevo; si no, prueba con otra red (cambia de datos móviles a Wi-Fi, o al revés)."
+ },
+ "打洞没打通，但你这边的网络量出来是可以打洞的。可能是服主那边的网络，或者某一头的防火墙把 UDP 拦了。点「再查一遍」多试两次；还是不行就把这一页截图发给服主。": {
+  "en": "Hole punching failed, although your network measured as one where it should work. The cause may be the host's network, or a firewall on either side blocking UDP. Press 'Check again' a couple of times; if it still fails, send a screenshot of this page to the host.",
+  "es": "La perforación NAT falló, aunque tu red se midió como una en la que debería funcionar. La causa puede ser la red del anfitrión o un cortafuegos de alguno de los dos lados que bloquea UDP. Pulsa 'Comprobar de nuevo' un par de veces; si sigue fallando, envía una captura de esta página al anfitrión."
+ },
+ "打洞没打通。你这边的网络类型没量出来，常见的原因是它每连一个新地方就换一个端口（「对称型」，手机流量和部分宽带是这样），对方猜不到端口就进不来。开着 VPN、代理、加速器的话关掉；或者换一个网络再试（手机流量换成 Wi-Fi，或者反过来）。": {
+  "en": "Hole punching failed. Your network type could not be measured; a common cause is that it uses a different port for each new destination ('symmetric' NAT, as with mobile data and some home broadband), so the other side can't guess the port and can't get in. If a VPN, proxy or game booster is on, turn it off; or try another network (switch from mobile data to Wi-Fi, or the other way round).",
+  "es": "La perforación NAT falló. No se pudo medir tu tipo de red; una causa habitual es que use un puerto distinto para cada destino nuevo (NAT 'simétrico', como los datos móviles y algunas conexiones domésticas), así que el otro lado no puede adivinar el puerto y no logra entrar. Si tienes una VPN, un proxy o un acelerador activos, apágalos; o prueba con otra red (cambia de datos móviles a Wi-Fi, o al revés)."
+ },
+ "你打开的是": {
+  "en": "You opened",
+  "es": "Has abierto"
+ },
+ "，但服务器报给你的地址里没有它。让服主在管理界面「设置 → 网络」里选「互联网」，公网 IP 填": {
+  "en": ", but it isn't among the addresses the server reported to you. Ask the host to choose 'Internet' in the admin page under 'Settings > Network' and enter this public IP:",
+  "es": ", pero no está entre las direcciones que el servidor te ha indicado. Pide al anfitrión que elija 'Internet' en el panel de administración, en 'Ajustes > Red', y que escriba esta IP pública:"
+ },
+ "，保存并重启。": {
+  "en": ", then save and restart.",
+  "es": ", y que guarde y reinicie."
+ },
+ "网页能打开、但对局数据过不来。让服主检查 UDP 端口（": {
+  "en": "The web page opens but match data can't get through. Ask the host to check the UDP ports (",
+  "es": "La página web se abre pero los datos de la partida no llegan. Pide al anfitrión que revise los puertos UDP ("
+ },
+ "所在的那一段）有没有放行：Windows 防火墙、路由器的端口转发、云主机的安全组。": {
+  "en": "range) are allowed: Windows firewall, router port forwarding, cloud host security group.",
+  "es": "rango) están permitidos: cortafuegos de Windows, reenvío de puertos del router, grupo de seguridad del servidor en la nube."
+ },
+ "进不了服：打洞没打通。": {
+  "en": "Can't join: hole punching failed.",
+  "es": "No se puede entrar: la perforación NAT falló."
+ },
+ "进不了服：对局数据通道不通。": {
+  "en": "Can't join: the match data channel is blocked.",
+  "es": "No se puede entrar: el canal de datos de partida no funciona."
+ },
+ "把这一页截图发给服主。": {
+  "en": "Send a screenshot of this page to the host.",
+  "es": "Envía una captura de esta página al anfitrión."
+ },
+ "，线路": {
+  "en": ", route",
+  "es": ", ruta"
+ },
+ "，来回": {
+  "en": ", round trip",
+  "es": ", ida y vuelta"
+ },
+ "毫秒连上": {
+  "en": "ms to connect",
+  "es": "ms para conectar"
+ },
+ "进服并接收对局数据": {
+  "en": "Join and receive match data",
+  "es": "Entrar y recibir datos de la partida"
+ },
+ "连上了但没收到服务器的欢迎消息。": {
+  "en": "Connected but didn't receive the server's welcome message.",
+  "es": "Conectado, pero no se recibió el mensaje de bienvenida del servidor."
+ },
+ "连上了但进不了服。": {
+  "en": "Connected but couldn't join.",
+  "es": "Conectado, pero no se pudo entrar."
+ },
+ "5 秒收到": {
+  "en": "Received in 5 s:",
+  "es": "Recibidos en 5 s:"
+ },
+ "个快照（每秒": {
+  "en": "snapshots (per second",
+  "es": "instantáneas (por segundo"
+ },
+ "个，应该是 20），最长间隔": {
+  "en": "should be 20), longest gap",
+  "es": "deberían ser 20), intervalo máximo"
+ },
+ "能进服，但数据到得不齐，玩起来会卡。网络信号差或者服务器忙。": {
+  "en": "You can join, but data arrives incompletely and play will stutter. Poor network signal or a busy server.",
+  "es": "Puedes entrar, pero los datos llegan incompletos y el juego irá a tirones. La señal de red es mala o el servidor está ocupado."
+ },
+ "都通了：从这台设备可以正常进服。": {
+  "en": "All good: this device can join normally.",
+  "es": "Todo bien: este dispositivo puede entrar con normalidad."
+ },
+ "能进服，但网络不太稳。": {
+  "en": "You can join, but the network isn't very stable.",
+  "es": "Puedes entrar, pero la red no es muy estable."
+ },
+ "自检出错：": {
+  "en": "Check error:",
+  "es": "Error en la comprobación:"
+ },
+ "联网自检 · 猴岛行动": {
+  "en": "Network self-check · Houdao Fire",
+  "es": "Autocomprobación de red · Houdao Fire"
+ },
+ "从你这台设备连一次服务器，看卡在哪一步。大约 10 秒。检查时会有一个叫「联网自检」的玩家进服几秒钟。": {
+  "en": "Connects to the server once from this device to see which step fails. About 10 seconds. During the check, a player named '联网自检' joins the server for a few seconds.",
+  "es": "Se conecta una vez al servidor desde este dispositivo para ver en qué paso falla. Unos 10 segundos. Durante la comprobación, un jugador llamado '联网自检' entra en el servidor unos segundos."
+ },
+ "进游戏": {
+  "en": "Enter game",
+  "es": "Entrar al juego"
+ },
+ "没有填密码": {
+  "en": "No password entered",
+  "es": "No has escrito ninguna clave"
+ },
+ "密码至少": {
+  "en": "Password must be at least",
+  "es": "La clave debe tener al menos"
+ },
+ "位": {
+  "en": "characters",
+  "es": "caracteres"
+ },
+ "密码太长了（最多": {
+  "en": "Password is too long (max",
+  "es": "La clave es demasiado larga (máx."
+ },
+ "位）": {
+  "en": "characters)",
+  "es": "caracteres)"
+ },
+ "这个密码太好猜了，换一个": {
+  "en": "This password is too easy to guess, pick another",
+  "es": "Esta clave es demasiado fácil de adivinar, elige otra"
+ },
+ "先设一个管理密码，才能打开远程管理": {
+  "en": "Set an admin password first to enable remote admin",
+  "es": "Primero define una clave de administración para activar la administración remota"
+ },
+ "这台服务器没有打开远程管理": {
+  "en": "Remote admin is not enabled on this server",
+  "es": "La administración remota no está activada en este servidor"
+ },
+ "输错密码的次数太多了，过一会儿再试": {
+  "en": "Too many wrong passwords, try again in a while",
+  "es": "Demasiadas claves incorrectas, inténtalo de nuevo en un rato"
+ },
+ "密码不对。输错的次数太多了，过一会儿再试": {
+  "en": "Wrong password. Too many wrong attempts, try again in a while",
+  "es": "Clave incorrecta. Demasiados intentos fallidos, inténtalo de nuevo en un rato"
+ },
+ "密码不对（还能再试": {
+  "en": "Wrong password (",
+  "es": "Clave incorrecta ("
+ },
+ "次）": {
+  "en": "attempts left)",
+  "es": "intentos restantes)"
+ },
+ "房间名称": {
+  "en": "Room name",
+  "es": "Nombre de la sala"
+ },
+ "玩家在大厅的房间列表里、进服以后看到的名字": {
+  "en": "The name players see in the lobby room list and after joining",
+  "es": "El nombre que ven los jugadores en la lista de salas del lobby y al entrar"
+ },
+ "猴岛行动": {
+  "en": "Houdao Fire",
+  "es": "Houdao Fire"
+ },
+ "游戏名称": {
+  "en": "Game name",
+  "es": "Nombre del juego"
+ },
+ "本游戏自己的项：你这个房间开的是什么游戏，显示在大厅的房间列表里": {
+  "en": "This game's own setting: which game your room is running, shown in the lobby room list",
+  "es": "Opción propia de este juego: qué juego ejecuta tu sala, se muestra en la lista de salas del lobby"
+ },
+ "检查新版本": {
+  "en": "Check for updates",
+  "es": "Buscar actualizaciones"
+ },
+ "本游戏自己的项：启动时和之后每 6 小时问一次有没有新版本的服务器程序，有就在这里提醒。只提醒，不会自己更新": {
+  "en": "This game's own setting: at startup and every 6 hours after, asks whether a newer server program exists and notifies you here. Notify only, never updates by itself",
+  "es": "Opción propia de este juego: al iniciar y cada 6 horas pregunta si hay una versión nueva del programa del servidor y te avisa aquí. Solo avisa, no se actualiza solo"
+ },
+ "在大厅里公开": {
+  "en": "List in the lobby",
+  "es": "Mostrar en el lobby"
+ },
+ "本游戏自己的项：选了「互联网（打洞）」时，把这个房间列在大厅里，谁都能看到、点进来。关掉以后只有拿到你发的网址的人能进": {
+  "en": "This game's own setting: with \"Internet (hole punching)\" selected, lists this room in the lobby so anyone can see it and join. When off, only people with the link you share can join",
+  "es": "Opción propia de este juego: con \"Internet (perforación NAT)\" activa, muestra esta sala en el lobby para que cualquiera la vea y entre. Si se desactiva, solo entra quien tenga el enlace que compartas"
+ },
+ "最大玩家数": {
+  "en": "Max players",
+  "es": "Máximo de jugadores"
+ },
+ "一个服务器最多 12 人（每队 6 人）": {
+  "en": "A server holds at most 12 players (6 per team)",
+  "es": "Un servidor admite como máximo 12 jugadores (6 por equipo)"
+ },
+ "服务器密码": {
+  "en": "Server password",
+  "es": "Clave del servidor"
+ },
+ "留空就是不设密码": {
+  "en": "Leave empty for no password",
+  "es": "Déjalo vacío para no usar clave"
+ },
+ "RCON 密码": {
+  "en": "RCON password",
+  "es": "Clave RCON"
+ },
+ "设了以后，玩家在游戏的控制台里敲 rcon_password 密码，再敲 rcon 指令，就能远程管理；留空是不开。连着输错 5 次要等 10 分钟": {
+  "en": "Once set, players can type rcon_password <password> in the in-game console, then rcon commands, to administer remotely; empty means off. 5 wrong tries in a row lock out for 10 minutes",
+  "es": "Una vez definida, los jugadores pueden escribir rcon_password <clave> en la consola del juego y luego comandos rcon para administrar de forma remota; vacío = desactivado. 5 fallos seguidos bloquean durante 10 minutos"
+ },
+ "本游戏自己的项（原版由地图决定模式）；改了会像换地图一样让所有人重新进服": {
+  "en": "This game's own setting (the original lets the map decide the mode); changing it makes everyone rejoin, like a map change",
+  "es": "Opción propia de este juego (en el original el modo lo decide el mapa); al cambiarla todos tienen que volver a entrar, como en un cambio de mapa"
+ },
+ "只在局域网": {
+  "en": "LAN only",
+  "es": "Solo red local"
+ },
+ "关掉（互联网）时要填公网 IP；启动服务器时生效": {
+  "en": "When off (Internet), a public IP is required; takes effect when the server starts",
+  "es": "Si está desactivada (Internet), hay que indicar una IP pública; se aplica al iniciar el servidor"
+ },
+ "掉线判定（秒）": {
+  "en": "Timeout (seconds)",
+  "es": "Tiempo de desconexión (segundos)"
+ },
+ "这么久没有收到任何消息就算掉线（原版默认 60）": {
+  "en": "A player counts as disconnected after this long with no message (original default 60)",
+  "es": "Se considera desconectado al jugador tras tanto tiempo sin recibir mensajes (valor original 60)"
+ },
+ "地图时间限制（分钟）": {
+  "en": "Map time limit (minutes)",
+  "es": "Límite de tiempo del mapa (minutos)"
+ },
+ "有人在线的时间累计到这么多分钟，就宣布比分、重新开一场；0 是不限": {
+  "en": "Once this many minutes of play with players online have accumulated, the score is announced and a new match starts; 0 means no limit",
+  "es": "Cuando el tiempo con jugadores conectados llega a estos minutos, se anuncia el marcador y empieza otra partida; 0 = sin límite"
+ },
+ "胜利回合数": {
+  "en": "Rounds to win",
+  "es": "Rondas para ganar"
+ },
+ "爆破模式先赢这么多回合的一队赢得比赛，然后自动再开一场": {
+  "en": "In Demolition, the first team to win this many rounds wins the match, then a new match starts automatically",
+  "es": "En Demolición, el primer equipo que gane tantas rondas gana la partida y luego empieza otra automáticamente"
+ },
+ "最大回合数": {
+  "en": "Max rounds",
+  "es": "Máximo de rondas"
+ },
+ "爆破模式一场最多打这么多回合，打满了比分高的一队赢；0 是不限": {
+  "en": "In Demolition, a match lasts at most this many rounds; when reached, the team with the higher score wins; 0 means no limit",
+  "es": "En Demolición, una partida dura como máximo tantas rondas; al llegar, gana el equipo con más puntos; 0 = sin límite"
+ },
+ "每回合时间（分钟）": {
+  "en": "Round time (minutes)",
+  "es": "Tiempo por ronda (minutos)"
+ },
+ "下一回合起生效": {
+  "en": "Takes effect from the next round",
+  "es": "Se aplica desde la siguiente ronda"
+ },
+ "冻结时间（秒）": {
+  "en": "Freeze time (seconds)",
+  "es": "Tiempo de congelación (segundos)"
+ },
+ "爆破模式每回合开始时所有人定在原地这么多秒，可以买东西、转视角": {
+  "en": "In Demolition, at the start of each round everyone is frozen in place for this many seconds; you can buy and look around",
+  "es": "En Demolición, al empezar cada ronda todos se quedan quietos estos segundos; puedes comprar y mirar alrededor"
+ },
+ "购买时间（分钟）": {
+  "en": "Buy time (minutes)",
+  "es": "Tiempo de compra (minutos)"
+ },
+ "0.33 分钟是 20 秒": {
+  "en": "0.33 minutes is 20 seconds",
+  "es": "0,33 minutos son 20 segundos"
+ },
+ "起始金钱": {
+  "en": "Starting money",
+  "es": "Dinero inicial"
+ },
+ "新进服的人和新的一场比赛生效": {
+  "en": "Takes effect for new players and new matches",
+  "es": "Se aplica a jugadores nuevos y a partidas nuevas"
+ },
+ "C4 爆炸倒计时（秒）": {
+  "en": "C4 explosion countdown (seconds)",
+  "es": "Cuenta atrás de explosión del C4 (segundos)"
+ },
+ "脚步声": {
+  "en": "Footsteps",
+  "es": "Pasos"
+ },
+ "关掉以后所有人都没有脚步声": {
+  "en": "When off, nobody makes footstep sounds",
+  "es": "Si se desactiva, nadie hace ruido al caminar"
+ },
+ "死亡视角类型": {
+  "en": "Spectator mode",
+  "es": "Tipo de vista al morir"
+ },
+ "可以看所有人": {
+  "en": "Can watch everyone",
+  "es": "Puede ver a todos"
+ },
+ "只看队友": {
+  "en": "Teammates only",
+  "es": "Solo compañeros"
+ },
+ "只看第一人称": {
+  "en": "First person only",
+  "es": "Solo primera persona"
+ },
+ "死后观战的限制；本游戏的观战本来就只看队友，所以 0 和 1 一样，2 是只能用队友的眼睛看": {
+  "en": "Spectating limit after death; spectating here is teammates-only anyway, so 0 and 1 are the same, and 2 means only through a teammate's eyes",
+  "es": "Límite de espectador tras morir; aquí el espectador solo ve compañeros, así que 0 y 1 son iguales y 2 es solo ver con los ojos de un compañero"
+ },
+ "阵亡后黑屏": {
+  "en": "Black screen on death",
+  "es": "Pantalla negra al morir"
+ },
+ "死后画面变黑，直到复活 / 下一回合（不能观战）": {
+  "en": "After death the screen goes black until respawn / next round (no spectating)",
+  "es": "Tras morir la pantalla se queda negra hasta reaparecer / la siguiente ronda (sin espectador)"
+ },
+ "友军伤害": {
+  "en": "Friendly fire",
+  "es": "Fuego amigo"
+ },
+ "打开以后能打伤队友，伤害按原版算 35%；杀了队友扣一个击杀、罚 $3300": {
+  "en": "When on, you can hurt teammates, with damage at 35% as in the original; killing a teammate costs one kill and a $3300 penalty",
+  "es": "Si se activa, puedes herir a tus compañeros, con un daño del 35% como en el original; matar a un compañero resta una baja y multa de $3300"
+ },
+ "惩罚杀队友的人": {
+  "en": "Punish teamkillers",
+  "es": "Castigar a quien mata compañeros"
+ },
+ "要先开友军伤害。杀了队友的人：爆破模式在下一回合开始时被处决，团队死斗当场处决": {
+  "en": "Requires friendly fire on. Whoever kills a teammate: in Demolition is executed at the start of the next round, in Team Deathmatch is executed immediately",
+  "es": "Requiere el fuego amigo activado. Quien mate a un compañero: en Demolición es ejecutado al empezar la siguiente ronda; en Duelo por equipos, al instante"
+ },
+ "踢出挂机和杀队友的人": {
+  "en": "Kick AFK players and teamkillers",
+  "es": "Expulsar a inactivos y a quienes matan compañeros"
+ },
+ "踢出连着 3 分钟没有任何操作的活人，和一场里杀了 3 个队友的人": {
+  "en": "Kicks living players with no input for 3 minutes in a row, and players who killed 3 teammates in one match",
+  "es": "Expulsa a jugadores vivos sin ninguna acción durante 3 minutos seguidos y a quienes maten a 3 compañeros en una partida"
+ },
+ "伤害人质的惩罚": {
+  "en": "Hostage damage penalty",
+  "es": "Castigo por dañar rehenes"
+ },
+ "联机现在没有人质模式，这一项用不上": {
+  "en": "There is no hostage mode online yet, so this setting is unused",
+  "es": "Por ahora no hay modo de rehenes en línea, así que esta opción no se usa"
+ },
+ "允许手电筒": {
+  "en": "Allow flashlight",
+  "es": "Permitir linterna"
+ },
+ "喷漆间隔（秒）": {
+  "en": "Spray interval (seconds)",
+  "es": "Intervalo de grafiti (segundos)"
+ },
+ "机器人补位人数": {
+  "en": "Bot fill count",
+  "es": "Cantidad de bots de relleno"
+ },
+ "真人加机器人一共凑够这么多人（两队平分），真人进来顶掉机器人；0 是不要机器人": {
+  "en": "Humans plus bots add up to this many players (split between the teams); humans replace bots as they join; 0 means no bots",
+  "es": "Jugadores humanos más bots suman esta cantidad (repartidos entre los equipos); los humanos reemplazan a los bots al entrar; 0 = sin bots"
+ },
+ "机器人难度": {
+  "en": "Bot difficulty",
+  "es": "Dificultad de los bots"
+ },
+ "简单": {
+  "en": "Easy",
+  "es": "Fácil"
+ },
+ "普通": {
+  "en": "Normal",
+  "es": "Normal"
+ },
+ "困难": {
+  "en": "Hard",
+  "es": "Difícil"
+ },
+ "专家": {
+  "en": "Expert",
+  "es": "Experto"
+ },
+ "只改机器人的反应快慢和准头；普通就是原来的样子": {
+  "en": "Only changes bot reaction speed and aim; Normal is the original behavior",
+  "es": "Solo cambia la rapidez de reacción y la puntería de los bots; Normal es el comportamiento original"
+ },
+ "\" 要填数字": {
+  "en": "\" must be a number",
+  "es": "\" debe ser un número"
+ },
+ "\" 只能是": {
+  "en": "\" can only be",
+  "es": "\" solo puede ser"
+ },
+ "（本游戏还不起作用）": {
+  "en": "(has no effect in this game yet)",
+  "es": "(todavía no tiene efecto en este juego)"
+ },
+ "// 每次启动服务器时执行一遍。": {
+  "en": "// Executed once every time the server starts.",
+  "es": "// Se ejecuta una vez cada vez que se inicia el servidor."
+ },
+ "这个窗口就是服务器：开着它服务器就在运行，关掉它（或按 Ctrl+C）服务器就停。": {
+  "en": "This window is the server: while it stays open the server runs; close it (or press Ctrl+C) and the server stops.",
+  "es": "Esta ventana es el servidor: mientras esté abierta el servidor funciona; ciérrala (o pulsa Ctrl+C) y se detiene."
+ },
+ "隐藏的本机地址": {
+  "en": "hidden local address",
+  "es": "dirección local oculta"
+ },
+ "IPv6 公网": {
+  "en": "IPv6 public",
+  "es": "IPv6 pública"
+ },
+ "IPv6 内网": {
+  "en": "IPv6 private",
+  "es": "IPv6 privada"
+ },
+ "（外面看到的）": {
+  "en": "(as seen from outside)",
+  "es": "(vista desde fuera)"
+ },
+ "一个都没有": {
+  "en": "none",
+  "es": "ninguna"
+ },
+ "请求的内容不对": {
+  "en": "Invalid request",
+  "es": "Solicitud no válida"
+ },
+ "连接信息不对": {
+  "en": "Invalid connection info",
+  "es": "Información de conexión no válida"
+ },
+ "服务器正忙，过一会儿再试": {
+  "en": "Server is busy, try again in a while",
+  "es": "El servidor está ocupado, inténtalo de nuevo en un rato"
+ },
+ "玩家（": {
+  "en": "Player (",
+  "es": "Jugador ("
+ },
+ "）连上了，开始从这台电脑下载游戏文件": {
+  "en": "), connected and started downloading the game files from this computer",
+  "es": "), se conectó y empezó a descargar los archivos del juego desde este equipo"
+ },
+ "）的下载连接断开了，一共传了": {
+  "en": "), download connection closed, transferred",
+  "es": "), se cerró la conexión de descarga; transferido"
+ },
+ "MB，连了": {
+  "en": "MB, connected for",
+  "es": "MB, conectado durante"
+ },
+ "打洞没打通（下载游戏文件）：": {
+  "en": "Hole punching failed (game files download):",
+  "es": "Falló la perforación NAT (descarga de archivos del juego):"
+ },
+ "服务器还没有启动": {
+  "en": "The server has not started yet",
+  "es": "El servidor aún no se ha iniciado"
+ },
+ "测延迟的请求太多了": {
+  "en": "Too many ping requests",
+  "es": "Demasiadas solicitudes de ping"
+ },
+ "你已被这个服务器封禁": {
+  "en": "You are banned from this server",
+  "es": "Estás vetado de este servidor"
+ },
+ "打洞没打通：": {
+  "en": "Hole punching failed:",
+  "es": "Falló la perforación NAT:"
+ },
+ "外网玩家": {
+  "en": "Online player",
+  "es": "Jugador externo"
+ },
+ "）请求进服，开始打洞。对方报的地址：": {
+  "en": "), requested to join; starting hole punching. Address reported by the other side:",
+  "es": "), solicitó entrar; iniciando perforación NAT. Dirección indicada por el otro jugador:"
+ },
+ "。这边报的：": {
+  "en": "Reported by this side:",
+  "es": ". Indicada por este lado:"
+ },
+ "（现在是": {
+  "en": "(currently",
+  "es": "(ahora"
+ },
+ "下载：": {
+  "en": "Download:",
+  "es": "Descarga:"
+ },
+ "游戏页面还没有打包": {
+  "en": "The game page has not been built yet",
+  "es": "La página del juego aún no se ha empaquetado"
+ },
+ "在 pure 文件夹里运行": {
+  "en": "Run in the pure folder",
+  "es": "Ejecuta en la carpeta pure"
+ },
+ "，或者用「启动服务器.bat」启动（它会先打包）。": {
+  "en": "or start with \"启动服务器.bat\" (it builds first).",
+  "es": ", o inicia con \"启动服务器.bat\" (empaqueta primero)."
+ },
+ "服务器已经在运行了": {
+  "en": "The server is already running",
+  "es": "El servidor ya está en marcha"
+ },
+ "网页端口不能和管理界面的端口（": {
+  "en": "The web port can't be the same as the admin page port (",
+  "es": "El puerto web no puede ser el mismo que el del panel de administración ("
+ },
+ "）一样，换一个，比如 8080": {
+  "en": "), choose another, e.g. 8080",
+  "es": "); elige otro, por ejemplo 8080"
+ },
+ "启动失败：": {
+  "en": "Failed to start:",
+  "es": "Error al iniciar:"
+ },
+ "端口": {
+  "en": "Port",
+  "es": "Puerto"
+ },
+ "已经被别的程序占用了（80 端口常被 IIS、别的网站程序占着）。换一个端口，比如 27015 或 8080": {
+  "en": "is already in use by another program (port 80 is often taken by IIS or other web programs). Choose another port, e.g. 27015 or 8080",
+  "es": "ya está en uso por otro programa (el puerto 80 suele estar ocupado por IIS u otros programas web). Elige otro puerto, por ejemplo 27015 u 8080"
+ },
+ "没有权限监听端口": {
+  "en": "No permission to listen on port",
+  "es": "Sin permiso para escuchar en el puerto"
+ },
+ "（Linux 上 1024 以下的端口要管理员权限）。换一个大一点的端口，比如 8080": {
+  "en": "(on Linux, ports below 1024 need administrator rights). Choose a higher port, e.g. 8080",
+  "es": "(en Linux, los puertos por debajo de 1024 requieren permisos de administrador). Elige un puerto más alto, por ejemplo 8080"
+ },
+ "监听端口": {
+  "en": "Listening on port",
+  "es": "Escuchando en el puerto"
+ },
+ "失败：": {
+  "en": "failed:",
+  "es": "falló:"
+ },
+ "玩家入口：": {
+  "en": "Player entry:",
+  "es": "Entrada de jugadores:"
+ },
+ "注意：对局数据端口段只有": {
+  "en": "Note: the match-data port range has only",
+  "es": "Aviso: el rango de puertos de datos de partida tiene solo"
+ },
+ "个端口，每个玩家占": {
+  "en": "ports, each player uses",
+  "es": "puertos, cada jugador usa"
+ },
+ "个，最多同时": {
+  "en": "; at most",
+  "es": "; como máximo"
+ },
+ "人，比最多人数": {
+  "en": "players at once, fewer than the max players",
+  "es": "jugadores a la vez, menos que el máximo de jugadores"
+ },
+ "少。到「设置 → 网络」把端口段加宽": {
+  "en": "Widen the port range in \"Settings > Network\"",
+  "es": "Amplía el rango de puertos en \"Ajustes > Red\""
+ },
+ "服务器已启动：": {
+  "en": "Server started:",
+  "es": "Servidor iniciado:"
+ },
+ "外面的玩家从大厅进：": {
+  "en": "Outside players join from the lobby:",
+  "es": "Los jugadores externos entran desde el lobby:"
+ },
+ "服务器正在重启（改了设置），在线的玩家会自动重新进服": {
+  "en": "The server is restarting (settings changed); online players will rejoin automatically",
+  "es": "El servidor se está reiniciando (se cambiaron ajustes); los jugadores conectados volverán a entrar automáticamente"
+ },
+ "新的设置没开起来，已经按原来的设置重新开服": {
+  "en": "The new settings failed to start; the server was restarted with the previous settings",
+  "es": "Los nuevos ajustes no arrancaron; el servidor se reinició con los ajustes anteriores"
+ },
+ "管理密码没存下来：": {
+  "en": "Admin password was not saved:",
+  "es": "No se guardó la clave de administración:"
+ },
+ "环境变量里的管理密码不能用：": {
+  "en": "The admin password in the environment variable can't be used:",
+  "es": "No se puede usar la clave de administración de la variable de entorno:"
+ },
+ "已经按环境变量设好了管理密码": {
+  "en": "Admin password has been set from the environment variable",
+  "es": "La clave de administración se ha definido desde la variable de entorno"
+ },
+ "管理界面被打开了": {
+  "en": "Admin page opened",
+  "es": "Se abrió el panel de administración"
+ },
+ "管理界面被别的电脑打开了，地址": {
+  "en": "Admin page opened from another computer, address",
+  "es": "El panel de administración se abrió desde otro equipo, dirección"
+ },
+ "（还没登录）": {
+  "en": "(not logged in yet)",
+  "es": "(sin iniciar sesión todavía)"
+ },
+ "远程管理：": {
+  "en": "Remote admin:",
+  "es": "Administración remota:"
+ },
+ "登录了": {
+  "en": "logged in",
+  "es": "inició sesión"
+ },
+ "登录没成功（": {
+  "en": "login failed (",
+  "es": "inicio de sesión fallido ("
+ },
+ "已经被暂时挡住": {
+  "en": "has been temporarily blocked",
+  "es": "bloqueado temporalmente"
+ },
+ "密码不对": {
+  "en": "wrong password",
+  "es": "clave incorrecta"
+ },
+ "没有这个参数": {
+  "en": "No such setting",
+  "es": "No existe ese parámetro"
+ },
+ "做了一次联网自检（向外查询了本机的公网地址）": {
+  "en": "Ran a network self-check (queried this machine's public address externally)",
+  "es": "Se ejecutó una autocomprobación de red (se consultó la dirección pública de este equipo)"
+ },
+ "退出了": {
+  "en": "logged out",
+  "es": "cerró sesión"
+ },
+ "想改管理密码，旧密码不对": {
+  "en": "tried to change the admin password, old password wrong",
+  "es": "intentó cambiar la clave de administración, la clave anterior era incorrecta"
+ },
+ "现在的密码不对": {
+  "en": "The current password is wrong",
+  "es": "La clave actual es incorrecta"
+ },
+ "管理密码去掉了，远程管理已关闭": {
+  "en": "Admin password removed, remote admin turned off",
+  "es": "Clave de administración eliminada, administración remota desactivada"
+ },
+ "管理密码改了": {
+  "en": "Admin password changed",
+  "es": "Clave de administración cambiada"
+ },
+ "管理密码设好了": {
+  "en": "Admin password set",
+  "es": "Clave de administración definida"
+ },
+ "（远程，地址": {
+  "en": "(remote, address",
+  "es": "(remoto, dirección"
+ },
+ "。已经登录的都要重新登录": {
+  "en": "All logged-in sessions must log in again",
+  "es": ". Todas las sesiones iniciadas deberán volver a iniciar sesión"
+ },
+ "打开远程管理要在服务器这台电脑上操作": {
+  "en": "Remote admin must be turned on from the server computer itself",
+  "es": "La administración remota solo se puede activar desde el propio equipo del servidor"
+ },
+ "远程管理打开了：别的电脑用管理密码登录后可以管理这台服务器（端口": {
+  "en": "Remote admin turned on: other computers can administer this server after logging in with the admin password (port",
+  "es": "Administración remota activada: otros equipos pueden administrar este servidor tras iniciar sesión con la clave de administración (puerto"
+ },
+ "远程管理关闭了": {
+  "en": "Remote admin turned off",
+  "es": "Administración remota desactivada"
+ },
+ "管理界面换监听地址没成功：": {
+  "en": "Failed to change the admin page's listen address:",
+  "es": "No se pudo cambiar la dirección de escucha del panel de administración:"
+ },
+ "管理界面现在": {
+  "en": "The admin page is now",
+  "es": "El panel de administración está ahora"
+ },
+ "对别的电脑开放（要登录）": {
+  "en": "open to other computers (login required)",
+  "es": "abierto a otros equipos (requiere inicio de sesión)"
+ },
+ "只有本机能打开": {
+  "en": "reachable from this computer only",
+  "es": "accesible solo desde este equipo"
+ },
+ "--adminpass 要在终端里运行（要输入密码）。不能输入的场合用环境变量：HOUDAO_ADMIN_PASSWORD=密码，再带上 --adminpass": {
+  "en": "--adminpass must be run in a terminal (a password must be typed). Where typing isn't possible, use the environment variable: HOUDAO_ADMIN_PASSWORD=password, together with --adminpass",
+  "es": "--adminpass debe ejecutarse en una terminal (hay que escribir la clave). Donde no se pueda escribir, usa la variable de entorno: HOUDAO_ADMIN_PASSWORD=clave, junto con --adminpass"
+ },
+ "重新设管理密码。": {
+  "en": "Reset the admin password.",
+  "es": "Restablecer la clave de administración."
+ },
+ "第一次启动：要不要给管理界面设一个密码？": {
+  "en": "First start: set a password for the admin page?",
+  "es": "Primer inicio: ¿quieres definir una clave para el panel de administración?"
+ },
+ "设了密码并打开「远程管理」以后，别的电脑也能用浏览器管理这台服务器（要先输这个密码）；不设的话只能在这台电脑上管理。": {
+  "en": "With a password set and \"Remote admin\" on, other computers can manage this server from a browser (after entering this password); without one, it can only be managed on this computer.",
+  "es": "Con una clave definida y la \"administración remota\" activada, otros equipos podrán gestionar este servidor desde un navegador (tras escribir esta clave); sin clave, solo se puede gestionar desde este equipo."
+ },
+ "输入的时候屏幕上不显示。以后想改：启动时加 --adminpass，或者在管理界面的「设置 → 远程管理」里改。": {
+  "en": "Nothing is shown on screen while you type. To change it later: start with --adminpass, or use \"Settings > Remote admin\" in the admin page.",
+  "es": "Mientras escribes no se muestra nada en pantalla. Para cambiarla después: inicia con --adminpass o usa \"Ajustes > Administración remota\" en el panel de administración."
+ },
+ "管理密码（至少 8 位；直接回车 =": {
+  "en": "Admin password (at least 8 characters; just press Enter =",
+  "es": "Clave de administración (mínimo 8 caracteres; pulsar Intro ="
+ },
+ "不改": {
+  "en": "keep unchanged",
+  "es": "no cambiar"
+ },
+ "不设": {
+  "en": "don't set one",
+  "es": "no definir"
+ },
+ "没有改。": {
+  "en": "Not changed.",
+  "es": "Sin cambios."
+ },
+ "没有设密码：只能在这台电脑上管理。": {
+  "en": "No password set: it can only be managed on this computer.",
+  "es": "No se definió clave: solo se puede gestionar desde este equipo."
+ },
+ "再输一遍：": {
+  "en": "Enter it again:",
+  "es": "Escríbela otra vez:"
+ },
+ "两次输的不一样，再来一次。": {
+  "en": "The two entries differ, try again.",
+  "es": "Las dos entradas no coinciden, inténtalo otra vez."
+ },
+ "。再来一次。": {
+  "en": "Try again.",
+  "es": "Inténtalo otra vez."
+ },
+ "管理密码设好了。": {
+  "en": "Admin password set.",
+  "es": "Clave de administración definida."
+ },
+ "管理密码在终端里": {
+  "en": "Admin password in the terminal",
+  "es": "La clave de administración en la terminal"
+ },
+ "重新设了": {
+  "en": "was reset",
+  "es": "se restableció"
+ },
+ "设好了": {
+  "en": "was set",
+  "es": "se definió"
+ },
+ "现在就打开远程管理吗？[y/N]": {
+  "en": "Turn on remote admin now? [y/N]",
+  "es": "¿Activar ahora la administración remota? [y/N]"
+ },
+ "远程管理已打开：在别的电脑上打开 http://这台服务器的地址:": {
+  "en": "Remote admin is on: from another computer open http://<this server's address>:",
+  "es": "Administración remota activada: desde otro equipo abre http://<dirección de este servidor>:"
+ },
+ "/ ，用刚才的密码登录。记得在防火墙里放行这个端口。": {
+  "en": "/ and log in with the password you just set. Remember to allow this port in the firewall.",
+  "es": "/ e inicia sesión con la clave que acabas de definir. Recuerda permitir este puerto en el cortafuegos."
+ },
+ "远程管理先不开。要开的时候：启动时加 --remote-admin，或者在管理界面的「设置」里点一下。": {
+  "en": "Remote admin stays off for now. To turn it on: start with --remote-admin, or click it in the admin page's \"Settings\".",
+  "es": "La administración remota queda desactivada por ahora. Para activarla: inicia con --remote-admin o pulsa la opción en \"Ajustes\" del panel de administración."
+ },
+ "先不设密码了。以后启动时加 --adminpass 再设。": {
+  "en": "No password for now. Add --adminpass at startup to set one later.",
+  "es": "Sin clave por ahora. Añade --adminpass al iniciar para definirla más tarde."
+ },
+ "没能打开远程管理：": {
+  "en": "Could not turn on remote admin:",
+  "es": "No se pudo activar la administración remota:"
+ },
+ "（启动时加 --adminpass 设密码）": {
+  "en": "(start with --adminpass to set a password)",
+  "es": "(inicia con --adminpass para definir una clave)"
+ },
+ "远程管理：开": {
+  "en": "Remote admin: on",
+  "es": "Administración remota: activada"
+ },
+ "远程管理：关": {
+  "en": "Remote admin: off",
+  "es": "Administración remota: desactivada"
+ },
+ "没能自动打开浏览器，请手动打开": {
+  "en": "Could not open the browser automatically, please open manually",
+  "es": "No se pudo abrir el navegador automáticamente, ábrelo manualmente"
+ },
+ "管理界面的端口": {
+  "en": "Admin page port",
+  "es": "El puerto del panel de administración"
+ },
+ "已经被占用：服务器多半已经开着了。": {
+  "en": "is already in use: the server is probably already running.",
+  "es": "ya está en uso: probablemente el servidor ya está en marcha."
+ },
+ "管理界面起不来：": {
+  "en": "Admin page failed to start:",
+  "es": "El panel de administración no pudo iniciarse:"
+ },
+ "管理界面：": {
+  "en": "Admin page:",
+  "es": "Panel de administración:"
+ },
+ "服务器目录": {
+  "en": "Server folder",
+  "es": "Carpeta del servidor"
+ },
+ "远程管理开着（要密码）": {
+  "en": "Remote admin is on (password required)",
+  "es": "Administración remota activada (requiere clave)"
+ },
+ "管理界面：http://127.0.0.1:": {
+  "en": "Admin page: http://127.0.0.1:",
+  "es": "Panel de administración: http://127.0.0.1:"
+ },
+ "（在管理界面里改设置后再开）": {
+  "en": "(open after changing settings in the admin page)",
+  "es": "(se abre tras cambiar los ajustes en el panel de administración)"
+ },
+ "回廊": {
+  "en": "Cloister",
+  "es": "Cloister"
+ },
+ "沙漠旧城": {
+  "en": "Desert Town",
+  "es": "Desert Town"
+ },
+ "雪地竞技场": {
+  "en": "Snow Arena",
+  "es": "Snow Arena"
+ },
+ "欢迎来到猴岛行动服务器。": {
+  "en": "Welcome to the Houdao Server.",
+  "es": "Bienvenido al Servidor Houdao."
+ },
+ "· 地图": {
+  "en": "· map",
+  "es": "· mapa"
+ },
+ "· 最多": {
+  "en": "· max",
+  "es": "· máx."
+ },
+ "人 ·": {
+  "en": "players ·",
+  "es": "jugadores ·"
+ },
+ "注意：选了打洞但没有填牵线服务的地址，外面的玩家进不来（局域网不受影响）": {
+  "en": "Note: hole punching is selected but no matchmaking service address was entered, so outside players can't join (LAN is unaffected)",
+  "es": "Aviso: se eligió perforación NAT pero no se indicó la dirección del servicio de emparejamiento, así que los jugadores externos no pueden entrar (la red local no se ve afectada)"
+ },
+ "注意：选了互联网但没有填公网 IP，公网的玩家可能连不上（云服务器的公网 IP 通常不在网卡上，要写明）": {
+  "en": "Note: Internet is selected but no public IP was entered, so public players may fail to connect (a cloud server's public IP is usually not on the network card, so it must be specified)",
+  "es": "Aviso: se eligió Internet pero no se indicó la IP pública, así que los jugadores externos pueden no conectarse (la IP pública de un servidor en la nube normalmente no está en la tarjeta de red, hay que indicarla)"
+ },
+ "的文件不全，改用": {
+  "en": "files incomplete, using",
+  "es": "archivos incompletos, se usa"
+ },
+ "这个身份在别的窗口进了服务器": {
+  "en": "This identity joined the server from another window",
+  "es": "Esta identidad entró al servidor desde otra ventana"
+ },
+ "服务器正在重启": {
+  "en": "The server is restarting",
+  "es": "El servidor se está reiniciando"
+ },
+ "\" 改为 \"": {
+  "en": "\" changed to \"",
+  "es": "\" cambiado a \""
+ },
+ "模式换成了": {
+  "en": "Mode changed to",
+  "es": "Modo cambiado a"
+ },
+ "，重新开局": {
+  "en": "; restarting the match",
+  "es": "; se reinicia la partida"
+ },
+ "请求太频繁，过一会儿再试": {
+  "en": "Too many requests, try again in a while",
+  "es": "Demasiadas solicitudes, inténtalo de nuevo en un rato"
+ },
+ "服务器密码不对": {
+  "en": "Wrong server password",
+  "es": "Clave del servidor incorrecta"
+ },
+ "这个服务器需要密码": {
+  "en": "This server requires a password",
+  "es": "Este servidor requiere clave"
+ },
+ "服务器满了（": {
+  "en": "Server is full (",
+  "es": "Servidor lleno ("
+ },
+ "人）": {
+  "en": "players)",
+  "es": "jugadores)"
+ },
+ ">\" 进入了服务器，地址": {
+  "en": "> entered the server, address",
+  "es": "> entró al servidor, dirección"
+ },
+ ">\" 离开了服务器": {
+  "en": "> left the server",
+  "es": "> salió del servidor"
+ },
+ "服务器": {
+  "en": "Server",
+  "es": "Servidor"
+ },
+ ">\" 说 \"": {
+  "en": "> says \"",
+  "es": "> dice \""
+ },
+ ">\" 改名为 \"": {
+  "en": "> renamed to \"",
+  "es": "> cambió su nombre a \""
+ },
+ ">\" 自杀了": {
+  "en": "> committed suicide",
+  "es": "> se suicidó"
+ },
+ "这个服务器没有设 rcon_password，远程管理没有开": {
+  "en": "This server has no rcon_password set; remote admin is off",
+  "es": "Este servidor no tiene rcon_password; la administración remota está desactivada"
+ },
+ "rcon 密码错得太多了，过": {
+  "en": "Too many wrong rcon passwords, try again in",
+  "es": "Demasiadas claves rcon incorrectas, inténtalo de nuevo en"
+ },
+ "分钟再试": {
+  "en": "minutes",
+  "es": "minutos"
+ },
+ "rcon 密码不对：来自 \"": {
+  "en": "Wrong rcon password: from \"",
+  "es": "Clave rcon incorrecta: desde \""
+ },
+ ">\"，地址": {
+  "en": "> \", address",
+  "es": "> \", dirección"
+ },
+ "用法：rcon 指令　例如 rcon status": {
+  "en": "Usage: rcon <command>  e.g. rcon status",
+  "es": "Uso: rcon <comando>  p. ej. rcon status"
+ },
+ "rcon 来自 \"": {
+  "en": "rcon from \"",
+  "es": "rcon desde \""
+ },
+ "平局": {
+  "en": "Draw",
+  "es": "Empate"
+ },
+ "获胜": {
+  "en": "wins",
+  "es": "gana"
+ },
+ "时间到（": {
+  "en": "Time is up (",
+  "es": "Se acabó el tiempo ("
+ },
+ "分钟）。CT": {
+  "en": "minutes). CT",
+  "es": "minutos). CT"
+ },
+ "。马上重新开始": {
+  "en": "Restarting right away",
+  "es": ". Se reinicia enseguida"
+ },
+ "杀了": {
+  "en": "killed",
+  "es": "mató a"
+ },
+ "个队友": {
+  "en": "teammates",
+  "es": "compañeros"
+ },
+ "挂机太久": {
+  "en": "AFK too long",
+  "es": "Inactivo demasiado tiempo"
+ },
+ "被封禁了": {
+  "en": "was banned",
+  "es": "fue vetado"
+ },
+ "被踢出了服务器": {
+  "en": "was kicked from the server",
+  "es": "fue expulsado del servidor"
+ },
+ "exec: 只能执行服务器目录里的 .cfg 文件": {
+  "en": "exec: only .cfg files in the server folder can be executed",
+  "es": "exec: solo se pueden ejecutar archivos .cfg de la carpeta del servidor"
+ },
+ "机器人补位到每队": {
+  "en": "Bots fill up to this many per team",
+  "es": "Bots de relleno hasta esta cantidad por equipo"
+ },
+ "usage:  kick < name > | < #userid > [原因]": {
+  "en": "usage:  kick < name > | < #userid > [reason]",
+  "es": "uso:  kick < nombre > | < #userid > [motivo]"
+ },
+ "没有找到这个人：": {
+  "en": "Player not found:",
+  "es": "No se encontró al jugador:"
+ },
+ "你被服务器踢出了": {
+  "en": "You were kicked from the server",
+  "es": "Has sido expulsado del servidor"
+ },
+ "已被踢出": {
+  "en": "was kicked",
+  "es": "fue expulsado"
+ },
+ "usage:  banid <分钟，0 是永久> <身份 | #userid> [kick]": {
+  "en": "usage:  banid <minutes, 0 = permanent> <identity | #userid> [kick]",
+  "es": "uso:  banid <minutos, 0 = permanente> <identidad | #userid> [kick]"
+ },
+ "没有带身份，只能按 IP 封（addip）": {
+  "en": "has no identity attached, so can only be banned by IP (addip)",
+  "es": "no tiene identidad asociada, solo se puede vetar por IP (addip)"
+ },
+ "没有找到这个人，身份的写法也不对：": {
+  "en": "Player not found, and the identity format is also invalid:",
+  "es": "No se encontró al jugador y el formato de identidad tampoco es válido:"
+ },
+ "已封禁": {
+  "en": "banned",
+  "es": "vetado"
+ },
+ "，永久": {
+  "en": ", permanent",
+  "es": ", permanente"
+ },
+ "usage:  removeid <身份>": {
+  "en": "usage:  removeid <identity>",
+  "es": "uso:  removeid <identidad>"
+ },
+ "已解除": {
+  "en": "removed",
+  "es": "eliminado"
+ },
+ "名单里没有": {
+  "en": "not in the list",
+  "es": "no está en la lista"
+ },
+ "身份封禁名单：": {
+  "en": "Identity ban list:",
+  "es": "Lista de vetos por identidad:"
+ },
+ "条": {
+  "en": "entries",
+  "es": "entradas"
+ },
+ "分钟后解除": {
+  "en": "minutes until unbanned",
+  "es": "minutos hasta que se levante el veto"
+ },
+ "usage:  addip <分钟，0 是永久>": {
+  "en": "usage:  addip <minutes, 0 = permanent>",
+  "es": "uso:  addip <minutos, 0 = permanente>"
+ },
+ "IP 地址的写法不对：": {
+  "en": "Invalid IP address format:",
+  "es": "Formato de dirección IP no válido:"
+ },
+ "不能封本机地址": {
+  "en": "Can't ban the local address",
+  "es": "No se puede vetar la dirección local"
+ },
+ "（这台电脑上的人都会进不来）。要封这个人请按身份封（banid）": {
+  "en": "(everyone on this computer would be locked out). To ban this person, ban by identity (banid)",
+  "es": "(todos los usuarios de este equipo quedarían sin acceso). Para vetar a esta persona usa el veto por identidad (banid)"
+ },
+ "已封禁 IP": {
+  "en": "IP banned",
+  "es": "IP vetada"
+ },
+ "IP 封禁名单：": {
+  "en": "IP ban list:",
+  "es": "Lista de vetos por IP:"
+ },
+ "已写入 banned.cfg 和 listip.cfg（永久的封禁本来就是随改随存的）": {
+  "en": "Written to banned.cfg and listip.cfg (permanent bans are saved on every change anyway)",
+  "es": "Guardado en banned.cfg y listip.cfg (los vetos permanentes se guardan en cada cambio)"
+ },
+ "usage:  say <要说的话>": {
+  "en": "usage:  say <message>",
+  "es": "uso:  say <mensaje>"
+ },
+ "服务器：": {
+  "en": "Server:",
+  "es": "Servidor:"
+ },
+ "<地图名>   （现在能用的：": {
+  "en": "<map name>   (available now:",
+  "es": "<nombre del mapa>   (disponibles ahora:"
+ },
+ "还不能用。现在联机能用的：": {
+  "en": "isn't available yet. Maps available online now:",
+  "es": "todavía no está disponible. Mapas disponibles en línea ahora:"
+ },
+ "的文件不全，换不了": {
+  "en": "files incomplete, can't switch to it",
+  "es": "archivos incompletos, no se puede cambiar"
+ },
+ "换地图：": {
+  "en": "Map changed:",
+  "es": "Mapa cambiado:"
+ },
+ "（只能打团队死斗）": {
+  "en": "(Team Deathmatch only)",
+  "es": "(solo Duelo por equipos)"
+ },
+ "没有设时间限制（mp_timelimit 0）": {
+  "en": "No time limit set (mp_timelimit 0)",
+  "es": "No hay límite de tiempo (mp_timelimit 0)"
+ },
+ "分": {
+  "en": "min",
+  "es": "min"
+ },
+ "比赛重新开始": {
+  "en": "Match restarted",
+  "es": "Partida reiniciada"
+ },
+ "比赛重新开始，比分清零": {
+  "en": "Match restarted, scores reset",
+  "es": "Partida reiniciada, marcadores a cero"
+ },
+ "usage:  exec <文件名.cfg>": {
+  "en": "usage:  exec <file.cfg>",
+  "es": "uso:  exec <archivo.cfg>"
+ },
+ "项，带 * 的本游戏还不起作用": {
+  "en": "settings; those marked * have no effect in this game yet",
+  "es": "opciones; las marcadas con * todavía no tienen efecto en este juego"
+ },
+ "还没有数据": {
+  "en": "No data yet",
+  "es": "Aún no hay datos"
+ },
+ "参数：直接敲名字看当前值，后面跟一个值就是修改（cvarlist 列出全部）": {
+  "en": "Settings: type a name to see its value, add a value to change it (cvarlist lists all)",
+  "es": "Parámetros: escribe un nombre para ver su valor, añade un valor para cambiarlo (cvarlist los lista todos)"
+ },
+ "玩家：status、users、kick <名字 | #编号> [原因]、say <话>": {
+  "en": "Players: status, users, kick <name | #id> [reason], say <text>",
+  "es": "Jugadores: status, users, kick <nombre | #id> [motivo], say <texto>"
+ },
+ "封禁：banid <分钟> <身份 | #编号> [kick]、removeid、listid、addip <分钟>": {
+  "en": "Bans: banid <minutes> <identity | #id> [kick], removeid, listid, addip <minutes>",
+  "es": "Bloqueos: banid <minutos> <identidad | #id> [kick], removeid, listid, addip <minutos>"
+ },
+ "对局：changelevel <地图>、maps、sv_restartround、sv_gamemode deathmatch|demolition、bot_quota <人数>": {
+  "en": "Match: changelevel <map>, maps, sv_restartround, sv_gamemode deathmatch|demolition, bot_quota <count>",
+  "es": "Partida: changelevel <mapa>, maps, sv_restartround, sv_gamemode deathmatch|demolition, bot_quota <cantidad>"
+ },
+ "其它：exec <文件.cfg>、stats、version、echo、quit": {
+  "en": "Other: exec <file.cfg>, stats, version, echo, quit",
+  "es": "Otros: exec <archivo.cfg>, stats, version, echo, quit"
+ },
+ "服务器正在关闭": {
+  "en": "The server is shutting down",
+  "es": "El servidor se está cerrando"
+ },
+ "服务器关闭了": {
+  "en": "The server has shut down",
+  "es": "El servidor se ha cerrado"
+ },
+ "已保存": {
+  "en": "Saved",
+  "es": "Guardado"
+ },
+ "这个身份在别的窗口进了房间": {
+  "en": "This identity joined the room from another window",
+  "es": "Esta identidad entró a la sala desde otra ventana"
+ },
+ "房间满了": {
+  "en": "The room is full",
+  "es": "La sala está llena"
+ },
+ "Enabled|已启用": {
+  "en": "Enabled|Enabled",
+  "es": "Enabled|Habilitada"
+ },
+ "Action|操作": {
+  "en": "Action|Action",
+  "es": "Action|Acción"
+ },
+ "Protocol|协议": {
+  "en": "Protocol|Protocol",
+  "es": "Protocol|Protocolo"
+ },
+ "局域网：同一个路由器下的电脑、手机用": {
+  "en": "LAN: computers and phones on the same router can join with",
+  "es": "Red local: los equipos y móviles del mismo router pueden entrar con"
+ },
+ "或": {
+  "en": "or",
+  "es": "o"
+ },
+ "进。进不来的话让对方打开": {
+  "en": "If they can't get in, ask them to open",
+  "es": "Si no pueden entrar, pídeles que abran"
+ },
+ "netcheck 看卡在哪一步。": {
+  "en": "netcheck to see which step it gets stuck at.",
+  "es": "netcheck para ver en qué paso se atasca."
+ },
+ "局域网：这台电脑没有连着任何网络（网卡上没有地址），别人进不来。": {
+  "en": "LAN: this computer isn't connected to any network (no address on the network card), so nobody can join.",
+  "es": "Red local: este equipo no está conectado a ninguna red (la tarjeta de red no tiene dirección), nadie puede entrar."
+ },
+ "Windows 防火墙：已经放行这个程序（网页和对局数据都放行了）。": {
+  "en": "Windows Firewall: this program is already allowed (both web and match data).",
+  "es": "Cortafuegos de Windows: este programa ya está permitido (web y datos de partida)."
+ },
+ "Windows 防火墙：没找到放行这个程序的规则（": {
+  "en": "Windows Firewall: no rule allowing this program was found (",
+  "es": "Cortafuegos de Windows: no se encontró ninguna regla que permita este programa ("
+ },
+ "网页和对局数据都没有": {
+  "en": "neither web nor match data",
+  "es": "ni la web ni los datos de partida"
+ },
+ "对局数据 UDP 没有": {
+  "en": "match data UDP missing",
+  "es": "falta UDP de datos de partida"
+ },
+ "网页 TCP 没有": {
+  "en": "web TCP missing",
+  "es": "falta TCP de la web"
+ },
+ "）。别的电脑可能连不进来：第一次启动时 Windows 会弹窗问「是否允许访问」，专用网络和公用网络两项都要勾上；没弹过就到「Windows 安全中心 → 防火墙 → 允许应用通过防火墙」里把 Node.js 勾上。": {
+  "en": "). Other computers may be unable to connect: on first start Windows shows a prompt asking \"Allow access?\"; tick both private and public networks. If it never appeared, go to \"Windows Security > Firewall > Allow an app through firewall\" and tick Node.js.",
+  "es": "). Otros equipos pueden no poder conectarse: la primera vez Windows muestra un aviso preguntando \"¿Permitir acceso?\"; marca redes privadas y públicas. Si no apareció, ve a \"Seguridad de Windows > Firewall > Permitir una aplicación a través del Firewall\" y marca Node.js."
+ },
+ "对局数据端口段只有": {
+  "en": "The match-data port range has only",
+  "es": "El rango de puertos de datos de partida tiene solo"
+ },
+ "个端口，每个玩家要占": {
+  "en": "ports, and each player needs",
+  "es": "puertos, y cada jugador necesita"
+ },
+ "少。把端口段加宽到至少": {
+  "en": "fewer than needed. Widen the port range to at least",
+  "es": "menos de lo necesario. Amplía el rango de puertos a al menos"
+ },
+ "个。": {
+  "en": ".",
+  "es": "."
+ },
+ "对局数据端口段：": {
+  "en": "Match-data port range:",
+  "es": "Rango de puertos de datos de partida:"
+ },
+ "个，够": {
+  "en": "ports, enough for",
+  "es": "puertos, suficientes para"
+ },
+ "人同时在线。": {
+  "en": "players online at once.",
+  "es": "jugadores conectados a la vez."
+ },
+ "和 UDP": {
+  "en": "and UDP",
+  "es": "y UDP"
+ },
+ "公网：查不到这台电脑的公网地址（上不了网，或者查询的网站连不上）。": {
+  "en": "Public: can't find this computer's public address (no internet, or the lookup site is unreachable).",
+  "es": "Pública: no se pudo averiguar la dirección pública de este equipo (sin Internet o el sitio de consulta no responde)."
+ },
+ "公网：公网地址": {
+  "en": "Public: public address",
+  "es": "Pública: la dirección pública"
+ },
+ "就在这台电脑的网卡上，可以当公网服务器。「谁能进」选互联网，公网 IP 可以不填；防火墙（云主机还有安全组）要放行": {
+  "en": "is on this computer's network card, so it can act as a public server. Select Internet in \"Who can join\"; the public IP can stay empty; allow it in the firewall (and the security group on cloud hosts)",
+  "es": "está en la tarjeta de red de este equipo, así que puede funcionar como servidor público. Elige Internet en \"Quién puede entrar\"; la IP pública puede quedar vacía; permítelo en el cortafuegos (y en el grupo de seguridad en servidores en la nube)"
+ },
+ "公网：这台电脑在路由器后面，路由器上的公网地址是": {
+  "en": "Public: this computer is behind a router whose public address is",
+  "es": "Pública: este equipo está detrás de un router cuya dirección pública es"
+ },
+ "。要当公网服务器：到路由器里把": {
+  "en": "To act as a public server: in the router, forward",
+  "es": ". Para funcionar como servidor público: en el router, redirige"
+ },
+ "转发到": {
+  "en": "to",
+  "es": "a"
+ },
+ "，「谁能进」选互联网，公网 IP 填": {
+  "en": ", select Internet in \"Who can join\" and enter the public IP",
+  "es": ", elige Internet en \"Quién puede entrar\" e indica la IP pública"
+ },
+ "。家用宽带的公网地址会变，变了要重填。": {
+  "en": "Home broadband public addresses change; re-enter it when it does.",
+  "es": ". Las direcciones públicas de la banda ancha doméstica cambian; vuelve a indicarla si cambia."
+ },
+ "无回应": {
+  "en": "no response",
+  "es": "sin respuesta"
+ },
+ "公网：这条宽带出门以后还隔着一层内网（出门的前几跳：": {
+  "en": "Public: this connection has another NAT layer beyond your router (first hops out:",
+  "es": "Pública: esta conexión tiene otra capa de NAT más allá de tu router (primeros saltos:"
+ },
+ "），外面看到的地址": {
+  "en": "), and the address seen from outside",
+  "es": ") y la dirección vista desde fuera"
+ },
+ "是很多家共用的，**外面的人直接连不进来**（选「互联网」、填这个地址都没用）。办法：「谁能进」选「互联网（打洞）」，外面的玩家经牵线服务进来；或者把服务器程序放到一台云主机上。局域网不受影响。": {
+  "en": "is shared by many households (CGNAT), so **outside players can't connect directly** (selecting \"Internet\" and entering this address won't help). Fix: select \"Internet (hole punching)\" in \"Who can join\" so outside players join through the matchmaking service; or run the server program on a cloud host. LAN is unaffected.",
+  "es": "la comparten muchos hogares (CGNAT), así que **los jugadores externos no pueden conectarse directamente** (elegir \"Internet\" e indicar esta dirección no sirve). Solución: elige \"Internet (perforación NAT)\" en \"Quién puede entrar\" para que los jugadores externos entren mediante el servicio de emparejamiento; o ejecuta el programa del servidor en un servidor en la nube. La red local no se ve afectada."
+ },
+ "公网：公网地址是": {
+  "en": "Public: the public address is",
+  "es": "Pública: la dirección pública es"
+ },
+ "，不在这台电脑的网卡上（云主机通常这样）。要当公网服务器：「谁能进」选互联网，公网 IP 填": {
+  "en": "and it is not on this computer's network card (typical for cloud hosts). To act as a public server: select Internet in \"Who can join\" and enter the public IP",
+  "es": ", y no está en la tarjeta de red de este equipo (lo habitual en servidores en la nube). Para funcionar como servidor público: elige Internet en \"Quién puede entrar\" e indica la IP pública"
+ },
+ "，并在安全组 / 防火墙放行": {
+  "en": "and allow it in the security group / firewall",
+  "es": ", y permite en el grupo de seguridad / cortafuegos"
+ },
+ "现在用的是「互联网（打洞）」：外面的玩家打开牵线服务的网址进来（概览页的「玩家入口」里标着互联网的那个），不需要公网 IP，也不用设路由器。对方进不来时让他打开那个网址把 /?s= 换成 /netcheck.html?s= 看卡在哪一步。": {
+  "en": "\"Internet (hole punching)\" is in use: outside players open the matchmaking service's URL (the one marked Internet in the Overview page's \"Player entry\"); no public IP or router setup is needed. If they can't get in, ask them to open that URL with /?s= replaced by /netcheck.html?s= to see which step fails.",
+  "es": "Se está usando \"Internet (perforación NAT)\": los jugadores externos abren la URL del servicio de emparejamiento (la marcada como Internet en \"Entrada de jugadores\" de la página de resumen); no hace falta IP pública ni configurar el router. Si no pueden entrar, pídeles que abran esa URL cambiando /?s= por /netcheck.html?s= para ver en qué paso falla."
+ },
+ "空": {
+  "en": "n/a",
+  "es": "n/d"
+ },
+ "现在选的是互联网，但公网 IP 填的是「": {
+  "en": "Internet is selected, but the public IP entered is \"",
+  "es": "Se eligió Internet, pero la IP pública indicada es \""
+ },
+ "」，查到的是": {
+  "en": "\", while the detected one is",
+  "es": "\", y la detectada es"
+ },
+ "。不改的话公网的玩家网页打得开、但进不了服。": {
+  "en": "If this isn't fixed, public players can load the web page but can't join the server.",
+  "es": "Si no se corrige, los jugadores externos pueden abrir la página web pero no pueden entrar al servidor."
+ },
+ "对方的网络每连一个地方换一个端口（对称型：几台探测服务器看到它的端口不一样），直连打不通。多半是对方开着 VPN、代理或加速器，让他关掉再试；没开的话让他换一个网络": {
+  "en": "The other side's network uses a different port per destination (symmetric NAT: the probe servers saw different ports for it), so a direct connection is impossible. Most likely they have a VPN, proxy or game booster on; ask them to turn it off and retry, or to switch networks if none is on",
+  "es": "La red del otro jugador usa un puerto distinto por destino (NAT simétrico: los servidores de sondeo vieron puertos distintos), así que la conexión directa es imposible. Lo más probable es que tenga una VPN, un proxy o un acelerador activos; pídele que los apague y reintente, o que cambie de red si no tiene ninguno"
+ },
+ "对方没报出任何外面看得到的地址，它的网络可能拦了 UDP": {
+  "en": "The other side reported no externally visible address; their network may block UDP",
+  "es": "El otro jugador no informó de ninguna dirección visible desde fuera; su red puede estar bloqueando UDP"
+ },
+ "两边都有 IPv6 还是没通，可能是某一头的防火墙连回来的包也拦": {
+  "en": "Both sides have IPv6 but it still failed; a firewall on one end may be blocking the return packets",
+  "es": "Ambos tienen IPv6 y aun así no funcionó; el cortafuegos de uno de los extremos puede estar bloqueando los paquetes de vuelta"
+ },
+ "对方的自检量出来它的网络是可以打洞的（对外端口固定），这次没通原因不明：可能是某一头的防火墙拦了 UDP，让他多试几次": {
+  "en": "The other side's self-check measured their network as one where hole punching should work (fixed outside port); why it failed this time is unknown: a firewall on either side may be blocking UDP. Ask them to try a few more times",
+  "es": "La autocomprobación del otro jugador midió su red como una en la que la perforación NAT debería funcionar (puerto exterior fijo); no se sabe por qué falló esta vez: puede que un cortafuegos de alguno de los dos lados bloquee UDP. Pídele que lo intente unas cuantas veces más"
+ },
+ "这台电脑现在没有公网 IPv6": {
+  "en": "This computer has no public IPv6 now",
+  "es": "Este equipo no tiene IPv6 pública ahora"
+ },
+ "对方没有 IPv6": {
+  "en": "The other side has no IPv6",
+  "es": "El otro jugador no tiene IPv6"
+ },
+ "，只能走 IPv4。对方只报了一个对外端口，看不出它的网络是不是对称型；让他打开自检页，上面会量出来": {
+  "en": ", so only IPv4 is possible. They reported a single outside port, so it can't be told whether their network is symmetric; ask them to open the self-check page, which measures it",
+  "es": ", así que solo es posible IPv4. Solo informó de un puerto exterior, así que no se puede saber si su red es simétrica; pídele que abra la página de autocomprobación, que lo mide"
+ },
+ "牵线服务接上了但没有回应": {
+  "en": "Connected to the matchmaking service but got no response",
+  "es": "Conectado al servicio de emparejamiento pero sin respuesta"
+ },
+ "连不上牵线服务": {
+  "en": "Can't connect to the matchmaking service",
+  "es": "No se puede conectar con el servicio de emparejamiento"
+ },
+ "（没有网，或者它还没上线）": {
+  "en": "(no internet, or it isn't online yet)",
+  "es": "(sin Internet o todavía no está en línea)"
+ },
+ "被拒绝了": {
+  "en": "was rejected",
+  "es": "fue rechazado"
+ },
+ "服务器处理进服请求时出错了": {
+  "en": "The server failed while handling a join request",
+  "es": "El servidor falló al procesar una solicitud de entrada"
+ },
+ "牵线服务不接受这台服务器：": {
+  "en": "The matchmaking service doesn't accept this server:",
+  "es": "El servicio de emparejamiento no acepta este servidor:"
+ },
+ "同一个服务器代码在别处又连了一次，这里被顶掉了": {
+  "en": "The same server code connected again elsewhere, so this one was replaced",
+  "es": "El mismo código de servidor se conectó de nuevo en otro lugar, así que este fue desplazado"
+ },
+ "和牵线服务的连接断了": {
+  "en": "Connection to the matchmaking service was lost",
+  "es": "Se perdió la conexión con el servicio de emparejamiento"
+ },
+ "（地址不对、没有网，或者它还没上线）": {
+  "en": "(wrong address, no internet, or it isn't online yet)",
+  "es": "(dirección incorrecta, sin Internet o todavía no está en línea)"
+ },
+ "重新连上牵线服务了": {
+  "en": "Reconnected to the matchmaking service",
+  "es": "Reconectado al servicio de emparejamiento"
+ },
+ "已经连上牵线服务": {
+  "en": "Connected to the matchmaking service",
+  "es": "Conectado al servicio de emparejamiento"
+ },
+ "，玩家入口：": {
+  "en": "; player entry:",
+  "es": "; entrada de jugadores:"
+ },
+ "。过": {
+  "en": "; retrying in",
+  "es": "; reintentando en"
+ },
+ "秒再连": {
+  "en": "s",
+  "es": "s"
+ },
+ "还没连上牵线服务（": {
+  "en": "Not yet connected to the matchmaking service (",
+  "es": "Aún sin conexión con el servicio de emparejamiento ("
+ },
+ "），已经试了": {
+  "en": "); tried",
+  "es": "); ya se intentó"
+ },
+ "次，继续试": {
+  "en": "times, still trying",
+  "es": "veces, se sigue intentando"
+ },
+ "改名为": {
+  "en": "renamed to",
+  "es": "cambió su nombre a"
+ },
+ "你已经在这一队了": {
+  "en": "You are already on this team",
+  "es": "Ya estás en este equipo"
+ },
+ "那一队坐满了，换不过去": {
+  "en": "That team is full, can't switch",
+  "es": "Ese equipo está lleno, no puedes cambiarte"
+ },
+ "对面还没有人，等人进来就开局": {
+  "en": "No one on the other side yet; the match starts when someone joins",
+  "es": "Aún no hay nadie en el otro equipo; la partida empieza cuando entre alguien"
+ },
+ "旧城巷战 · 双侧绕行 · 持续对战": {
+  "en": "Old-town street fighting · flanking on both sides · continuous combat",
+  "es": "Combate urbano en el casco antiguo · flanqueo por ambos lados · combate continuo"
+ },
+ "三路交锋 · 十字通路 · 持续对战": {
+  "en": "Three-lane clash · crossroads · continuous combat",
+  "es": "Enfrentamiento en tres vías · cruce de caminos · combate continuo"
+ },
+ "FY_CLOISTER · 原创": {
+  "en": "FY_CLOISTER · original",
+  "es": "FY_CLOISTER · original"
+ },
+ "两队完全对称 · 回廊围着下沉中庭 · 三路近战": {
+  "en": "Perfectly symmetric teams · cloister around a sunken courtyard · three-lane close combat",
+  "es": "Equipos perfectamente simétricos · claustro alrededor de un patio hundido · combate cercano en tres vías"
+ },
+ "这些是原版里有、本游戏还没有对应功能的项。可以先设好（会存进 server.cfg），功能做出来以后才生效。": {
+  "en": "These exist in the original but this game has no matching feature yet. You can set them now (saved to server.cfg); they take effect once the feature is built.",
+  "es": "Estas opciones existen en el original, pero este juego aún no tiene la función correspondiente. Puedes configurarlas ya (se guardan en server.cfg) y surtirán efecto cuando exista la función."
+ },
+ "指令和经典射击游戏的服务器一样：status、kick、banid、addip、changelevel、say……敲 help 看全部": {
+  "en": "Commands work like on a classic shooter server: status, kick, banid, addip, changelevel, say... type help to see them all",
+  "es": "Los comandos funcionan como en un servidor de shooter clásico: status, kick, banid, addip, changelevel, say... escribe help para verlos todos"
+ },
+ "// 服务器配置。参数名照经典射击游戏的习惯；在管理界面里改的会自动写回这个文件。": {
+  "en": "// Server configuration. Setting names follow classic shooter conventions; changes made in the admin page are written back to this file automatically.",
+  "es": "// Configuración del servidor. Los nombres siguen las convenciones de los shooters clásicos; los cambios hechos en el panel de administración se guardan aquí automáticamente."
+ },
+ "没接住的错": {
+  "en": "Uncaught error",
+  "es": "Error no capturado"
+ },
+ "没接住的异步错": {
+  "en": "Uncaught async error",
+  "es": "Error asíncrono no capturado"
+ },
+ "处理": {
+  "en": "Handling",
+  "es": "Procesando"
+ },
+ "请求": {
+  "en": "request",
+  "es": "solicitud"
+ },
+ "处理进服请求": {
+  "en": "Handling a join request",
+  "es": "Procesando una solicitud de entrada"
+ },
+ "服务器出了点问题，再试一次": {
+  "en": "The server ran into a problem, try again",
+  "es": "El servidor tuvo un problema, inténtalo de nuevo"
+ },
+ "这个地址同时开着的下载连接太多了，过一会儿再试": {
+  "en": "Too many downloads open from this address, try again in a moment",
+  "es": "Demasiadas descargas abiertas desde esta dirección, inténtalo dentro de un momento"
+ },
+ "这个地址同时在连的太多了，过一会儿再试": {
+  "en": "Too many connections from this address, try again in a moment",
+  "es": "Demasiadas conexiones desde esta dirección, inténtalo dentro de un momento"
+ },
+ "本机免密码已关闭（--no-local-admin）：在这台电脑上打开管理界面也要输管理密码。": {
+  "en": "Passwordless local access is off (--no-local-admin): the admin page asks for the admin password on this computer too.",
+  "es": "El acceso local sin contraseña está desactivado (--no-local-admin): el panel de administración pide la contraseña también en este equipo."
+ },
+ "注意：关了本机免密码（--no-local-admin），但还没有设管理密码，管理界面现在谁都进不去。启动时加 --adminpass 设一个。": {
+  "en": "Warning: passwordless local access is off (--no-local-admin) but no admin password is set, so nobody can open the admin page. Start with --adminpass to set one.",
+  "es": "Aviso: el acceso local sin contraseña está desactivado (--no-local-admin) pero no hay contraseña de administración, así que nadie puede abrir el panel. Inicia con --adminpass para definir una."
+ },
+ "同一个地址": {
+  "en": "Address",
+  "es": "La dirección"
+ },
+ "已经进了": {
+  "en": "already has",
+  "es": "ya tiene"
+ },
+ "个人，新来的没让进": {
+  "en": "players in; new connection refused",
+  "es": "jugadores dentro; nueva conexión rechazada"
+ },
+ "同一个地址最多同时进": {
+  "en": "Max players from one address at once:",
+  "es": "Máximo de jugadores a la vez desde una dirección:"
+ },
+ "个人": {
+  "en": "",
+  "es": ""
+ },
+ "处理玩家 <": {
+  "en": "Handling player <",
+  "es": "Procesando al jugador <"
+ },
+ "> 发来的消息（": {
+  "en": "> message (",
+  "es": "> mensaje ("
+ },
+ ">\" 发消息太快（地址": {
+  "en": ">\" sent messages too fast (address",
+  "es": ">\" envió mensajes demasiado rápido (dirección"
+ },
+ "），已踢出": {
+  "en": "), kicked",
+  "es": "), expulsado"
+ },
+ "发消息太快，被服务器踢出了": {
+  "en": "Sent messages too fast, kicked by the server",
+  "es": "Enviaste mensajes demasiado rápido, el servidor te expulsó"
+ },
+ "说话太快了，慢一点": {
+  "en": "You are chatting too fast, slow down",
+  "es": "Escribes demasiado rápido, ve más despacio"
+ },
+ "游戏逻辑走一步": {
+  "en": "Game logic step",
+  "es": "Paso de la lógica del juego"
+ },
+ "对局出错了，重新开一局": {
+  "en": "The match hit an error, starting a new one",
+  "es": "La partida tuvo un error, se inicia una nueva"
+ },
+ "（上一分钟里另有": {
+  "en": "(in the last minute, also",
+  "es": "(en el último minuto, además"
+ },
+ "个程序错误没有逐条记）": {
+  "en": "program errors not logged one by one)",
+  "es": "errores del programa no registrados uno a uno)"
+ },
+ "程序出了一个错（已经接住，服务器继续运行）：": {
+  "en": "Program error (caught, server keeps running):",
+  "es": "Error del programa (capturado, el servidor sigue funcionando):"
+ },
+ "（日志太多，中间有": {
+  "en": "(too many log lines; skipped",
+  "es": "(demasiadas líneas de registro; omitidas"
+ },
+ "行没有记）": {
+  "en": "lines)",
+  "es": "líneas)"
+ }
+}

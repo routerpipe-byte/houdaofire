@@ -1,0 +1,62 @@
+{
+  "_说明": {
+    "这是什么": "刀（游戏里的代号 knife）的规格，分两步用：先交给 fit_weapon.py 摆正、缩放、减面、调材质，出一个「枪坐标」的中间文件；再交给 knife_finish.py 转成游戏里刀的坐标、建刀的节点、把刀身调成钢（knifeFinish 那一项，fit_weapon.py 不读它）。数都是对着真模型（work/gen3d/knife/knife.model.glb）摆正以后量的（2026-12-01）；模型比设定图高 10%（护手更高、握柄更粗），设定图上量的数不能直接用。各项的通用解释见同目录 README.md。",
+    "游戏里用的是哪一版": "2026-12-01 接入时定的：public/assets/runtime/own/knife.glb 是刀身压薄的那一版，第二步要带 --thin（python tools/weapons/knife_finish.py <中间文件.glb> tools/weapons/specs/knife.json public/assets/runtime/own/knife.glb --thin）。不带 --thin 出来的刀身厚 16 毫米，挥砍到侧对镜头时像一根铁条；那一版留在 work/weapons/knife/knife-thick-12k.glb。",
+    "怎么跑": "blender -b --python-exit-code 1 -P tools/weapons/fit_weapon.py -- work/gen3d/knife/knife.model.glb tools/weapons/specs/knife.json <中间文件.glb>（中间文件别放在 public/ 下面），然后 python tools/weapons/knife_finish.py <中间文件.glb> tools/weapons/specs/knife.json public/assets/runtime/own/knife.glb。只跑第一步出来的是一把刀尖朝前的「枪」，游戏里的刀不认。",
+    "两种坐标": "fit_weapon.py 这一步把刀当枪摆：刀尖是枪口（朝前），刀背朝上，刀刃朝下，厚度是左右。knife_finish.py 再转成刀的坐标（和现有的 classic-knife.glb 一样）：刀尖朝 +Y，刀面在 XY 平面里，刀刃朝 -X，刀背朝 +X，厚度沿 Z，握柄中心在原点。枪的 [右, 上, 后] 就是刀的 [-z, x, -y]。下面 knifeFinish 里的数都是刀的坐标。",
+    "侧面分数": "把摆正后的模型正侧面（刀尖朝右、刀背朝上）的外框当成 1×1：x 从柄尾 0 到刀尖 1，y 从护手下端 0 到护手上端 1。全长 0.32 米时全高 0.069 米，x 的 0.01 是 3.2 毫米，y 的 0.01 是 0.69 毫米。沿刀长方向：柄尾金属帽 0~0.056，握柄 0.056~0.391，护手 0.391~0.420，刀身 0.420~1。",
+    "lengthMeters": "全长 0.32 米，和游戏里现有的 classic-knife.glb 一样长。按这个长度，刀身根部（护手前表面）和旧刀的对在同一处时，握柄顶端（护手后表面，0.048）和旧刀的握柄顶端（0.045）差 3 毫米，握柄中段正好在原点（手握的地方）。对不上的：这把刀的握柄长（柄尾比旧刀低 1.9 厘米，-0.077 对 -0.058），刀身短（刀尖比旧刀低 1.9 厘米，0.243 对 0.262）；握柄是圆的、粗（中段 42×36 毫米，旧刀是一片 24×9 毫米的扁柄），刀身厚 16 毫米（旧刀 5 毫米）。粗细靠等比缩放对不上：要把握柄缩到旧刀那么细，整把刀只剩 0.2 米。",
+    "trigger": "刀没有扳机，这个点用来定前后位置：x 是刀身根部（护手前表面），y 不起作用（下面写了 boreAt）。",
+    "triggerAt": "上面那个点放在「后 = -0.0578」，也就是刀的坐标里 y = 0.0578，和旧刀的刀身根部（blade-base 节点）同一处。中间那个「上」因为写了 boreAt 不起作用。",
+    "boreAt": "「枪膛轴线」在这里是刀身的中线（见 barrel）。握柄的中线比刀身的中线高 1.5 毫米（往刀背一侧），所以把刀身中线放在 -0.0015，握柄中线才落在 0（手握的是握柄）。",
+    "barrel": "圈的是刀身中间平直的一段（锯齿前面、刀背开始下斜之前），上下敞开到外框：这一段刀背和刀刃是两条平行的直线，脚本取每一片上下、左右的中点连成线，就是刀身的中线。用它把刀身对到正前方、放到左右正中（刀身不歪、不拧）。量出来只转了 0.24 度。",
+    "muzzle": "刀尖。fit_weapon.py 会把 muzzle 节点放到刀身中线上（它当这是枪口），所以汇总里会提醒「枪口的高度和轴线差 16 毫米」，不用管：knife_finish.py 会按真的刀尖（最前面的那个顶点）重建 muzzle 节点。",
+    "eject": "刀用不上，fit_weapon.py 要求必须写，随手放在护手正中。knife_finish.py 会把 eject 节点放回原点（和旧刀一样）。",
+    "parts": "没有。刀没有活动件，knife_finish.py 也要求中间文件里只有一个网格。fit_weapon.py 的汇总会提醒「没有 magazine / bolt」，不用管。",
+    "maxTriangles": "三角面预算。刀的常规预算是 6000 以内，这里放到了手枪那一档（12000；脚本按预算的 95% 减面，写 12600 出来是 11970 面），原因：这个模型的贴图岛很碎（接缝上的点有 1750 个），减到 6000 或 9000 时，三个接缝点之间新连出来的面，贴图坐标会压成一条线，画面上是一块颜色不对的三角——刀身左侧（第一人称看到的正是这一面）血槽下面有一条 2.5 厘米长的白三角，血槽上下的平面明暗发花，柄尾的圆孔成了六边形。12000 面时这些都没有了。原始模型 19204 面。要回到 6000 就把这里改成 6300（出来 5984 面），那版在 work/weapons/knife/knife-6k.glb。",
+    "seamGuard": "减面时不动贴图接缝上的点。试过不守（写 0）：刀身上的贴图被扯成一块一块的，不能用。",
+    "smoothAngle": "只在不照搬原模型法线时起作用，和别的枪一样写 60。",
+    "material": "原始材质：护手和柄尾是金属（金属度 0.8、粗糙度 0.24、颜色很亮），像镀铬的铸铁；握柄和刀身都被标成了非金属（粗糙度 0.4）。这里做通用的那部分：法线图的起伏打六折（去掉疙瘩）；金属（护手、柄尾）粗糙度加 0.2、颜色压到 0.75 倍（磨旧的钢，不反白）；其它（握柄橡胶，刀身也先算在这一类里）粗糙度加 0.25（哑光橡胶）。刀身另外在 knifeFinish.regions 里调。是在和游戏一样的灯光下（第一人称那套和场景那套）和现有的 classic-knife.glb 并排看着调的。",
+    "textureSize": "贴图边长上限：这一步三张都出 1024（knife_finish.py 要求三张一样大，它最后再把金属粗糙图缩到 512）。",
+    "colorQuality": "这里写 100（无损）：这一步出的只是中间文件，颜色图由 knife_finish.py 统一压一次有损（knifeFinish.colorQuality），免得压两遍。",
+    "knifeFinish": "给 knife_finish.py 用，坐标是刀的坐标（米）：y 沿刀长方向，刀尖为正，原点在握柄中段。",
+    "knifeFinish.revision": "写进文件里的版本记号，重新出过文件就改。",
+    "knifeFinish.stations": "沿刀长方向的三个分界：pommelCap 柄尾金属帽的前沿，guardBack 护手后表面（握柄顶端），bladeBase 护手前表面（刀身根部）。用来建 guard、blade-base 节点，以及量各段的尺寸写进文件（给以后调握持的人看，游戏不读）。",
+    "knifeFinish.regions": "按位置分段调材质：range 是这一段在刀长方向上的范围（哪头写 null 哪头敞开），只改这一段的面在贴图上占的像素。roughness、metalness 的写法和 material 里一样（先乘 scale 再加 bias，夹在 min~max 之间）；colorGain 是颜色的明暗倍数；colorMax 压高光（超过这个数的部分只留四分之一）。现在只有一段 blade：从护手前面 1 毫米起到刀尖，金属度提到 0.8 以上（钢），粗糙度减 0.1 回到 0.5 上下（石洗的钢面，比橡胶亮），颜色基本不动，把刃口上画死的白边压一压。不调的话刀身是一块灰色的塑料。",
+    "knifeFinish.ormSize": "成品里金属粗糙图的边长 512（颜色图、法线图是 1024）。三张都用 1024 的话文件 1.54 MB，超过手枪那一档的 1.5 MB；缩了以后 1.2 MB，画面上看不出差别。",
+    "knifeFinish.thinBlade": "备用，成品没用（只有给 knife_finish.py 加 --thin 才生效）：把刀身单独压薄到原来的 factor 倍（0.4 是 16 毫米压到 6.6 毫米），from 是从哪儿开始（护手前面一点），ramp 是过渡多长。这是不等比的改动，只用来出一个对比版（work/weapons/knife/knife-thin.glb）。",
+    "knifeFinish.colorQuality": "成品颜色图的 webp 质量。法线图、金属粗糙图固定无损。"
+  },
+  "id": "knife",
+  "profile": "../../art/out/v2/knife.png",
+  "lengthMeters": 0.32,
+  "trigger": {"x": 0.4203, "y": 0.5},
+  "triggerAt": [0, 0, -0.0578],
+  "boreAt": -0.0015,
+  "barrel": [[0.61, 0, 0.76, 1]],
+  "muzzle": {"x": 1.0, "y": 0.735},
+  "eject": {"x": 0.4055, "y": 0.5, "side": 0.0},
+  "maxTriangles": 12600,
+  "seamGuard": 1,
+  "smoothAngle": 60,
+  "material": {
+    "normalStrength": 0.6,
+    "metal": {"roughness": {"bias": 0.2, "min": 0.42, "max": 0.9}, "colorGain": 0.75},
+    "other": {"roughness": {"bias": 0.25, "min": 0.55, "max": 0.92}}
+  },
+  "textureSize": {"baseColor": 1024, "normal": 1024, "orm": 1024},
+  "colorQuality": 100,
+  "knifeFinish": {
+    "revision": "own-knife-20261201",
+    "stations": {"pommelCap": -0.0587, "guardBack": 0.0483, "bladeBase": 0.0578},
+    "regions": [
+      {"name": "blade", "range": [0.059, null], "metalness": {"scale": 0.2, "bias": 0.8}, "roughness": {"bias": -0.1, "min": 0.4, "max": 0.8}, "colorGain": 1.05, "colorMax": 0.7}
+    ],
+    "ormSize": 512,
+    "thinBlade": {"from": 0.059, "ramp": 0.004, "factor": 0.4},
+    "colorQuality": 90
+  },
+  "tone": {
+    "slim": [{"node": "body", "axis": 0, "along": 1, "from": -0.056, "to": -0.047, "until": 0.038, "end": 0.047, "factor": 0.8, "center": 0}, {"node": "body", "axis": 2, "along": 1, "from": -0.056, "to": -0.047, "until": 0.038, "end": 0.047, "factor": 0.8, "center": 0}]
+  }
+}

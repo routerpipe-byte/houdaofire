@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!--i18n--><script>(function(){try{var q=/[?&]lang=([A-Za-z-]+)/.exec(location.search),s=null,l='en',i,x;try{s=localStorage.getItem('houdao-lang')}catch(e){}var c=q?[q[1]]:s?[s]:(navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||'en']);for(i=0;i<c.length;i++){x=String(c[i]).toLowerCase().slice(0,2);if(x==='zh'||x==='en'||x==='es'){l=x;break}}if(q){try{localStorage.setItem('houdao-lang',l)}catch(e){}}window.__LANG=l;document.documentElement.lang=l==='zh'?'zh-CN':l;window.__setLang=function(v){try{localStorage.setItem('houdao-lang',v)}catch(e){}var u=location.href.replace(/([?&])lang=[A-Za-z-]*&?/,'$1').replace(/[?&]$/,'');if(u===location.href)location.reload();else location.replace(u)};if(l!=='zh')document.write('<script src="./i18n/'+l+'.js"><\/script>');}catch(e){}})();</script><!--/i18n-->
+<title>联网自检 · 猴岛行动</title>
+<style>
+  :root{color-scheme:light dark;--bg:#f6f7f9;--card:#fff;--text:#16181d;--text-2:#5b6472;--line:#e3e6eb;--ok:#15803d;--bad:#b91c1c;--warn:#a16207;--accent:#2563eb}
+  @media (prefers-color-scheme:dark){:root{--bg:#0f1115;--card:#181b21;--text:#e8eaee;--text-2:#9aa3b2;--line:#2a2f38;--ok:#4ade80;--bad:#f87171;--warn:#facc15;--accent:#60a5fa}}
+  *{box-sizing:border-box}
+  body{margin:0;font:15px/1.6 system-ui,-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--text)}
+  main{max-width:680px;margin:0 auto;padding:28px 18px 60px}
+  h1{font-size:22px;margin:0 0 4px}
+  p.lead{color:var(--text-2);margin:0 0 20px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:6px 18px}
+  .step{display:flex;gap:12px;padding:14px 0;border-bottom:1px solid var(--line)}
+  .step:last-child{border-bottom:0}
+  .mark{flex:none;width:52px;font-weight:650}
+  .ok .mark{color:var(--ok)} .bad .mark{color:var(--bad)} .wait .mark{color:var(--text-2)} .warn .mark{color:var(--warn)}
+  .what{font-weight:600}
+  .more{color:var(--text-2);font-size:13.5px;word-break:break-all}
+  .hint{margin-top:6px;font-size:14px}
+  .bad .hint{color:var(--bad)}
+  .result{margin-top:18px;padding:14px 18px;border-radius:12px;border:1px solid var(--line);background:var(--card);font-weight:600}
+  .result.ok{border-color:var(--ok)} .result.bad{border-color:var(--bad)}
+  .actions{margin-top:18px;display:flex;gap:10px;flex-wrap:wrap}
+  a.btn,button.btn{font:inherit;padding:9px 16px;border-radius:9px;border:1px solid var(--line);background:var(--card);color:var(--text);text-decoration:none;cursor:pointer}
+  a.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+</style>
+</head>
+<body>
+<main>
+  <h1>联网自检</h1>
+  <p class="lead">从你这台设备连一次服务器，看卡在哪一步。大约 10 秒。检查时会有一个叫「联网自检」的玩家进服几秒钟。</p>
+  <div class="card" id="steps"></div>
+  <div class="result" id="result" hidden></div>
+  <div class="actions"><a class="btn primary" id="play" href="/">进游戏</a><button class="btn" type="button" onclick="location.reload()">再查一遍</button></div>
+</main>
+<script>
+const steps = document.getElementById('steps');
+function step(what) {
+  const el = document.createElement('div'); el.className = 'step wait';
+  el.innerHTML = '<div class="mark">…</div><div><div class="what"></div><div class="more"></div><div class="hint"></div></div>';
+  el.querySelector('.what').textContent = what; steps.append(el);
+  return { set(state, more, hint) { el.className = 'step ' + state; el.querySelector('.mark').textContent = state === 'ok' ? '通' : state === 'bad' ? '不通' : state === 'warn' ? '注意' : '…'; el.querySelector('.more').textContent = more || ''; el.querySelector('.hint').textContent = hint || ''; } };
+}
+function finish(ok, text) { const el = document.getElementById('result'); el.hidden = false; el.className = 'result ' + (ok ? 'ok' : 'bad'); el.textContent = text; }
+const kind = ip => ip.includes(':') ? 'IPv6' : /^127\./.test(ip) ? '本机' : /^(10\.|192\.168\.|172\.(1[6-9]|2\d|3[01])\.)/.test(ip) ? '内网' : /^100\.(6[4-9]|[7-9]\d|1[01]\d|12[0-7])\./.test(ip) ? '运营商内网' : '公网';
+const sleep = ms => new Promise(resolve => setTimeout(resolve, ms));
+// 自检自己带的探测服务器（STUN）：服务器给的名单里有的也算上。要有两台回话才比得出网络类型；国内那台在国外问不到，谷歌那台在国内问不到
+const PROBES = ['stun:stun.cloudflare.com:3478', 'stun:stun.l.google.com:19302', 'stun:stun.miwifi.com:3478'];
+/*nat*/
+// 从问到的对外地址判断这边的网络能不能打洞。found：[{ip, port, base}]（base 是这个地址对应的本机那一头）；answered：几台探测服务器回了话。
+// 同一个本机端口，不同的探测服务器看到的对外地址不一样 = 每连一个新地方换一个端口（对称型），别人猜不到，打洞打不通。
+function natVerdict(found, answered) {
+  const v4 = found.filter(c => /^\d+\.\d+\.\d+\.\d+$/.test(c.ip));
+  if (!v4.length) return { type: 'none' };
+  const groups = new Map();
+  for (const c of v4) { if (!groups.has(c.base)) groups.set(c.base, new Set()); groups.get(c.base).add(c.ip + ':' + c.port); }
+  for (const seen of groups.values()) if (seen.size > 1) return { type: 'symmetric', seen: [...seen] };
+  return { type: answered >= 2 ? 'cone' : 'unknown', seen: [v4[0].ip + ':' + v4[0].port], answered };
+}
+// 一行候选地址 → 问探测服务器问到的对外地址（不是这一类的返回 null）
+function reflexive(line) {
+  const m = /candidate:\S+ \d+ \S+ \S+ (\S+) (\d+) typ srflx(?: raddr (\S+) rport (\d+))?/.exec(line || '');
+  return m ? { ip: m[1], port: m[2], base: (m[3] || '?') + ':' + (m[4] || '?') } : null;
+}
+/*/nat*/
+// 这台探测服务器从这个网络问不问得到（3 秒）
+function reachable(url) {
+  return new Promise(resolve => {
+    let probe; const done = ok => { clearTimeout(timer); try { probe.close(); } catch { /* 没建起来 */ } resolve(ok); };
+    const timer = setTimeout(() => done(false), 3000);
+    try {
+      probe = new RTCPeerConnection({ iceServers: [{ urls: url }] }); probe.createDataChannel('probe');
+      probe.onicecandidate = event => { const c = event.candidate && reflexive(event.candidate.candidate); if (c && !c.ip.includes(':')) done(true); };
+      probe.createOffer().then(offer => probe.setLocalDescription(offer)).catch(() => done(false));
+    } catch { done(false); }
+  });
+}
+
+(async () => {
+  // 页面开在牵线服务上时网址带 ?s=服务器代码：请求发给 /s/代码/，由它转给在家里开的那台服务器，对局数据要打洞
+  const code = new URLSearchParams(location.search).get('s'), punched = !!code && /^[a-z0-9]{6,20}$/.test(code), base = punched ? '/s/' + code : '';
+  if (punched) document.getElementById('play').href = '/?s=' + code;
+  const host = location.hostname, isLocal = !punched && (host === '127.0.0.1' || host === 'localhost');
+  // 1. 网页端口：这个页面能打开，本身就说明通了
+  const s1 = step(punched ? '牵线服务和服务器' : '网页端口（TCP ' + (location.port || '80') + '）');
+  let info;
+  try {
+    const t0 = performance.now(), response = await fetch(base + '/info', { cache: 'no-store' }); info = await response.json();
+    if (!response.ok) { s1.set('bad', '', info.message || '这个服务器现在不在线。'); finish(false, punched ? '服务器不在线：服主没开，或者服务器代码不对。' : '服务器没有回应。'); return; }
+    s1.set('ok', '服务器「' + (info.hostname || '?') + '」，地图 ' + (info.map || '?') + '，在线 ' + (info.players ?? '?') + ' / ' + (info.maxplayers ?? '?') + '，回应 ' + Math.round(performance.now() - t0) + ' 毫秒');
+  } catch (error) { s1.set('bad', String(error && error.message || error), '页面打开了但问不到服务器的信息，服务器可能刚关。'); finish(false, '服务器没有回应。'); return; }
+
+  if (!window.RTCPeerConnection) { const s = step('进服请求'); s.set('bad', '', '这个浏览器不支持联机要用的技术（WebRTC），换 Chrome、Edge、Safari 或 Firefox 的新版本。'); finish(false, '浏览器不支持。'); return; }
+  // 2.（只在打洞时）你这边的网络类型：同一条连接去问几台探测服务器，看它们看到的对外端口一样不一样
+  const ice = punched ? [...new Set([...(Array.isArray(info.ice) ? info.ice.filter(u => typeof u === 'string' && /^stuns?:/.test(u)) : []), ...PROBES])].slice(0, 4) : [];
+  const sNat = punched ? step('你这边的网络类型') : null;
+  const answers = punched ? Promise.all(ice.map(reachable)) : Promise.resolve([]);
+  const pc = new RTCPeerConnection({ iceServers: ice.length ? [{ urls: ice }] : [] });
+  const found = [];
+  pc.addEventListener('icecandidate', event => { const c = event.candidate && reflexive(event.candidate.candidate); if (c) found.push(c); });
+  const state = pc.createDataChannel('state', { ordered: false, maxPacketLifeTime: 150 }), events = pc.createDataChannel('events', { ordered: true });
+  let welcome = null, refused = null, snaps = 0, last = 0, worst = 0;
+  state.onmessage = event => { try { if (JSON.parse(event.data).t === 'snap') { const now = performance.now(); if (last) worst = Math.max(worst, now - last); last = now; snaps++; } } catch { /* 不是快照 */ } };
+  events.onmessage = event => { try { const msg = JSON.parse(event.data); if (msg.t === 'welcome') welcome = msg; else if (msg.t === 'error') refused = msg.message; } catch { /* 忽略 */ } };
+  await pc.setLocalDescription(await pc.createOffer());
+  await new Promise(resolve => { if (pc.iceGatheringState === 'complete') return resolve(); const timer = setTimeout(resolve, punched ? 3200 : 2500); pc.addEventListener('icegatheringstatechange', () => { if (pc.iceGatheringState === 'complete') { clearTimeout(timer); resolve(); } }); });
+  let nat = { type: 'none' };
+  if (sNat) {
+    for (const line of pc.localDescription.sdp.split(/\r?\n/)) { const c = reflexive(line.replace(/^a=/, '')); if (c && !found.some(f => f.ip === c.ip && f.port === c.port)) found.push(c); }
+    const answered = (await answers).filter(Boolean).length;
+    nat = natVerdict(found, answered);
+    if (nat.type === 'cone') sNat.set('ok', '对外端口是固定的：' + answered + ' 台探测服务器看到的都是 ' + nat.seen[0] + '。这种网络可以打洞。');
+    else if (nat.type === 'symmetric') sNat.set('warn', '每连一个新地方就换一个端口（「对称型」）：几台探测服务器看到的不一样，' + nat.seen.join('、'), '这种网络打洞多半打不通。开着 VPN、代理、加速器的话先关掉再查一遍；没开的话换一个网络（手机流量换成 Wi-Fi，或者反过来）。');
+    else if (nat.type === 'unknown') sNat.set('warn', '量不出来：只有 1 台探测服务器回了话（看到的是 ' + nat.seen[0] + '），要两台才比得出来。', '');
+    else sNat.set('bad', '没问到自己对外的地址：' + ice.length + ' 台探测服务器都没回话。', 'UDP 可能被这个网络拦了（公司、学校的网络常见）。换一个网络再试。');
+  }
+  const s2 = step('进服请求');
+  let answer;
+  try {
+    const response = await fetch(base + '/rtc/offer', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ room: 'test', name: '联网自检', sdp: pc.localDescription.sdp, spawn: 'team', local: isLocal || undefined, nat: punched ? nat.type : undefined }) });
+    const body = await response.json();
+    if (!response.ok) { s2.set('bad', '', '服务器不让进：' + (body.message || response.status)); finish(false, '服务器拒绝了：' + (body.message || response.status)); pc.close(); return; }
+    answer = body.sdp;
+  } catch (error) { s2.set('bad', String(error && error.message || error), '进服请求没有回应。'); finish(false, '进服请求没有回应。'); pc.close(); return; }
+  const offered = [...answer.matchAll(/a=candidate:\S+ \d+ \S+ \S+ (\S+) (\d+) typ/g)].map(m => ({ ip: m[1], port: m[2] }));
+  // 我这边问 STUN 问到的对外地址（打洞时才有）
+  const mine = [...new Set([...pc.localDescription.sdp.matchAll(/a=candidate:\S+ \d+ \S+ \S+ (\S+) (\d+) typ srflx/g)].map(m => m[1] + ':' + m[2]))];
+  const addresses = [...new Set(offered.map(c => c.ip))], ports = [...new Set(offered.map(c => c.port))];
+  s2.set('ok', '服务器报的地址：' + (addresses.map(ip => ip + '（' + kind(ip) + '）').join('、') || '没有') + '；UDP 端口 ' + ports.join('、') + (punched ? '。你这边对外的地址：' + (mine.join('、') || '没问到') : ''));
+  const mismatch = !punched && !isLocal && /^[\d.]+$/.test(host) && !addresses.includes(host);
+
+  // 3. 对局数据通道
+  const s3 = step(punched ? '对局数据通道（UDP，打洞）' : '对局数据通道（UDP）');
+  await pc.setRemoteDescription({ type: 'answer', sdp: answer });
+  const t1 = performance.now();
+  const opened = await new Promise(resolve => {
+    const timer = setTimeout(() => resolve(false), 12000);
+    const check = () => { if (state.readyState === 'open' && events.readyState === 'open') { clearTimeout(timer); resolve(true); } };
+    state.addEventListener('open', check); events.addEventListener('open', check); check();
+  });
+  if (!opened) {
+    s3.set('bad', '等了 12 秒没连上', punched
+      ? (!mine.length ? '你这边没问到自己对外的地址，UDP 可能被这个网络拦了（公司、学校的网络常见）。换一个网络再试。'
+        : !addresses.some(ip => kind(ip) === '公网') ? '服务器没报出它对外的地址，打洞没法打。让服主看看服务器那边的网络。'
+        : nat.type === 'symmetric' ? '打洞没打通，原因在你这边的网络：它每连一个新地方就换一个端口（上面量出来的「对称型」），服主那边猜不到端口就连不过来。开着 VPN、代理、加速器的话关掉再查一遍；没开的话换一个网络（手机流量换成 Wi-Fi，或者反过来）。'
+        : nat.type === 'cone' ? '打洞没打通，但你这边的网络量出来是可以打洞的。可能是服主那边的网络，或者某一头的防火墙把 UDP 拦了。点「再查一遍」多试两次；还是不行就把这一页截图发给服主。'
+        : '打洞没打通。你这边的网络类型没量出来，常见的原因是它每连一个新地方就换一个端口（「对称型」，手机流量和部分宽带是这样），对方猜不到端口就进不来。开着 VPN、代理、加速器的话关掉；或者换一个网络再试（手机流量换成 Wi-Fi，或者反过来）。')
+      : mismatch
+      ? '你打开的是 ' + host + '，但服务器报给你的地址里没有它。让服主在管理界面「设置 → 网络」里选「互联网」，公网 IP 填 ' + host + '，保存并重启。'
+      : '网页能打开、但对局数据过不来。让服主检查 UDP 端口（' + ports.join('、') + ' 所在的那一段）有没有放行：Windows 防火墙、路由器的端口转发、云主机的安全组。');
+    finish(false, (punched ? '进不了服：打洞没打通。' : '进不了服：对局数据通道不通。') + '把这一页截图发给服主。'); pc.close(); return;
+  }
+  let route = '';
+  try { const stats = await pc.getStats(); let pair = null; stats.forEach(r => { if (r.type === 'candidate-pair' && (r.nominated || r.selected) && r.state === 'succeeded') pair = r; }); const remote = pair && stats.get(pair.remoteCandidateId); if (remote) route = '，线路 ' + (remote.address || remote.ip) + ':' + remote.port + (pair.currentRoundTripTime != null ? '，来回 ' + Math.round(pair.currentRoundTripTime * 1000) + ' 毫秒' : ''); } catch { /* 取不到就不显示 */ }
+  s3.set('ok', Math.round(performance.now() - t1) + ' 毫秒连上' + route);
+
+  // 4. 进服、看 5 秒快照
+  const s4 = step('进服并接收对局数据');
+  await sleep(1500);
+  if (refused) { s4.set('bad', '', '服务器不让进：' + refused); finish(false, '服务器不让进：' + refused); pc.close(); return; }
+  snaps = 0; last = 0; worst = 0;
+  const started = performance.now(); let seq = 0;
+  const timer = setInterval(() => { if (state.readyState === 'open') state.send(JSON.stringify({ t: 'in', c: [[++seq, 0, 0, 0, 0, 0, 0, 0, 0, 0]] })); }, 16);
+  await sleep(5000); clearInterval(timer);
+  const seconds = (performance.now() - started) / 1000, rate = snaps / seconds;
+  try { events.send(JSON.stringify({ t: 'leave' })); } catch { /* 已经断了 */ }
+  setTimeout(() => pc.close(), 300);
+  if (!welcome) { s4.set('bad', '', '连上了但没收到服务器的欢迎消息。'); finish(false, '连上了但进不了服。'); return; }
+  const good = rate > 17 && worst < 400;
+  s4.set(good ? 'ok' : 'warn', '5 秒收到 ' + snaps + ' 个快照（每秒 ' + rate.toFixed(1) + ' 个，应该是 20），最长间隔 ' + Math.round(worst) + ' 毫秒', good ? '' : '能进服，但数据到得不齐，玩起来会卡。网络信号差或者服务器忙。');
+  finish(true, good ? '都通了：从这台设备可以正常进服。' : '能进服，但网络不太稳。');
+})().catch(error => finish(false, '自检出错：' + (error && error.message || error)));
+</script>
+</body>
+</html>
