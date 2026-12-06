@@ -4,7 +4,7 @@
  * 老版本的服务器启动时、之后每 6 小时去问一次 `<牵线服务>/s/version`（打洞模式连上牵线服务时它也会顺便告诉），比自己新就在管理界面和日志里提醒。
  * 只是提醒，不会自己下载、自己更新。可以关（sv_checkupdate 0）。
  */
-export const SERVER_VERSION = '0.2.11';
+export const SERVER_VERSION = '0.3.0';
 
 export interface UpdateInfo { latest: string; notes: string; url: string }
 
