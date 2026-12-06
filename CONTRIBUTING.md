@@ -1,3 +1,5 @@
+**中文** | [English](CONTRIBUTING.en.md)
+
 # 参与贡献
 
 欢迎提交人物、武器、地图、声音、玩法、修正，也欢迎用 AI 代理来做——做法见 [AGENTS.md](AGENTS.md)。

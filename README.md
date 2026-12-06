@@ -1,6 +1,10 @@
+**中文** | [English](README.en.md) | [Español](README.es.md)
+
 # 猴岛行动（Houdao Fire）
 
 浏览器里玩的第一人称射击游戏。Three.js + TypeScript，可以单机打机器人，也可以自己架服务器联机。
+
+**在线试玩：<https://gogogo.houdao.com>**
 
 仓库里的人物、手臂、武器、地图、配音都是本项目制作的，不含任何游戏厂商的素材，来源见 [CREDITS.md](CREDITS.md)。
 
