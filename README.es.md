@@ -1,4 +1,4 @@
-[中文](README.md) | [English](README.en.md) | **Español**
+[English](README.md) | [中文](README.zh-CN.md) | **Español**
 
 # Houdao Fire — juego FPS de código abierto para el navegador (Three.js + TypeScript)
 

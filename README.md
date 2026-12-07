@@ -1,65 +1,73 @@
-**中文** | [English](README.en.md) | [Español](README.es.md)
+**English** | [中文](README.zh-CN.md) | [Español](README.es.md)
 
-# 猴岛行动 Houdao Fire — 开源的浏览器 FPS 射击游戏（Three.js + TypeScript）
+# Houdao Fire — open-source browser FPS game (Three.js + TypeScript)
 
 [![License: MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE) [![Assets: CC BY 4.0](https://img.shields.io/badge/assets-CC%20BY%204.0-lightgrey.svg)](LICENSE-ASSETS.md) [![Release](https://img.shields.io/github/v/release/routerpipe-byte/houdaofire)](https://github.com/routerpipe-byte/houdaofire/releases/latest) [![Stars](https://img.shields.io/github/stars/routerpipe-byte/houdaofire?style=social)](https://github.com/routerpipe-byte/houdaofire/stargazers)
 
-**猴岛行动（Houdao Fire）** 是一款免费、开源的第一人称射击游戏（FPS），直接在网页浏览器里运行（WebGL），不用安装、不用插件。用 Three.js 和 TypeScript 写成，可以单机打机器人，也可以自己架服务器和朋友联机对战。
+**Houdao Fire（猴岛行动）** is a free, open-source first-person shooter (FPS) that runs in the web browser with WebGL. Built with Three.js and TypeScript, no install and no plugins. Play offline against AI bots, or host your own dedicated multiplayer server and play online with friends.
 
-**在线试玩：<https://gogogo.houdao.com>**
+**Play the live demo: <https://gogogo.houdao.com>**
 
 ![Houdao Fire gameplay: first-person view with a sniper rifle on the Cloister map](docs/screenshots/sniper.jpg)
 
 | ![Main menu](docs/screenshots/menu.jpg) | ![Assault rifle gameplay](docs/screenshots/rifle.jpg) |
 | --- | --- |
 
-## 特点
+## Features
 
-- **打开浏览器就能玩**：Three.js + WebGL，电脑和手机（触屏操作）都支持，可以装成 PWA。
-- **单机打机器人**，也能**联机对战**：自带 Node.js 独立服务器、管理界面，家用宽带可以打洞联机。
-- **玩法**：死亡竞赛、赏金回合（带购买菜单和经济）、刀战、手枪战、军备竞赛。
-- **经典战术射击的手感**：后坐力弹道、购买菜单、电台指令、熟悉的键位。
-- **素材全部可以再分发**：人物、武器、手臂、地图、配音都是原创（CC BY 4.0），声音和贴图用 CC0 / CC BY 素材，没有任何从别的游戏里扒的东西。
-- **为 AI 编程代理准备好了**：有一份完整的[代理开发说明](AGENTS.md)，照着就能加人物、武器、地图、声音、玩法。
-- **三种语言**：中文、英文、西班牙文。560 多项自动测试。
+- **Runs in any modern browser** — WebGL via Three.js, desktop and mobile (touch controls), installable as a PWA.
+- **Single-player with bots** and **online multiplayer** with a self-hosted Node.js dedicated server, admin panel, and NAT hole-punching for home connections.
+- **Game modes**: deathmatch, bounty rounds with a buy menu and economy, knife-only, pistol-only, arms race.
+- **Classic tactical-shooter feel**: recoil patterns, buy menu, radio commands, familiar key bindings.
+- **100% redistributable assets**: original characters, weapons, arms, map and voice lines (CC BY 4.0), plus CC0 / CC BY sounds and textures. No ripped game assets.
+- **Made to be extended with AI coding agents**: a full [agent guide](AGENTS.en.md) for adding characters, weapons, maps, sounds and modes.
+- **Three languages**: Chinese, English, Spanish. 560+ automated tests.
 
-仓库里的人物、手臂、武器、地图、配音都是本项目制作的，不含任何游戏厂商的素材，来源见 [CREDITS.md](CREDITS.md)。
+The characters, first-person arms, weapons, map and voice lines in this repository were made for this project. It contains no assets from any game publisher. Sources are listed in [CREDITS.md](CREDITS.md).
 
-## 跑起来
+## Getting started
 
-要 Node 22.12 以上。
+Requires Node 22.12 or later.
 
 ```
 npm ci
 npm run dev
 ```
 
-浏览器打开 http://localhost:5190 。
+Open http://localhost:5190 in your browser. The game UI is available in Chinese, English and Spanish (add `?lang=en` or `?lang=es` to the URL).
 
-| 命令 | 作用 |
+| Command | What it does |
 | --- | --- |
-| `npm run dev` | 开发服务器 |
-| `npm run build` | 类型检查并打包到 `dist/` |
-| `npm run build:solo` | 打单机版（没有联机入口）到 `dist-solo/` |
-| `npm test` | 跑测试 |
-| `npm run ds` | 联机服务器 |
+| `npm run dev` | Development server |
+| `npm run build` | Type-check and bundle into `dist/` |
+| `npm run build:solo` | Offline-only build (no online entry) into `dist-solo/` |
+| `npm test` | Run the tests |
+| `npm run ds` | Dedicated multiplayer server |
 
-## 用 AI 做二次开发
+## What is playable today
 
-这个项目本身大部分是和 AI 代理一起做出来的，也欢迎你这样接着做。**[AGENTS.md](AGENTS.md) 是写给 AI 代理的开发说明**：怎么做人物、武器、手臂、地图、道具、声音、玩法，每一类用哪个脚本、改哪张表、怎么验收。
+One map, "Cloister", with deathmatch, bounty, knife-only, pistol-only and arms-race modes. The rules for bomb defusal, defense and hostage rescue are implemented and tested, but there is no map with bomb sites or hostage points yet. Making one is a great first contribution.
 
-用 Claude Code、Codex、Cursor 之类的工具打开这个仓库，它们会自动读到这份说明。然后直接说你想做什么，比如：
+Open issues that the tests can measure are listed in [KNOWN_ISSUES.md](KNOWN_ISSUES.md) (Chinese).
 
-- "照 AGENTS.md 给红队加一个新人物，穿雨衣的。"
-- "照回廊的做法做一张新地图，两层楼的仓库。"
-- "把霰弹枪的枪声换成更闷的。"
+## Building on it with AI agents
 
-做模型和配音要用到 Blender 和几个按量收费的生成服务，准备方法见 AGENTS.md 的「外部工具」。
+Most of this project was built together with AI coding agents, and you are welcome to continue the same way. **[AGENTS.en.md](AGENTS.en.md) is the development guide written for AI agents** ([AGENTS.md](AGENTS.md) is the Chinese original, which tools pick up automatically): how to make characters, weapons, arms, maps, props, sounds and game modes, which script to use for each, which table to edit, and how to verify the result.
 
-## 参与贡献
+Open the repository with Claude Code, Codex, Cursor or a similar tool, then just say what you want, for example:
 
-见 [CONTRIBUTING.md](CONTRIBUTING.md)。最重要的一条：**只收干净的素材**——自己做的，或许可明确允许再分发的。
+- "Following AGENTS.md, add a new character to the red team, wearing a raincoat."
+- "Make a new map the way Cloister is made: a two-storey warehouse."
+- "Replace the shotgun sound with a more muffled one."
 
-## 许可
+Making models and voice lines needs Blender and a few pay-per-use generation services. See "External tools" in the agent guide.
 
-代码按 [MIT](LICENSE) 许可；素材按 CC BY 4.0，来自别人的素材保持各自原来的许可，见 [LICENSE-ASSETS.md](LICENSE-ASSETS.md)。
+## Contributing
+
+See [CONTRIBUTING.en.md](CONTRIBUTING.en.md). The most important rule: **clean assets only** — made by you, or under a licence that clearly allows redistribution.
+
+Source comments and UI strings are written in Chinese; English and Spanish UI text comes from dictionaries (see `tools/i18n/README.md`). Issues and pull requests in English are welcome.
+
+## Licence
+
+Code is under the [MIT](LICENSE) licence. Assets are under CC BY 4.0; third-party assets keep their original licences. See [LICENSE-ASSETS.md](LICENSE-ASSETS.md).
