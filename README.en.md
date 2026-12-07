@@ -1,10 +1,27 @@
 [中文](README.md) | **English** | [Español](README.es.md)
 
-# Houdao Fire（猴岛行动）
+# Houdao Fire — open-source browser FPS game (Three.js + TypeScript)
 
-A first-person shooter that runs in the browser. Three.js + TypeScript. Play offline against bots, or host your own server and play online.
+[![License: MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE) [![Assets: CC BY 4.0](https://img.shields.io/badge/assets-CC%20BY%204.0-lightgrey.svg)](LICENSE-ASSETS.md) [![Release](https://img.shields.io/github/v/release/routerpipe-byte/houdaofire)](https://github.com/routerpipe-byte/houdaofire/releases/latest) [![Stars](https://img.shields.io/github/stars/routerpipe-byte/houdaofire?style=social)](https://github.com/routerpipe-byte/houdaofire/stargazers)
+
+**Houdao Fire（猴岛行动）** is a free, open-source first-person shooter (FPS) that runs in the web browser with WebGL. Built with Three.js and TypeScript, no install and no plugins. Play offline against AI bots, or host your own dedicated multiplayer server and play online with friends.
 
 **Play the live demo: <https://gogogo.houdao.com>**
+
+![Houdao Fire gameplay: first-person view with a sniper rifle on the Cloister map](docs/screenshots/sniper.jpg)
+
+| ![Main menu](docs/screenshots/menu.jpg) | ![Assault rifle gameplay](docs/screenshots/rifle.jpg) |
+| --- | --- |
+
+## Features
+
+- **Runs in any modern browser** — WebGL via Three.js, desktop and mobile (touch controls), installable as a PWA.
+- **Single-player with bots** and **online multiplayer** with a self-hosted Node.js dedicated server, admin panel, and NAT hole-punching for home connections.
+- **Game modes**: deathmatch, bounty rounds with a buy menu and economy, knife-only, pistol-only, arms race.
+- **Classic tactical-shooter feel**: recoil patterns, buy menu, radio commands, familiar key bindings.
+- **100% redistributable assets**: original characters, weapons, arms, map and voice lines (CC BY 4.0), plus CC0 / CC BY sounds and textures. No ripped game assets.
+- **Made to be extended with AI coding agents**: a full [agent guide](AGENTS.en.md) for adding characters, weapons, maps, sounds and modes.
+- **Three languages**: Chinese, English, Spanish. 560+ automated tests.
 
 The characters, first-person arms, weapons, map and voice lines in this repository were made for this project. It contains no assets from any game publisher. Sources are listed in [CREDITS.md](CREDITS.md).
 

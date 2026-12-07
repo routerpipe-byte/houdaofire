@@ -27,5 +27,24 @@
   },
   "engines": {
     "node": ">=22.12.0"
-  }
+  },
+  "description": "Open-source browser FPS game: first-person shooter with bots and online multiplayer, built with Three.js and TypeScript",
+  "keywords": [
+    "fps",
+    "first-person-shooter",
+    "browser-game",
+    "web-game",
+    "html5-game",
+    "webgl",
+    "threejs",
+    "typescript",
+    "multiplayer",
+    "open-source-game"
+  ],
+  "homepage": "https://gogogo.houdao.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/routerpipe-byte/houdaofire.git"
+  },
+  "license": "MIT"
 }

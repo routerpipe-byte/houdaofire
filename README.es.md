@@ -1,10 +1,27 @@
 [中文](README.md) | [English](README.en.md) | **Español**
 
-# Houdao Fire（猴岛行动）
+# Houdao Fire — juego FPS de código abierto para el navegador (Three.js + TypeScript)
 
-Un juego de disparos en primera persona que funciona en el navegador. Three.js + TypeScript. Se puede jugar sin conexión contra bots o montar un servidor propio para jugar en línea.
+[![License: MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE) [![Assets: CC BY 4.0](https://img.shields.io/badge/assets-CC%20BY%204.0-lightgrey.svg)](LICENSE-ASSETS.md) [![Release](https://img.shields.io/github/v/release/routerpipe-byte/houdaofire)](https://github.com/routerpipe-byte/houdaofire/releases/latest) [![Stars](https://img.shields.io/github/stars/routerpipe-byte/houdaofire?style=social)](https://github.com/routerpipe-byte/houdaofire/stargazers)
+
+**Houdao Fire（猴岛行动）** es un juego de disparos en primera persona (FPS) gratuito y de código abierto que funciona en el navegador con WebGL, sin instalar nada. Hecho con Three.js y TypeScript. Juega sin conexión contra bots o monta tu propio servidor dedicado para jugar en línea con amigos.
 
 **Demo en línea: <https://gogogo.houdao.com>**
+
+![Houdao Fire gameplay: first-person view with a sniper rifle on the Cloister map](docs/screenshots/sniper.jpg)
+
+| ![Main menu](docs/screenshots/menu.jpg) | ![Assault rifle gameplay](docs/screenshots/rifle.jpg) |
+| --- | --- |
+
+## Características
+
+- **Funciona en cualquier navegador moderno**: WebGL con Three.js, en ordenador y móvil (controles táctiles), instalable como PWA.
+- **Un jugador contra bots** y **multijugador en línea** con servidor dedicado propio en Node.js, panel de administración y conexión directa entre redes domésticas.
+- **Modos de juego**: duelo a muerte, rondas de recompensa con menú de compra y economía, solo cuchillo, solo pistola, carrera de armas.
+- **Sensación de shooter táctico clásico**: patrones de retroceso, menú de compra, comandos de radio, teclas habituales.
+- **Recursos 100 % redistribuibles**: personajes, armas, brazos, mapa y voces originales (CC BY 4.0), más sonidos y texturas CC0 / CC BY. Sin recursos extraídos de otros juegos.
+- **Pensado para ampliarse con agentes de IA**: una [guía para agentes](AGENTS.en.md) completa para añadir personajes, armas, mapas, sonidos y modos.
+- **Tres idiomas**: chino, inglés y español. Más de 560 pruebas automáticas.
 
 Los personajes, los brazos en primera persona, las armas, el mapa y las voces de este repositorio se crearon para este proyecto. No contiene recursos de ninguna empresa de videojuegos. Las fuentes están en [CREDITS.md](CREDITS.md).
 
